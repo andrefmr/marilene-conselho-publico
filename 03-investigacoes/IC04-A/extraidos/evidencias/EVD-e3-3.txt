@@ -1,0 +1,19 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://aws.amazon.com/pt/lightsail/pricing/
+
+### Pacotes com endereço IPv4 público
+
+- Linux/Unix 
+- Uso geral 
+
+ USD 5 USD/mês 
+
+ 0,5 GB de memória 2 vCPUs*** 20 GB de disco SSD 1 TB de transferência* 
+
+ USD 7 USD/mês 
+
+1 GB de memória 2 vCPUs*** 40 GB de disco SSD 2 TB de transferência* 
+
+ USD 12 USD/mês 
+
+2 GB de memória 2 vCPUs*** 60 GB de disco SSD 3 TB de transferência* 

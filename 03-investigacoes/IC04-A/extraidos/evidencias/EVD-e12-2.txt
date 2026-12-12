@@ -1,0 +1,18 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/non-template-messages
+
+In H2'2026, Meta will introduce these pricing updates as part of continued efforts to ensure pricing reflects the value these messages deliver to businesses:
+
+- Effective August 1, 2026 - Meta will charge on a per-token basis for Meta Business Agent messages. Meta will apply one charge that encompasses both token consumption (input and output tokens only) and message delivery.
+- Effective October 1, 2026 - Meta will charge on a per-message basis for all service messages, consistent with how Meta charges for template messages. These messages have not been charged since November 1, 2024.
+- Effective October 1, 2026 - Meta will charge on a per-message basis for utility messages sent in response to users (within an open 24-hour customer service window). These messages have not been charged since July 1, 2025.
+
+
+Warning: To-be rates for service messages becoming effective October 1, 2026 are now published, as of September 1, 2026, per our published pricing calendar and the guidance we provided as of our July 1, 2026 announcement.
+
+- Charge for: Delivered message.
+- Meter: Per message.
+- Rate: By market, rates for service messages will be the same as the rates for utility and authentication messages. To-be rates for service messages are now published.
+- Cost per message: Fixed, per published rates.
+- Volume tiers: None. Meta will not offer volume tiers for service messages. Meta continues to offer volume tiers for utility and authentication messages.
+- Frequency of updates: Consistent with the pricing calendar, Meta may update rates up to quarterly. Meta will announce and publish the rates that take effect October 1, 2026, including rates for service messages, by September 1, 2026.

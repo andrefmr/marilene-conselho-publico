@@ -1,0 +1,15 @@
+unidade;canonica;conversao;observacao
+min;min;1;tempo em minutos inteiros ou decimais
+h;min;× 60;
+bloco;min;× 30;bloco comercial de 30 min (IC03 P-11), piso 3h
+hora trabalhada;h;horas do bloco contratado;D05: término antecipado com escopo e qualidade não reduz a remuneração
+hora comprometida;h;trabalhada + deslocamento rateado + administrativo/espera;sempre ≥ hora trabalhada
+horas-profissional;h;duração × profissionais × (1 + sobrecarga);duas profissionais não dividem o tempo pela metade (T05)
+serviço;serviço concluído;1 visita concluída (ou conjunto de visitas de um pedido);tentativa ≠ serviço concluído
+mês;mês;52/12 = 4,333 semanas;
+profissional ativa;profissional-mês;profissional com ao menos um repasse no mês;base de F06
+repasse;lote;serviços do período ÷ repasses;F07 incide por lote, não por serviço
+mensagem;mensagem entregue faturável;após franquia G08;recebidas não são cobradas
+token;1M tokens;÷ 1.000.000;entrada e saída separadas
+USD;BRL;× câmbio × (1 + spread) × (1 + IOF);três campos separados (G12 a G14)
+%;fração;÷ 100;3.99 = 3,99% (regra da IC04-A)

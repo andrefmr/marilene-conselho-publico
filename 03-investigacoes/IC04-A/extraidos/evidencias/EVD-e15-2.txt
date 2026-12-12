@@ -1,0 +1,18 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://central.ajuda.asaas.com/hc/pt-br/articles/32059618254875-Como-funcionam-as-taxas-e-a-gratuidade-para-transfer%C3%AAncias-Pix-no-Asaas
+
+ 24 de setembro de 2026 20:14 Atualizado 
+
+As regras de isenção para o envio de Pix no Asaas (saída de saldo realizada por chave Pix, preenchimento manual de dados bancários ou QR Code estático) variam de acordo com a categoria da sua conta:
+
+- Pessoa Física (PF) e MEI: as transferências via Pix são gratuitas e ilimitadas.
+- Pessoa Jurídica (PJ): você tem direito a 30 transferências Pix gratuitas por mês.
+
+Regras de uso da gratuidade para contas Pessoa Jurídica (PJ):
+
+- O benefício é válido para transferências de qualquer valor.
+- A cota de 30 isenções é renovada automaticamente no dia 1º de cada mês.
+- As transferências gratuitas não são acumulativas, devendo ser utilizadas dentro do próprio mês de concessão.
+
+Cobrança de taxas e transferências TED: Após utilizar o limite mensal de 30 transferências Pix gratuitas (para contas PJ) ou ao realizar transferências via TED, haverá cobrança de taxa por operação.
+

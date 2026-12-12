@@ -1,0 +1,6 @@
+cenario;saldo_minimo;dia_do_pico;necessidade_de_caixa;saldo_final;aviso
+base_pix_80_semanal;-3904.49;34;3904.49;1257.40;"100 serviços/mês iniciais, H; não é previsão"
+cartao_100_repasse_diario;-19720.51;30;19720.51;-16150.54;"100 serviços/mês iniciais, H; não é previsão"
+crescimento_W02_base;-4063.24;34;4063.24;1631.51;"100 serviços/mês iniciais, H; não é previsão"
+crescimento_W02_max_repasse_diario;-11657.26;91;11657.26;-8371.87;"100 serviços/mês iniciais, H; não é previsão"
+choque_estorno_W03_max;-5954.49;34;5954.49;-792.60;"100 serviços/mês iniciais, H; não é previsão"

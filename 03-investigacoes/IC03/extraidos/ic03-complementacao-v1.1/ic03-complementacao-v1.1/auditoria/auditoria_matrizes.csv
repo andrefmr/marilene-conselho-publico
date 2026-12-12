@@ -1,0 +1,274 @@
+autor,modelo_autor,id_laboratorio,perfil,declarado,recalculado,comparacao,diferenca_min,resultado
+Claude,A,HIST-V3,P01,150,150.0 min,min,0.0,confere
+Claude,A,HIST-V3,P02,225,225.0 min,min,0.0,confere
+Claude,A,HIST-V3,P03,370,370.0 min,min,0.0,confere
+Claude,A,HIST-V3,P04,495,495.0 min,min,0.0,confere
+Claude,A,HIST-V3,P05,690,690.0 min,min,0.0,confere
+Claude,A,HIST-V3,P06,885,885.0 min,min,0.0,confere
+Claude,A,HIST-V3,P07,1135,1135.0 min,min,0.0,confere
+Claude,B,HIST-V0,P01,240,240.0 min,min,0.0,confere
+Claude,B,HIST-V0,P02,240,240.0 min,min,0.0,confere
+Claude,B,HIST-V0,P03,345,345.0 min,min,0.0,confere
+Claude,B,HIST-V0,P04,405,405.0 min,min,0.0,confere
+Claude,B,HIST-V0,P05,510,510.0 min,min,0.0,confere
+Claude,B,HIST-V0,P06,675,675.0 min,min,0.0,confere
+Claude,B,HIST-V0,P07,855,855.0 min,min,0.0,confere
+Claude,C,CLA02-C,P01,96,96.0 min,min,0.0,confere
+Claude,C,CLA02-C,P02,144,144.0 min,min,0.0,confere
+Claude,C,CLA02-C,P03,223,223.0 min,min,0.0,confere
+Claude,C,CLA02-C,P04,318,318.0 min,min,0.0,confere
+Claude,C,CLA02-C,P05,429,429.0 min,min,0.0,confere
+Claude,C,CLA02-C,P06,555,555.0 min,min,0.0,confere
+Claude,C,CLA02-C,P07,715,715.0 min,min,0.0,confere
+Claude,D,CLA02-D,P01,190,190.0 min,min,0.0,confere
+Claude,D,CLA02-D,P02,190,190.0 min,min,0.0,confere
+Claude,D,CLA02-D,P03,235,235.0 min,min,0.0,confere
+Claude,D,CLA02-D,P04,295,295.0 min,min,0.0,confere
+Claude,D,CLA02-D,P05,310,310.0 min,min,0.0,confere
+Claude,D,CLA02-D,P06,355,355.0 min,min,0.0,confere
+Claude,D,CLA02-D,P07,385,385.0 min,min,0.0,confere
+Claude,E,CLA02-E,P01,166,166.0 min,min,0.0,confere
+Claude,E,CLA02-E,P02,184,184.0 min,min,0.0,confere
+Claude,E,CLA02-E,P03,238,238.0 min,min,0.0,confere
+Claude,E,CLA02-E,P04,308,308.0 min,min,0.0,confere
+Claude,E,CLA02-E,P05,359,359.0 min,min,0.0,confere
+Claude,E,CLA02-E,P06,435,435.0 min,min,0.0,confere
+Claude,E,CLA02-E,P07,510,510.0 min,min,0.0,confere
+Claude,F,CLA02-F,P01,108,108.0 min,min,0.0,confere
+Claude,F,CLA02-F,P02,162,162.0 min,min,0.0,confere
+Claude,F,CLA02-F,P03,231,231.0 min,min,0.0,confere
+Claude,F,CLA02-F,P04,311,311.0 min,min,0.0,confere
+Claude,F,CLA02-F,P05,382,382.0 min,min,0.0,confere
+Claude,F,CLA02-F,P06,465,465.0 min,min,0.0,confere
+Claude,F,CLA02-F,P07,545,545.0 min,min,0.0,confere
+Claude,G,CLA02-G,P01,180,180.0 min,min,0.0,confere
+Claude,G,CLA02-G,P02,180,180.0 min,min,0.0,confere
+Claude,G,CLA02-G,P03,255,255.0 min,min,0.0,confere
+Claude,G,CLA02-G,P04,330,330.0 min,min,0.0,confere
+Claude,G,CLA02-G,P05,375,375.0 min,min,0.0,confere
+Claude,G,CLA02-G,P06,465,465.0 min,min,0.0,confere
+Claude,G,CLA02-G,P07,555,555.0 min,min,0.0,confere
+GPT Anônimo,A,HIST-V3,P01,2h30,2h30 (150.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P02,3h45,3h45 (225.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P03,6h10,6h10 (370.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P04,8h15,8h15 (495.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P05,11h30,11h30 (690.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P06,14h45,14h45 (885.0 min),hmm,0.0,confere
+GPT Anônimo,A,HIST-V3,P07,18h55,18h55 (1135.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P01,4h00,4h00 (240.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P02,4h00,4h00 (240.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P03,5h45,5h45 (345.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P04,6h45,6h45 (405.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P05,8h30,8h30 (510.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P06,11h15,11h15 (675.0 min),hmm,0.0,confere
+GPT Anônimo,B,HIST-V0,P07,14h15,14h15 (855.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P01,2h34,2h34 (154.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P02,3h01,3h01 (181.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P03,3h37,3h37 (217.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P04,4h22,4h22 (262.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P05,5h16,5h16 (316.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P06,6h10,6h10 (370.0 min),hmm,0.0,confere
+GPT Anônimo,C,GPT02-C,P07,7h40,7h40 (460.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P01,3h10,3h10 (190.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P02,3h10,3h10 (190.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P03,3h55,3h55 (235.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P04,4h50,4h50 (290.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P05,5h05,5h05 (305.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P06,5h45,5h45 (345.0 min),hmm,0.0,confere
+GPT Anônimo,D,GPT02-D,P07,6h15,6h15 (375.0 min),hmm,0.0,confere
+GPT Anônimo,E,GPT02-E,P01,2h53,2h53 (173.0 min),hmm,0.0,confere
+GPT Anônimo,E,GPT02-E,P02,3h10,3h10 (189.5 min),hmm,-0.5,confere
+GPT Anônimo,E,GPT02-E,P03,4h02,4h02 (241.5 min),hmm,-0.5,confere
+GPT Anônimo,E,GPT02-E,P04,5h04,5h04 (304.0 min),hmm,0.0,confere
+GPT Anônimo,E,GPT02-E,P05,5h52,5h52 (352.0 min),hmm,0.0,confere
+GPT Anônimo,E,GPT02-E,P06,7h00,7h00 (420.0 min),hmm,0.0,confere
+GPT Anônimo,E,GPT02-E,P07,8h10,8h10 (490.0 min),hmm,0.0,confere
+GPT Anônimo,F,GPT02-F,P01,3h00,3h00 (180.3 min),hmm,0.3,confere
+GPT Anônimo,F,GPT02-F,P02,3h10,3h15 (194.6 min),hmm,4.6,DIVERGE
+GPT Anônimo,F,GPT02-F,P03,4h02,4h02 (242.0 min),hmm,0.0,confere
+GPT Anônimo,F,GPT02-F,P04,4h57,4h57 (296.9 min),hmm,-0.1,confere
+GPT Anônimo,F,GPT02-F,P05,5h34,5h34 (334.0 min),hmm,0.0,confere
+GPT Anônimo,F,GPT02-F,P06,6h30,6h30 (389.8 min),hmm,-0.2,confere
+GPT Anônimo,F,GPT02-F,P07,7h27,7h17 (437.3 min),hmm,-9.7,DIVERGE
+Gemini,A,HIST-V3,P01,3.0,bloco 3.0 h (bruto 2.50 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P02,4.0,bloco 4.0 h (bruto 3.75 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P03,6.5,bloco 6.5 h (bruto 6.17 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P04,8.5,bloco 8.5 h (bruto 8.25 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P05,11.5,bloco 11.5 h (bruto 11.50 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P06,15.0,bloco 15.0 h (bruto 14.75 h),bloco,0.0,confere
+Gemini,A,HIST-V3,P07,19.0,bloco 19.0 h (bruto 18.92 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P01,4.0,bloco 4.0 h (bruto 4.00 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P02,4.0,bloco 4.0 h (bruto 4.00 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P03,6.0,bloco 6.0 h (bruto 5.75 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P04,7.0,bloco 7.0 h (bruto 6.75 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P05,8.5,bloco 8.5 h (bruto 8.50 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P06,11.5,bloco 11.5 h (bruto 11.25 h),bloco,0.0,confere
+Gemini,B,HIST-V0,P07,14.5,bloco 14.5 h (bruto 14.25 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P01,3.0,bloco 3.0 h (bruto 2.25 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P02,3.0,bloco 3.0 h (bruto 2.88 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P03,4.0,bloco 4.0 h (bruto 3.96 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P04,5.5,bloco 5.5 h (bruto 5.25 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P05,7.0,bloco 7.0 h (bruto 6.75 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P06,8.5,bloco 8.5 h (bruto 8.50 h),bloco,0.0,confere
+Gemini,C,GEM02-C,P07,11.0,bloco 11.0 h (bruto 10.58 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P01,3.0,bloco 3.0 h (bruto 3.00 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P02,3.0,bloco 3.0 h (bruto 3.00 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P03,4.0,bloco 4.0 h (bruto 3.75 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P04,5.0,bloco 5.0 h (bruto 4.75 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P05,5.0,bloco 5.0 h (bruto 5.00 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P06,6.0,bloco 6.0 h (bruto 5.75 h),bloco,0.0,confere
+Gemini,D,GEM02-D,P07,6.5,bloco 6.5 h (bruto 6.25 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P01,3.0,bloco 3.0 h (bruto 2.73 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P02,3.5,bloco 3.5 h (bruto 3.18 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P03,4.5,bloco 4.5 h (bruto 4.28 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P04,6.0,bloco 6.0 h (bruto 5.62 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P05,7.0,bloco 7.0 h (bruto 6.77 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P06,8.5,bloco 8.5 h (bruto 8.25 h),bloco,0.0,confere
+Gemini,E,GEM02-E,P07,10.0,bloco 10.0 h (bruto 10.00 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P01,3.0,bloco 3.0 h (bruto 2.75 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P02,3.5,bloco 3.5 h (bruto 3.25 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P03,4.5,bloco 4.5 h (bruto 4.37 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P04,6.0,bloco 6.0 h (bruto 5.53 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P05,6.5,bloco 6.5 h (bruto 6.48 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P06,8.0,bloco 8.0 h (bruto 7.57 h),bloco,0.0,confere
+Gemini,F,GEM02-F,P07,9.0,bloco 9.0 h (bruto 8.65 h),bloco,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P01,3.0,bloco 3.0 h (bruto 2.48 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P02,3.0,bloco 3.0 h (bruto 2.92 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P03,4.0,bloco 4.0 h (bruto 3.93 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P04,5.0,bloco 5.0 h (bruto 4.98 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P05,6.0,bloco 6.0 h (bruto 5.83 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P06,7.0,bloco 7.0 h (bruto 6.81 h),bloco_recorrente,0.0,confere
+Gemini,"G (manut. 0,9×)",GEM02-G,P07,8.0,bloco 8.0 h (bruto 7.79 h),bloco_recorrente,0.0,confere
+Grok,A,HIST-V3,P01,3.0,bloco 3.0 h (bruto 2.50 h),bloco,0.0,confere
+Grok,A,HIST-V3,P02,4.0,bloco 4.0 h (bruto 3.75 h),bloco,0.0,confere
+Grok,A,HIST-V3,P03,6.5,bloco 6.5 h (bruto 6.17 h),bloco,0.0,confere
+Grok,A,HIST-V3,P04,8.5,bloco 8.5 h (bruto 8.25 h),bloco,0.0,confere
+Grok,A,HIST-V3,P05,10.5,bloco 11.5 h (bruto 11.50 h),bloco,60.0,DIVERGE
+Grok,A,HIST-V3,P06,13.0,bloco 15.0 h (bruto 14.75 h),bloco,120.0,DIVERGE
+Grok,A,HIST-V3,P07,17.0,bloco 19.0 h (bruto 18.92 h),bloco,120.0,DIVERGE
+Grok,B (aprox.),HIST-V0,P01,3–4,4.00 h,faixa,0.0,confere
+Grok,B (aprox.),HIST-V0,P02,4–4,4.00 h,faixa,0.0,confere
+Grok,B (aprox.),HIST-V0,P03,5–6,5.75 h,faixa,0.0,confere
+Grok,B (aprox.),HIST-V0,P04,6–8,6.75 h,faixa,0.0,confere
+Grok,B (aprox.),HIST-V0,P05,7–9,8.50 h,faixa,0.0,confere
+Grok,B (aprox.),HIST-V0,P06,8–10,11.25 h,faixa,75.0,DIVERGE
+Grok,B (aprox.),HIST-V0,P07,10–12,14.25 h,faixa,135.0,DIVERGE
+Grok,C,GRK02-C-R,P01,2.0–2.5,1.88 h,faixa,-7.5,DIVERGE
+Grok,C,GRK02-C-R,P02,2.5–3.5,2.81 h,faixa,0.0,confere
+Grok,C,GRK02-C-R,P03,4.0–5.0,4.35 h,faixa,0.0,confere
+Grok,C,GRK02-C-R,P04,5.5–6.5,6.21 h,faixa,0.0,confere
+Grok,C,GRK02-C-R,P05,6.5–7.5,AUSENTE (fora do domínio da reconstrução),nao_comparavel,AUSENTE,nao_comparavel
+Grok,C,GRK02-C-R,P06,7.5–9.0,AUSENTE (fora do domínio da reconstrução),nao_comparavel,AUSENTE,nao_comparavel
+Grok,C,GRK02-C-R,P07,9.0–11,AUSENTE (fora do domínio da reconstrução),nao_comparavel,AUSENTE,nao_comparavel
+Grok,D,GRK02-D-R,P01,2.5–3.5,3.33 h,faixa,0.0,confere
+Grok,D,GRK02-D-R,P02,2.5–3.5,3.33 h,faixa,0.0,confere
+Grok,D,GRK02-D-R,P03,4.5–5.5,4.02 h,faixa,-29.0,DIVERGE
+Grok,D,GRK02-D-R,P04,5.5–7.0,4.88 h,faixa,-37.5,DIVERGE
+Grok,D,GRK02-D-R,P05,6.5–8.0,5.14 h,faixa,-81.5,DIVERGE
+Grok,D,GRK02-D-R,P06,7.5–9.0,5.85 h,faixa,-99.0,DIVERGE
+Grok,D,GRK02-D-R,P07,9.0–11,6.27 h,faixa,-164.0,DIVERGE
+Grok,E,GRK02-E-R,P01,2.5–3.5,3.08 h,faixa,0.0,confere
+Grok,E,GRK02-E-R,P02,3.0–3.5,3.33 h,faixa,0.0,confere
+Grok,E,GRK02-E-R,P03,4.5–5.5,3.98 h,faixa,-31.5,DIVERGE
+Grok,E,GRK02-E-R,P04,5.5–6.5,4.75 h,faixa,-45.0,DIVERGE
+Grok,E,GRK02-E-R,P05,6.5–7.5,5.52 h,faixa,-59.0,DIVERGE
+Grok,E,GRK02-E-R,P06,7.5–8.5,6.72 h,faixa,-46.5,DIVERGE
+Grok,E,GRK02-E-R,P07,9.0–10.5,7.27 h,faixa,-104.0,DIVERGE
+Grok,F,GRK02-F-R,P01,2.5–3.5,2.00 h,faixa,-30.0,DIVERGE
+Grok,F,GRK02-F-R,P02,3.0–3.5,3.00 h,faixa,0.0,confere
+Grok,F,GRK02-F-R,P03,4.5–5.5,4.62 h,faixa,0.0,confere
+Grok,F,GRK02-F-R,P04,5.5–6.5,6.32 h,faixa,0.0,confere
+Grok,F,GRK02-F-R,P05,6.0–7.5,8.21 h,faixa,42.5,DIVERGE
+Grok,F,GRK02-F-R,P06,7.0–8.5,10.12 h,faixa,97.0,DIVERGE
+Grok,F,GRK02-F-R,P07,8.0–10,12.32 h,faixa,139.5,DIVERGE
+Perplexity,A (V3),HIST-V3,P01,2.5,2.500 h,hdec,0.0,confere
+Perplexity,A (V3),HIST-V3,P02,3.75,3.750 h,hdec,0.0,confere
+Perplexity,A (V3),HIST-V3,P03,6.2,6.167 h,hdec,-2.0,confere
+Perplexity,A (V3),HIST-V3,P04,8.25,8.250 h,hdec,0.0,confere
+Perplexity,A (V3),HIST-V3,P05,11.5,11.500 h,hdec,0.0,confere
+Perplexity,A (V3),HIST-V3,P06,14.75,14.750 h,hdec,0.0,confere
+Perplexity,A (V3),HIST-V3,P07,18.9,18.917 h,hdec,1.0,confere
+Perplexity,"B (4,0)",PPX02-B,P01,2.0,2.000 h,hdec,0.0,confere
+Perplexity,"B (4,0)",PPX02-B,P02,3.0,3.000 h,hdec,0.0,confere
+Perplexity,"B (4,0)",PPX02-B,P03,5.1,5.083 h,hdec,-1.0,confere
+Perplexity,"B (4,0)",PPX02-B,P04,6.75,6.750 h,hdec,0.0,confere
+Perplexity,"B (4,0)",PPX02-B,P05,9.5,9.500 h,hdec,0.0,confere
+Perplexity,"B (4,0)",PPX02-B,P06,12.25,12.250 h,hdec,0.0,confere
+Perplexity,"B (4,0)",PPX02-B,P07,15.6,15.583 h,hdec,-1.0,confere
+Perplexity,"C (3,2)",PPX02-C,P01,1.6,1.600 h,hdec,0.0,confere
+Perplexity,"C (3,2)",PPX02-C,P02,2.4,2.400 h,hdec,0.0,confere
+Perplexity,"C (3,2)",PPX02-C,P03,4.2,4.217 h,hdec,1.0,confere
+Perplexity,"C (3,2)",PPX02-C,P04,5.55,5.550 h,hdec,0.0,confere
+Perplexity,"C (3,2)",PPX02-C,P05,7.9,7.900 h,hdec,0.0,confere
+Perplexity,"C (3,2)",PPX02-C,P06,10.25,10.250 h,hdec,0.0,confere
+Perplexity,"C (3,2)",PPX02-C,P07,12.9,12.917 h,hdec,1.0,confere
+Perplexity,V0,HIST-V0,P01,4.0,4.000 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P02,4.0,4.000 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P03,5.75,5.750 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P04,6.75,6.750 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P05,8.5,8.500 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P06,11.25,11.250 h,hdec,0.0,confere
+Perplexity,V0,HIST-V0,P07,14.25,14.250 h,hdec,0.0,confere
+Perplexity,D,PPX02-D,P01,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,D,PPX02-D,P02,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,D,PPX02-D,P03,4.0,4.000 h,hdec,0.0,confere
+Perplexity,D,PPX02-D,P04,4.9,4.917 h,hdec,1.0,confere
+Perplexity,D,PPX02-D,P05,5.25,5.250 h,hdec,0.0,confere
+Perplexity,D,PPX02-D,P06,6.0,6.000 h,hdec,0.0,confere
+Perplexity,D,PPX02-D,P07,6.5,6.500 h,hdec,0.0,confere
+Perplexity,E,PPX02-E,P01,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,E,PPX02-E,P02,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,E,PPX02-E,P03,4.1,4.083 h,hdec,-1.0,confere
+Perplexity,E,PPX02-E,P04,4.9,4.917 h,hdec,1.0,confere
+Perplexity,E,PPX02-E,P05,5.75,5.750 h,hdec,0.0,confere
+Perplexity,E,PPX02-E,P06,7.0,7.000 h,hdec,0.0,confere
+Perplexity,E,PPX02-E,P07,7.3,7.333 h,hdec,2.0,confere
+Perplexity,F,PPX02-F,P01,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,F,PPX02-F,P02,3.2,3.167 h,hdec,-2.0,confere
+Perplexity,F,PPX02-F,P03,4.2,4.163 h,hdec,-2.2,confere
+Perplexity,F,PPX02-F,P04,4.9,4.917 h,hdec,1.0,confere
+Perplexity,F,PPX02-F,P05,6.1,6.062 h,hdec,-2.3,confere
+Perplexity,F,PPX02-F,P06,7.75,7.746 h,hdec,-0.2,confere
+Perplexity,F,PPX02-F,P07,7.5,7.506 h,hdec,0.3,confere
+Instinct,A,HIST-V3,P01,2h30,2h30 (150.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P02,3h45,3h45 (225.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P03,6h10,6h10 (370.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P04,8h15,8h15 (495.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P05,11h30,11h30 (690.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P06,14h45,14h45 (885.0 min),hmm,0.0,confere
+Instinct,A,HIST-V3,P07,18h55,18h55 (1135.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P01,4h,4h00 (240.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P02,4h,4h00 (240.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P03,5h45,5h45 (345.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P04,6h45,6h45 (405.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P05,8h30,8h30 (510.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P06,11h15,11h15 (675.0 min),hmm,0.0,confere
+Instinct,B,HIST-V0,P07,14h15,14h15 (855.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P01,2h,2h00 (120.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P02,2h45,2h45 (165.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P03,3h45,3h45 (225.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P04,5h,5h00 (300.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P05,6h30,6h30 (390.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P06,8h,8h00 (480.0 min),hmm,0.0,confere
+Instinct,C,INS02-C,P07,10h30,10h30 (630.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P01,3h05,3h05 (185.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P02,3h05,3h05 (185.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P03,3h50,3h50 (230.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P04,4h35,4h35 (275.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P05,4h55,4h55 (295.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P06,5h35,5h35 (335.0 min),hmm,0.0,confere
+Instinct,D,INS02-D,P07,6h,6h00 (360.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P01,2h47,2h47 (167.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P02,3h05,3h05 (185.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P03,3h50,3h50 (230.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P04,4h41,4h41 (281.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P05,5h37,5h37 (337.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P06,6h53,6h53 (413.0 min),hmm,0.0,confere
+Instinct,E,INS02-E,P07,7h54,7h54 (474.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P01,2h47,2h47 (167.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P02,3h05,3h05 (185.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P03,3h50,3h50 (230.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P04,4h41,4h41 (281.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P05,5h34,5h34 (334.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P06,6h32,6h32 (392.0 min),hmm,0.0,confere
+Instinct,F,INS02-F,P07,7h15,7h15 (435.0 min),hmm,0.0,confere

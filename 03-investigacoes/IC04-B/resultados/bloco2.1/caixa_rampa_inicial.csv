@@ -1,0 +1,7 @@
+cenario;servicos_inicio;servicos_alvo;meses_rampa;crescimento_pct_mes;necessidade_de_caixa;dia_do_pico;aviso
+rampa_10_a_100_em_1m;10;100;1;900.00;4606.05;62;"fundador executa (piloto); aquisição paga no ato; não é previsão"
+rampa_10_a_100_em_3m;10;100;3;115.44;4617.43;97;"fundador executa (piloto); aquisição paga no ato; não é previsão"
+rampa_10_a_100_em_6m;10;100;6;46.78;5248.24;181;"fundador executa (piloto); aquisição paga no ato; não é previsão"
+rampa_10_a_300_em_1m;10;300;1;2900.00;7757.22;62;"fundador executa (piloto); aquisição paga no ato; não é previsão"
+rampa_10_a_300_em_3m;10;300;3;210.72;6784.05;97;"fundador executa (piloto); aquisição paga no ato; não é previsão"
+rampa_10_a_300_em_6m;10;300;6;76.27;5271.64;153;"fundador executa (piloto); aquisição paga no ato; não é previsão"

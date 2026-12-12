@@ -1,0 +1,11 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://platform.claude.com/docs/en/about-claude/pricing
+
+| Claude Opus 4.1  | $15 / MTok | $75 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok |
+| Claude Opus 4  | $15 / MTok | $75 / MTok | $18.75 / MTok | $30 / MTok | $1.50 / MTok |
+| Claude Sonnet 5 | $2 / MTok | $10 / MTok | $2.50 / MTok | $4 / MTok | $0.20 / MTok |
+| Claude Sonnet 4.6 | $3 / MTok | $15 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok |
+| Claude Sonnet 4.5  | $3 / MTok | $15 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok |
+| Claude Sonnet 4  | $3 / MTok | $15 / MTok | $3.75 / MTok | $6 / MTok | $0.30 / MTok |
+| Claude Haiku 4.5 | $1 / MTok | $5 / MTok | $1.25 / MTok | $2 / MTok | $0.10 / MTok |
+

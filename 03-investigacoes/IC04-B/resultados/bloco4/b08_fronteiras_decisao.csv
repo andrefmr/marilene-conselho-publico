@@ -1,0 +1,13 @@
+parametro;leitura;cenario;valor_base_registro;fronteira;status;uso;natureza
+K-RET1;serviços por cliente mínimos;favoravel (B_max, visita + hora, A0);4;;sem_raiz_sempre_positiva;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+K-CAC1;CAC máximo por cliente;favoravel (B_max, visita + hora, A0);80;;sem_raiz_sempre_positiva;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+T07;fator real/estimado máximo;favoravel (B_max, visita + hora, A0);1.0;1.26;raiz_unica;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+preco_4h;preço mínimo para contribuição ≥ 0 após aquisição;favoravel;224.75;171.11;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"
+preco_6h;preço mínimo para contribuição ≥ 0 após aquisição;favoravel;245.75;222.36;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"
+preco_8h;preço mínimo para contribuição ≥ 0 após aquisição;favoravel;277.25;273.61;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"
+K-RET1;serviços por cliente mínimos;base (B_meio, visita + hora, A0);4;4.21;raiz_unica;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+K-CAC1;CAC máximo por cliente;base (B_meio, visita + hora, A0);80;76.01;raiz_unica;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+T07;fator real/estimado máximo;base (B_meio, visita + hora, A0);1.0;;sem_raiz_sempre_negativa;"referência para critérios; não é meta nem limite de aprovação";"sob hipóteses H; não comprovado"
+preco_4h;preço mínimo para contribuição ≥ 0 após aquisição;base;210.82;195.81;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"
+preco_6h;preço mínimo para contribuição ≥ 0 após aquisição;base;237.38;247.06;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"
+preco_8h;preço mínimo para contribuição ≥ 0 após aquisição;base;263.62;298.31;raiz_unica;"referência; a faixa B não é teto comercial";"sob hipóteses H; não comprovado"

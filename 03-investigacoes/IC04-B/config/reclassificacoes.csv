@@ -1,0 +1,12 @@
+id_ic04b;origem;classe_original;classe_ic04b;transformacao;motivo
+R04;IC04-A A11a;F;I;R02 dividido por 190,67 h/mês (44 × 52 / 12);conversão de unidade introduz premissa de jornada
+R05;IC04-A A10a;F;I;R01 dividido por 8h e por 4h;a CCT não fixa a duração do dia, então a hora é inferida em faixa
+R06;IC04-A A01a, A01b;D;I;valor declarado dividido pelas horas declaradas;segue a própria IC04-A, que marca essa conta como [I]
+R07;IC04-A A03b a A03d;D;I;preço declarado dividido pelas horas do pacote;cálculo sobre declaração
+R09;IC04-A A13d;I;I;sem mudança, base fixada em R$18,76 (integração);base escolhida para cenário, mínimo e máximo preservados
+C04;IC04-A linhas MC (preço × duração);F;I;ajuste por mínimos quadrados por fornecedor;regressão sobre preços de tela é inferência
+G01, G02, G03;IC04-A E01 a E02;F;F;entrada e saída agrupadas num mesmo parâmetro (mínimo = entrada, máximo = saída);agrupamento sem alterar valores
+P08;IC04-A E18a;F;F (base H);base = ponto médio de dois planos publicados;o ponto médio é escolha de cenário, não preço observado
+T01;IC03 v1.1 cenarios_esforco.csv;H (hipótese dos autores);H;sem mudança;resultados de modelos não validados
+K01 a K13;IC04-A K;L;L;não imputados, valores ficam vazios;regra do autor da IC04-A. Faixas H separadas (ver registro de lacunas) só servem para sensibilidade
+E13a, E21a a E28b;IC04-A E (L);L;L (com faixa H separada);faixa H criada em parâmetro próprio, a lacuna original continua L;comando B04: custo desconhecido não pode ser zero

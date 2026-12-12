@@ -1,0 +1,20 @@
+id;mudanca_v1.1;classe_antes;classe_depois;motivo (parecer)
+R05;rebatizado como conversão ilustrativa; base removida; proibido como âncora;I;I;01: CCT não é remuneração horária observada
+R08;justificativa sem âncora na CCT; faixa é grade, não limite;H;H;01
+C07;rotulado comparador A;H;H;01: A e C são comparadores
+C08;rotulado diretriz aprovada B (faixa de exploração);H;H;01: B é diretriz [P]
+C09;substituído por preço premium 4h = 250 (D) e criados C09b 6h = 280 e C09c 8h = 330;H;D;01: não misturar durações
+M01;denominador explícito (preço total, inclui reembolsos);H;H;02
+M01b, M01c, M04a, M04b;novos modos com denominadores explícitos;—;H;02
+M03;fixado em 1 (regra); valores < 1 só como contrafactual marcado no motor;H;H (regra);02
+F05b, F07b;componentes fixos separados (antes literais no código);—;F;04: sem valores implícitos
+F13, F15, F17;lacunas explícitas de split, transferência após franquia e antecipação;—;L;03
+F14, F16;substitutos H das lacunas F13 e F15;—;H;03
+F18, F19;franquia de transferências e estorno Pix do Asaas;—;F;03
+K-RET2;serviços por profissional na relação (antes 40 fixo no código);—;H;04
+K-CAC2;redefinido sem verificação (S01) e entrevista (S03); faixa 30/100/300;H;H;06: sem dupla contagem
+O01, O02;SUBSTITUÍDOS por categorias exclusivas O11 a O14;H;H (substituído);08: sem dupla contagem de perdas
+F09;delimitado como categoria exclusiva de fraude e contestação de pagamento;H;H;08
+G15, P12, P13, P14;evolução tecnológica, financeiro, fator terceiro e hora imputada do fundador;—;H;08
+W02, W03;crescimento e choque de estorno para picos de caixa;—;H;06
+todos;nova coluna base_origem (publicado, ponto_medio, escolha_H, derivado, regra, vazio);—;—;04

@@ -1,0 +1,83 @@
+servicos_mes;conta;categoria;item;classificacao;brl_mes;brl_por_servico;nota
+50;desembolso_piloto;Tecnologia;infraestrutura (hospedagem, banco, monitoramento);fixo;360.42;7.21;
+50;desembolso_piloto;Tecnologia;IA (tokens);variável;67.58;1.35;
+50;desembolso_piloto;Tecnologia;mensageria WhatsApp (BRL);variável;17.50;0.35;
+50;desembolso_piloto;Tecnologia;manutenção tecnológica;fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+50;desembolso_piloto;Tecnologia;evolução tecnológica;semivariável (decisão);0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+50;desembolso_piloto;Financeiro;cobrança (Pix/cartão);variável;188.37;3.77;
+50;desembolso_piloto;Financeiro;split, repasse por lote e conta ativa;semivariável;61.85;1.24;
+50;desembolso_piloto;Financeiro;fraude e contestação de pagamento;variável;31.62;0.63;
+50;desembolso_piloto;Financeiro;conciliação financeira;fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+50;desembolso_piloto;Comercial;aquisição de clientes (CAC amortizado);variável (investimento por coorte);1000.00;20.00;
+50;desembolso_piloto;Comercial;aquisição de profissionais (amortizada);variável (investimento por coorte);125.00;2.50;
+50;desembolso_piloto;Operacional;atendimento por serviço e por exceção;variável;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+50;desembolso_piloto;Operacional;perdas por exceção (4 categorias);variável;160.00;3.20;
+50;desembolso_piloto;Segurança;verificação documental e entrevista (na qualificação);variável por profissional nova;81.25;1.62;
+50;desembolso_piloto;Segurança;adequação inicial de dados e jurídico;investimento;208.33;4.17;investimento amortizado em 24 meses (H)
+50;desembolso_piloto;Administrativo;contabilidade;fixo;310.00;6.20;
+50;desembolso_piloto;Administrativo;jurídico recorrente;fixo;300.00;6.00;
+50;desembolso_piloto;Administrativo;seguro;fixo;150.00;3.00;
+50;desembolso_piloto;Administrativo;tributos sobre a receita (T-A);variável;216.20;4.32;
+50;desembolso_piloto;Administrativo;gestão e supervisão (substituição do fundador);fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+50;integral_delegavel;Tecnologia;infraestrutura (hospedagem, banco, monitoramento);fixo;360.42;7.21;
+50;integral_delegavel;Tecnologia;IA (tokens);variável;67.58;1.35;
+50;integral_delegavel;Tecnologia;mensageria WhatsApp (BRL);variável;17.50;0.35;
+50;integral_delegavel;Tecnologia;manutenção tecnológica;fixo;1440.00;28.80;
+50;integral_delegavel;Tecnologia;evolução tecnológica;semivariável (decisão);1200.00;24.00;
+50;integral_delegavel;Financeiro;cobrança (Pix/cartão);variável;188.37;3.77;
+50;integral_delegavel;Financeiro;split, repasse por lote e conta ativa;semivariável;61.85;1.24;
+50;integral_delegavel;Financeiro;fraude e contestação de pagamento;variável;31.62;0.63;
+50;integral_delegavel;Financeiro;conciliação financeira;fixo;500.00;10.00;
+50;integral_delegavel;Comercial;aquisição de clientes (CAC amortizado);variável (investimento por coorte);1000.00;20.00;
+50;integral_delegavel;Comercial;aquisição de profissionais (amortizada);variável (investimento por coorte);125.00;2.50;
+50;integral_delegavel;Operacional;atendimento por serviço e por exceção;variável;492.28;9.85;
+50;integral_delegavel;Operacional;perdas por exceção (4 categorias);variável;160.00;3.20;
+50;integral_delegavel;Segurança;verificação documental e entrevista (na qualificação);variável por profissional nova;81.25;1.62;
+50;integral_delegavel;Segurança;adequação inicial de dados e jurídico;investimento;208.33;4.17;investimento amortizado em 24 meses (H)
+50;integral_delegavel;Administrativo;contabilidade;fixo;310.00;6.20;
+50;integral_delegavel;Administrativo;jurídico recorrente;fixo;300.00;6.00;
+50;integral_delegavel;Administrativo;seguro;fixo;150.00;3.00;
+50;integral_delegavel;Administrativo;tributos sobre a receita (T-A);variável;216.20;4.32;
+50;integral_delegavel;Administrativo;gestão e supervisão (substituição do fundador);fixo;3000.00;60.00;
+50;integral_delegavel;Administrativo;degraus de FTE no caixa (contratados);semivariável (degraus);3153.79;63.08;"1 FTE; no caixa substitui as linhas de atendimento, gestão e conciliação"
+300;desembolso_piloto;Tecnologia;infraestrutura (hospedagem, banco, monitoramento);fixo;360.42;1.20;
+300;desembolso_piloto;Tecnologia;IA (tokens);variável;405.47;1.35;
+300;desembolso_piloto;Tecnologia;mensageria WhatsApp (BRL);variável;105.00;0.35;
+300;desembolso_piloto;Tecnologia;manutenção tecnológica;fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+300;desembolso_piloto;Tecnologia;evolução tecnológica;semivariável (decisão);0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+300;desembolso_piloto;Financeiro;cobrança (Pix/cartão);variável;1130.23;3.77;
+300;desembolso_piloto;Financeiro;split, repasse por lote e conta ativa;semivariável;371.10;1.24;
+300;desembolso_piloto;Financeiro;fraude e contestação de pagamento;variável;189.74;0.63;
+300;desembolso_piloto;Financeiro;conciliação financeira;fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+300;desembolso_piloto;Comercial;aquisição de clientes (CAC amortizado);variável (investimento por coorte);6000.00;20.00;
+300;desembolso_piloto;Comercial;aquisição de profissionais (amortizada);variável (investimento por coorte);750.00;2.50;
+300;desembolso_piloto;Operacional;atendimento por serviço e por exceção;variável;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+300;desembolso_piloto;Operacional;perdas por exceção (4 categorias);variável;960.00;3.20;
+300;desembolso_piloto;Segurança;verificação documental e entrevista (na qualificação);variável por profissional nova;487.50;1.62;
+300;desembolso_piloto;Segurança;adequação inicial de dados e jurídico;investimento;208.33;0.69;investimento amortizado em 24 meses (H)
+300;desembolso_piloto;Administrativo;contabilidade;fixo;310.00;1.03;
+300;desembolso_piloto;Administrativo;jurídico recorrente;fixo;300.00;1.00;
+300;desembolso_piloto;Administrativo;seguro;fixo;150.00;0.50;
+300;desembolso_piloto;Administrativo;tributos sobre a receita (T-A);variável;1297.17;4.32;
+300;desembolso_piloto;Administrativo;gestão e supervisão (substituição do fundador);fixo;0.00;0.00;"fundador executa: sem desembolso; ver memória econômica"
+300;integral_delegavel;Tecnologia;infraestrutura (hospedagem, banco, monitoramento);fixo;360.42;1.20;
+300;integral_delegavel;Tecnologia;IA (tokens);variável;405.47;1.35;
+300;integral_delegavel;Tecnologia;mensageria WhatsApp (BRL);variável;105.00;0.35;
+300;integral_delegavel;Tecnologia;manutenção tecnológica;fixo;1440.00;4.80;
+300;integral_delegavel;Tecnologia;evolução tecnológica;semivariável (decisão);1200.00;4.00;
+300;integral_delegavel;Financeiro;cobrança (Pix/cartão);variável;1130.23;3.77;
+300;integral_delegavel;Financeiro;split, repasse por lote e conta ativa;semivariável;371.10;1.24;
+300;integral_delegavel;Financeiro;fraude e contestação de pagamento;variável;189.74;0.63;
+300;integral_delegavel;Financeiro;conciliação financeira;fixo;500.00;1.67;
+300;integral_delegavel;Comercial;aquisição de clientes (CAC amortizado);variável (investimento por coorte);6000.00;20.00;
+300;integral_delegavel;Comercial;aquisição de profissionais (amortizada);variável (investimento por coorte);750.00;2.50;
+300;integral_delegavel;Operacional;atendimento por serviço e por exceção;variável;2953.69;9.85;
+300;integral_delegavel;Operacional;perdas por exceção (4 categorias);variável;960.00;3.20;
+300;integral_delegavel;Segurança;verificação documental e entrevista (na qualificação);variável por profissional nova;487.50;1.62;
+300;integral_delegavel;Segurança;adequação inicial de dados e jurídico;investimento;208.33;0.69;investimento amortizado em 24 meses (H)
+300;integral_delegavel;Administrativo;contabilidade;fixo;310.00;1.03;
+300;integral_delegavel;Administrativo;jurídico recorrente;fixo;300.00;1.00;
+300;integral_delegavel;Administrativo;seguro;fixo;150.00;0.50;
+300;integral_delegavel;Administrativo;tributos sobre a receita (T-A);variável;1297.17;4.32;
+300;integral_delegavel;Administrativo;gestão e supervisão (substituição do fundador);fixo;3000.00;10.00;
+300;integral_delegavel;Administrativo;degraus de FTE no caixa (contratados);semivariável (degraus);6307.58;21.03;"2 FTE; no caixa substitui as linhas de atendimento, gestão e conciliação"

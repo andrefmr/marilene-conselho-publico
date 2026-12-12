@@ -1,0 +1,10 @@
+variavel;parametros;por_que;como_medir_em_fase_autorizada;prioridade
+Serviços por cliente (retenção) e frequência;K-RET1, K-FREQ;"1º e 2º na sensibilidade; muda o sinal em todos os cenários";coortes reais de clientes por canal (após autorização);1
+CAC por canal;K-CAC1;"muda o sinal; define o CAC máximo";gasto e conversão por canal em piloto;2
+Líquido real por hora comprometida e aceite das profissionais;R08, R13, R22;define a atratividade e o preço necessário;registro pareado de visita (K01 a K03);3
+Duração real × estimada;T07;subdimensionamento inverte o sinal;registro de horários (D05);4
+Base tributária;X01 a X03;"muda o sinal em 6h e 8h; custo de verificação baixo";parecer profissional;5
+Incidência e perda por exceção;O11 a O14;muda o sinal;registro de eventos;6
+Aceitação de preço acima da amostra;C07 a C09, preço necessário;decide 6h e 8h;teste comercial autorizado, sem presumir;7
+Horas humanas por serviço e por exceção;O03 a O05, P07;define a escala delegável;registro de minutos do fundador;8
+Deslocamentos reais e agenda;R13, R24, R25;atratividade e duas visitas por dia;registro de trajetos;9

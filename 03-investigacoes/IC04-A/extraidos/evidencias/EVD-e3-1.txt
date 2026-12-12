@@ -1,0 +1,42 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://supabase.com/pricing
+
+### Free
+
+Perfect for passion projects & simple websites.
+
+$0
+
+/ month
+
+Free projects are paused after 1 week of inactivity. Limit of 2 active projects.
+
+Get started with:
+
+- Unlimited API requests
+- 50,000 monthly active users
+- 500 MB database size
+
+Shared CPU • 500 MB RAM
+- 5 GB egress
+- 5 GB cached egress
+- 1 GB file storage
+- Community support
+
+### Pro
+
+Most Popular
+
+For production applications with the power to scale.
+
+From
+
+$25
+
+/ month
+
+First project included. Additional from $10/mo. See how pricing scales
+
+Everything in the Free Plan, plus:
+
+- 100,000 monthly active users

@@ -1,0 +1,43 @@
+modelo,modalidade,frequencia,condicao,extras,avisos
+HIST-V3,pesada,recorrente,normal,geladeira,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária
+HIST-V3,pesada,avulsa,normal,armarios+janelas,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária
+HIST-V3,convencional,avulsa,acumulada,nenhum,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária
+HIST-V3,convencional,recorrente,acumulada,nenhum,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária
+HIST-V3,pre_mudanca,avulsa,normal,armarios,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária
+HIST-V3,convencional,avulsa,normal,varanda,área (5 min/m²) somada a +45 por banheiro extra: possível dupla contagem da área sanitária | varanda dentro do m² já entra na área
+CLA02-D,pesada,recorrente,normal,geladeira,geladeira já incluído(s) na pesada pelo autor: não somar como extra
+CLA02-D,pesada,avulsa,normal,armarios+janelas,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | armarios, janelas já incluído(s) na pesada pelo autor: não somar como extra"
+CLA02-D,convencional,avulsa,acumulada,nenhum,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | o autor não define fator de condição separado: condição está no ×1,2"
+CLA02-D,convencional,recorrente,acumulada,nenhum,"o autor não define fator de condição separado: condição está no ×1,2"
+CLA02-D,pre_mudanca,avulsa,normal,armarios,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | armarios já incluído(s) na pesada pelo autor: não somar como extra"
+CLA02-D,convencional,avulsa,normal,varanda,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator"
+CLA02-E,pesada,recorrente,normal,geladeira,geladeira já incluído(s) na pesada pelo autor: não somar como extra
+CLA02-E,pesada,avulsa,normal,armarios+janelas,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | armarios, janelas já incluído(s) na pesada pelo autor: não somar como extra"
+CLA02-E,convencional,avulsa,acumulada,nenhum,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | o autor não define fator de condição separado: condição está no ×1,2"
+CLA02-E,convencional,recorrente,acumulada,nenhum,"o autor não define fator de condição separado: condição está no ×1,2"
+CLA02-E,pre_mudanca,avulsa,normal,armarios,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | armarios já incluído(s) na pesada pelo autor: não somar como extra"
+CLA02-E,convencional,avulsa,normal,varanda,"×1,2 do Claude cobre avulsa, primeira visita e >30 dias sem faxina: frequência e condição no mesmo fator | varanda pequena já está na metragem informada (Claude/Instinct): somar só se for lavada ou estiver fora do m²"
+GPT02-E,pesada,recorrente,normal,geladeira,multiplicadores por componente: extras de interiores devem ser dimensionados à parte (autor)
+GPT02-E,pesada,avulsa,normal,armarios+janelas,multiplicadores por componente: extras de interiores devem ser dimensionados à parte (autor)
+GPT02-E,convencional,avulsa,acumulada,nenhum,nenhum aviso
+GPT02-E,convencional,recorrente,acumulada,nenhum,o autor alerta: não aplicar desconto de frequência e de condição ao mesmo tempo (aqui só condição é aplicada)
+GPT02-E,pre_mudanca,avulsa,normal,armarios,multiplicadores por componente: extras de interiores devem ser dimensionados à parte (autor)
+GPT02-E,convencional,avulsa,normal,varanda,varanda pequena já está na metragem informada (Claude/Instinct): somar só se for lavada ou estiver fora do m²
+INS02-D,pesada,recorrente,normal,geladeira,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-D,pesada,avulsa,normal,armarios+janelas,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-D,convencional,avulsa,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-D,convencional,recorrente,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-D,pre_mudanca,avulsa,normal,armarios,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-D,convencional,avulsa,normal,varanda,nenhum aviso
+INS02-E,pesada,recorrente,normal,geladeira,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-E,pesada,avulsa,normal,armarios+janelas,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-E,convencional,avulsa,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-E,convencional,recorrente,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-E,pre_mudanca,avulsa,normal,armarios,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-E,convencional,avulsa,normal,varanda,varanda pequena já está na metragem informada (Claude/Instinct): somar só se for lavada ou estiver fora do m²
+INS02-F,pesada,recorrente,normal,geladeira,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-F,pesada,avulsa,normal,armarios+janelas,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-F,convencional,avulsa,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-F,convencional,recorrente,acumulada,nenhum,"s = 1,25 só sobre a parte variável (W+U), não sobre os 15 min fixos"
+INS02-F,pre_mudanca,avulsa,normal,armarios,o autor não define multiplicador de pesada/pré-mudança: ajustar módulos por escopo; resultado AUSENTE
+INS02-F,convencional,avulsa,normal,varanda,varanda pequena já está na metragem informada (Claude/Instinct): somar só se for lavada ou estiver fora do m²

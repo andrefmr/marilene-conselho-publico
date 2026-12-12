@@ -1,0 +1,5 @@
+caso;status;raizes;descontinuidades;tangencias_suspeitas;raiz_no_limite
+degrau com troca de sinal (não é raiz);descontinuidade_sem_raiz;;2.5000;;False
+tangência (raiz dupla fora da grade, sem troca de sinal);sem_raiz_sempre_positiva;;;2.0000;False
+raiz no limite do domínio;raiz_unica;5.0000;;;True
+duas raízes;multiplas_raizes;1.0000 3.0000;;;False

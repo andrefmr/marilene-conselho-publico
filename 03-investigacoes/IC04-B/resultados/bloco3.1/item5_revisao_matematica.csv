@@ -1,0 +1,8 @@
+verificacao;antes;depois;diferenca;conclusao
+horas humanas ponderadas pelo mix vs cenário de 4h (Bloco 3);7244.91;7244.91;0.00;"procedente como risco, sem impacto hoje: minutos de suporte e exceções não dependem da duração no registro; a ponderação explícita passa a ser usada"
+busca de equilíbrio em grade de 10 e só primeiro ponto (Bloco 3);grade 10, primeiro N;varredura inteira 1..LIM-N, todos os intervalos;ver delegacao_progressiva_resumo.csv;"procedente; corrigido"
+8h em dois dias: líquido por hora comprometida da profissional;21.32;16.38;-4.94;"procedente: o Bloco 3 contava um deslocamento e uma alimentação para dois dias; corrigido com dias_por_servico"
+8h em dois dias: contribuição da Marilene;-67.35;-67.35;0.00;sem mudança para a Marilene (reembolso já era dobrado no Bloco 3)
+8h duas profissionais: líquido por hora comprometida da profissional;16.30;16.30;0.00;sem erro: deslocamento e transporte já eram por profissional
+8h duas profissionais: contribuição da Marilene;-88.91;-88.91;0.00;sem mudança para a Marilene (reembolso já era dobrado no Bloco 3)
+parâmetros materiais no código do Bloco 3;"D(2) e D(150) no adverso; D(468), D(12), D('10.32') na pesada; D(10) na rampa (2.1); 3000 e passo 10";CEN-ADV-RET, CEN-ADV-CAC, PES-P, PES-HP, PES-ESF, W06, LIM-N no registro v3.1;valores iguais;"procedente; corrigido no código novo; Bloco 3 preservado"

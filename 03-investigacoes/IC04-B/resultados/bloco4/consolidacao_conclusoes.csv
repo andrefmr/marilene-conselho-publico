@@ -1,0 +1,19 @@
+conclusao_original;onde;situacao;revista_em;motivo;preservacao
+Funções de contribuição lineares;Bloco 1, docs/02 §6;corrigida;Bloco 1.1, item 07;"divisão por (1 − t) e trechos; varredura + bisseção";resultado original preservado no commit e no CSV do bloco de origem
+R05 (CCT/8h) como âncora de R08;Bloco 1;substituída;Bloco 1.1, item 01;"CCT só em BRL/dia; R05 ilustrativa";resultado original preservado no commit e no CSV do bloco de origem
+C09 premium 250–330 como faixa de 4h;Bloco 1;substituída;Bloco 1.1;separada por duração: C09, C09b, C09c;resultado original preservado no commit e no CSV do bloco de origem
+Motor fluxos.py com valores padrão;Bloco 1;substituída;Bloco 1.1, item 04;motor.py sem valores implícitos;resultado original preservado no commit e no CSV do bloco de origem
+IA, mensagens e câmbio pesam pouco;Blocos 1 e 2;condicionada;"Bloco 1.1; Bloco 3.1, item 6";vale só para o variável e depende do modelo de IA: até 24% da receita;resultado original preservado no commit e no CSV do bloco de origem
+resultado_caixa_piloto (mensal);Bloco 1.1;corrigida (errata);Bloco 2.1, item 2;"usava CAC amortizado; mensal_v2 separa quatro leituras";resultado original preservado no commit e no CSV do bloco de origem
+Degrau de FTE ao custo de SAC para todas as funções;Bloco 2, B04;corrigida (errata);Bloco 2.1, item 5;custo por função;resultado original preservado no commit e no CSV do bloco de origem
+Mediana → maior como faixa B de mercado;Bloco 2, B02;condicionada;Bloco 2.1, item 1;"amostra não representativa; promoções separadas";resultado original preservado no commit e no CSV do bloco de origem
+A faixa B sustenta… / exige preço acima de B;Bloco 3, B05;substituída;Bloco 3.1, item 1;"B não é limite nem teto comercial; preço necessário por meta";resultado original preservado no commit e no CSV do bloco de origem
+6h e 8h negativas;Blocos 2 e 3;condicionada;Bloco 3.1, itens 1 e 6;"dependente de parâmetros; não recomendar exclusão";resultado original preservado no commit e no CSV do bloco de origem
+8h em dois dias: R$21,32/h comprometida;Bloco 3;corrigida (errata);Bloco 3.1, item 5;"um deslocamento por dia; correto R$16,38";resultado original preservado no commit e no CSV do bloco de origem
+Menor escala por grade de 10, só primeiro ponto;Bloco 3;substituída;Bloco 3.1, item 5;varredura inteira, todos os intervalos;resultado original preservado no commit e no CSV do bloco de origem
+Delegação integral só no favorável, ~290/mês;Bloco 3;condicionada;Bloco 3.1, item 3;"alternativas progressivas; A4/A5 em degraus nunca são as melhores na grade";resultado original preservado no commit e no CSV do bloco de origem
+Desconto de recorrência;Bloco 3;reforçada;Bloco 3.1, item 4;piora o caixa mesmo com retenção maior (hipótese);resultado original preservado no commit e no CSV do bloco de origem
+A2 como melhor alternativa de delegação;Bloco 3.1, item 3;condicionada (Bloco 4);Bloco 4, consolidação;"melhor entre as simuladas ≠ rentável e operacionalmente disponível: 'por demanda' e P13 não verificados; no base o resultado com o fundador precificado só fica positivo perto de 2.000/mês";resultado original preservado no commit e no CSV do bloco de origem
+Equilíbrio de caixa A0 no base: 127/mês;Bloco 3.1, item 3;condicionada;Bloco 4, auditoria A2;"entrevista da profissional feita pelo fundador contada como caixa; como trabalho do fundador, 111/mês; ambas publicadas";resultado original preservado no commit e no CSV do bloco de origem
+Ranking de variáveis dominantes;"Bloco 3, B06; Bloco 3.1, item 6";condicionada;Bloco 4, auditoria A5;mix de durações muda o sinal no base e não estava na sensibilidade;resultado original preservado no commit e no CSV do bloco de origem
+Ordem das medições;Bloco 3.1, item 6;substituída (como proposta);Bloco 4, B08;"quatro critérios separados; pré-piloto primeiro; retenção começa cedo e conclui por último";resultado original preservado no commit e no CSV do bloco de origem

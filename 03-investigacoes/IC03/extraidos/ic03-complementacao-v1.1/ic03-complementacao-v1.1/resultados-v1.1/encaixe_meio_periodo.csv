@@ -1,0 +1,8 @@
+modelo,n_cenarios_calculaveis,bloco30_<=_4h,bloco30_<=_4h30,bloco30_<=_5h,aviso
+HIST-V3,28,4,4,5,contagem sobre cenários sintéticos; não é proporção de pedidos
+CLA02-D,28,4,6,10,contagem sobre cenários sintéticos; não é proporção de pedidos
+CLA02-E,28,4,5,6,contagem sobre cenários sintéticos; não é proporção de pedidos
+GPT02-E,28,5,8,13,contagem sobre cenários sintéticos; não é proporção de pedidos
+INS02-D,28,10,14,21,contagem sobre cenários sintéticos; não é proporção de pedidos
+INS02-E,28,7,11,16,contagem sobre cenários sintéticos; não é proporção de pedidos
+INS02-F,28,7,13,16,contagem sobre cenários sintéticos; não é proporção de pedidos

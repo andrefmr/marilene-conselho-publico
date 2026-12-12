@@ -1,0 +1,7 @@
+modo;preco_lista;cliente_paga;repasse;reembolsos;receita_marilene;comissao_efetiva_sobre_preco_pct;comissao_efetiva_sobre_servico_pct;acrescimo_efetivo_sobre_repasse_pct;margem_contribuicao_sobre_receita_pct;contribuicao_economica;contribuicao_apos_aquisicao;aviso
+comissao_total;173.45;173.45;120.00;18.76;34.69;20.00;22.43;28.91;28.90;10.03;-14.10;"ponto H ilustrativo (4h, registro base); não é proposta"
+comissao_sem_reembolso;168.76;168.76;120.00;18.76;30.00;17.78;20.00;25.00;19.83;5.95;-18.18;"ponto H ilustrativo (4h, registro base); não é proposta"
+acrescimo_repasse;168.76;168.76;120.00;18.76;30.00;17.78;20.00;25.00;19.83;5.95;-18.18;"ponto H ilustrativo (4h, registro base); não é proposta"
+fixa;168.76;168.76;120.00;18.76;30.00;17.78;20.00;25.00;19.83;5.95;-18.18;"ponto H ilustrativo (4h, registro base); não é proposta"
+hibrido;163.20;163.20;120.00;18.76;24.44;14.98;16.92;20.37;4.57;1.12;-23.01;"ponto H ilustrativo (4h, registro base); não é proposta"
+preco_fechado;205.00;205.00;120.00;18.76;66.24;32.31;35.57;55.20;56.55;37.46;13.33;"ponto H ilustrativo (4h, registro base); não é proposta"

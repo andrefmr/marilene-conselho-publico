@@ -1,0 +1,4 @@
+horas;n_ofertas;precos;A_menor_preco;B_min;B_max;B_meio;C_premium_declarado;classe;aviso
+4;5;160.00 169.00 196.90 200.00 224.75;160.00;196.90;224.75;210.825;250;I (A, B) / D (C);"preço de tela, escopos e perfis não idênticos; B é diretriz [P], faixa não é preço"
+6;5;205.00 220.00 229.00 242.90 245.75;205.00;229.00;245.75;237.375;280;I (A, B) / D (C);"preço de tela, escopos e perfis não idênticos; B é diretriz [P], faixa não é preço"
+8;3;245.00 250.00 277.25;245.00;250.00;277.25;263.625;330;I (A, B) / D (C);"preço de tela, escopos e perfis não idênticos; B é diretriz [P], faixa não é preço"

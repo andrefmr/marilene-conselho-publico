@@ -1,0 +1,1025 @@
+Donamaid | São Paulo capital | 11/12/2026
+Transcrição dos resultados exibidos; valores não são totais de compra.
+R: convencional; P: pesada; V: mudança; C: versão cidade; E: extras.
+Dígitos: quartos e banheiros após a agregação de lavabos.
+
+{
+  "C11": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "4 horas · R$ 196,90  (recomendado)",
+    "notas": [
+      "Recomendamos 4 horas para 1 quarto e 1 banheiro.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90  (recomendado)",
+      "5 horas · R$ 219,90",
+      "6 horas · R$ 242,90",
+      "7 horas · R$ 265,90",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "C22": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "5 horas · R$ 219,90  (recomendado)",
+    "notas": [
+      "Recomendamos 5 horas para 2 quartos e 2 banheiros.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90",
+      "5 horas · R$ 219,90  (recomendado)",
+      "6 horas · R$ 242,90",
+      "7 horas · R$ 265,90",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "C32": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "6 horas · R$ 242,90  (recomendado)",
+    "notas": [
+      "Recomendamos 6 horas para 3 quartos e 2 banheiros.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90",
+      "5 horas · R$ 219,90",
+      "6 horas · R$ 242,90  (recomendado)",
+      "7 horas · R$ 265,90",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "C33": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "6 horas · R$ 242,90  (recomendado)",
+    "notas": [
+      "Recomendamos 6 horas para 3 quartos e 3 banheiros.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90",
+      "5 horas · R$ 219,90",
+      "6 horas · R$ 242,90  (recomendado)",
+      "7 horas · R$ 265,90",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "C34": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "7 horas · R$ 265,90  (recomendado)",
+    "notas": [
+      "Recomendamos 7 horas para 3 quartos e 4 banheiros.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90",
+      "5 horas · R$ 219,90",
+      "6 horas · R$ 242,90",
+      "7 horas · R$ 265,90  (recomendado)",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "C44": {
+    "cidade": "São Paulo · SP",
+    "selecao_exibida": "7 horas · R$ 265,90  (recomendado)",
+    "notas": [
+      "Recomendamos 7 horas para 4 quartos e 4 banheiros.",
+      "Você escolhe a data, horário de início e o profissional no próximo passo."
+    ],
+    "opcoes": [
+      "1 hora · R$ 127,90",
+      "2 horas · R$ 150,90",
+      "3 horas · R$ 173,90",
+      "4 horas · R$ 196,90",
+      "5 horas · R$ 219,90",
+      "6 horas · R$ 242,90",
+      "7 horas · R$ 265,90  (recomendado)",
+      "8 horas · R$ 288,90"
+    ]
+  },
+  "Earm": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nArmários por dentro\n45min\nTotal estimado\n3h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Ebase": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n3h 10min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Efog": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nFogão por dentro\n30min\nTotal estimado\n3h 40min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Egel": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nGeladeira por dentro\n30min\nTotal estimado\n3h 40min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Ejan": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nJanelas e vidros\n30min\nTotal estimado\n3h 40min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Elav": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n2x banheiros\n1h 30min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n3h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "Esoma": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n5 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nJanelas e vidros\n30min\nGeladeira por dentro\n30min\nArmários por dentro\n45min\nTotal estimado\n4h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": true,
+        "text": "5 horas · R$ 219,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "219,90"
+  },
+  "Evar": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nVaranda ou sacada\n20min\nTotal estimado\n3h 30min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "P11": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n6 horas\nResidencial · Limpeza pesada\n1x quartos ou salas\n53min\n1x banheiros\n1h 19min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n5h 33min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": true,
+        "text": "6 horas · R$ 242,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "242,90"
+  },
+  "P22": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8 horas\nResidencial · Limpeza pesada\n2x quartos ou salas\n1h 45min\n2x banheiros\n2h 38min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n7h 44min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "P32": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nResidencial · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n2x banheiros\n2h 38min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n8h 36min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "P33": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nResidencial · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n3x banheiros\n3h 56min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n9h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "P34": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nResidencial · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n4x banheiros\n5h 15min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n11h 14min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "P44": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nResidencial · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n4x quartos ou salas\n3h 30min\n4x banheiros\n5h 15min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n12h 6min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "R11": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n4 horas\nResidencial · Limpeza padrão\n1x quartos ou salas\n30min\n1x banheiros\n45min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n3h 10min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": true,
+        "text": "4 horas · R$ 196,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "196,90"
+  },
+  "R22": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n5 horas\nResidencial · Limpeza padrão\n2x quartos ou salas\n1h\n2x banheiros\n1h 30min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n4h 25min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": true,
+        "text": "5 horas · R$ 219,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "219,90"
+  },
+  "R32": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n5 horas\nResidencial · Limpeza padrão\n3x quartos ou salas\n1h 30min\n2x banheiros\n1h 30min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n4h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": true,
+        "text": "5 horas · R$ 219,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "219,90"
+  },
+  "R33": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n6 horas\nResidencial · Limpeza padrão\n3x quartos ou salas\n1h 30min\n3x banheiros\n2h 15min\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n5h 40min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": true,
+        "text": "6 horas · R$ 242,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "242,90"
+  },
+  "R34": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n7 horas\nResidencial · Limpeza padrão\n3x quartos ou salas\n1h 30min\n4x banheiros\n3h\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n6h 25min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": true,
+        "text": "7 horas · R$ 265,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "265,90"
+  },
+  "R44": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n7 horas\nResidencial · Limpeza padrão\n4x quartos ou salas\n2h\n4x banheiros\n3h\n1x sala de estar ou recepção\n35min\n1x cozinha ou copa\n1h\n1x área de serviço\n20min\nTotal estimado\n6h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": true,
+        "text": "7 horas · R$ 265,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "265,90"
+  },
+  "V11": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n6 horas\nMudança · Limpeza pesada\n1x quartos ou salas\n53min\n1x banheiros\n1h 19min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n5h 33min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": true,
+        "text": "6 horas · R$ 242,90 (sugerido)"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": false,
+        "text": "8 horas · R$ 288,90"
+      }
+    ],
+    "preco_exibido": "242,90"
+  },
+  "V22": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8 horas\nMudança · Limpeza pesada\n2x quartos ou salas\n1h 45min\n2x banheiros\n2h 38min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n7h 44min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "V32": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nMudança · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n2x banheiros\n2h 38min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n8h 36min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "V33": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nMudança · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n3x banheiros\n3h 56min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n9h 55min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "V34": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nMudança · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n3x quartos ou salas\n2h 38min\n4x banheiros\n5h 15min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n11h 14min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  },
+  "V44": {
+    "cidade": "São Paulo · SP",
+    "resumo": "Duração sugerida\n8+ horas\nMudança · Limpeza pesada\n\nSua limpeza passa de 8 horas. Recomendamos dividir em dois dias ou contratar duas diaristas.\n\n4x quartos ou salas\n3h 30min\n4x banheiros\n5h 15min\n1x sala de estar ou recepção\n1h 1min\n1x cozinha ou copa\n1h 45min\n1x área de serviço\n35min\nTotal estimado\n12h 6min",
+    "opcoes": [
+      {
+        "chosen": false,
+        "text": "2 horas · R$ 150,90"
+      },
+      {
+        "chosen": false,
+        "text": "3 horas · R$ 173,90"
+      },
+      {
+        "chosen": false,
+        "text": "4 horas · R$ 196,90"
+      },
+      {
+        "chosen": false,
+        "text": "5 horas · R$ 219,90"
+      },
+      {
+        "chosen": false,
+        "text": "6 horas · R$ 242,90"
+      },
+      {
+        "chosen": false,
+        "text": "7 horas · R$ 265,90"
+      },
+      {
+        "chosen": true,
+        "text": "8 horas · R$ 288,90 (sugerido)"
+      }
+    ],
+    "preco_exibido": "288,90"
+  }
+}

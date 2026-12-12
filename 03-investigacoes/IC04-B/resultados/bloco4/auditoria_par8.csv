@@ -1,0 +1,38 @@
+item_par8;verificacao;resultado;detalhe;tratamento
+dupla contagem;conservação do dinheiro na grade cenário × duração × estrutura × modo de monetização × profissionais × desconto: cobrado = repasse + reembolsos + gorjeta + receita da Marilene;ok;"432 combinações; maior diferença 0.000000";
+fórmulas;preços necessários do Bloco 3.1 entregam os dois alvos ao serem recalculados (96 linhas);ok;maior desvio 0.0345 (tolerância 0,05 por arredondamento a centavos);
+unidades;"percentuais em [0, 100]; valores monetários, minutos, horas e meses não negativos (registro v4)";ok;"169 parâmetros; problemas: nenhum";
+unidades;todo parâmetro tem unidade declarada;ok;sem unidade: nenhum;
+unidades;conversão USD→BRL = câmbio × (1 + spread) × (1 + IOF), aplicada uma vez;ok;US$1 = R$6.0069;
+sinais;preço maior aumenta a contribuição;ok;"Δcontribuição 18.39; Δlíquido/h 0.00";
+sinais;repasse por visita maior reduz a contribuição e aumenta o líquido;ok;"Δcontribuição -9.42; Δlíquido/h 1.60";
+sinais;CAC maior reduz a contribuição;ok;"Δcontribuição -5.00; Δlíquido/h 0.00";
+sinais;retenção maior aumenta a contribuição;ok;"Δcontribuição 6.67; Δlíquido/h 0.00";
+sinais;subdimensionamento (T07 > 1) reduz a contribuição sem cobrar da cliente (D05);ok;"Δcontribuição -18.85; Δlíquido/h 0.91";
+sinais;"superdimensionamento (T07 < 1): conclusão antecipada não reduz o repasse (D05); o líquido por hora comprometida sobe porque o tempo cai";ok;"Δcontribuição 0.00; Δlíquido/h 2.50";
+sinais;alíquota maior reduz a contribuição;ok;"Δcontribuição -3.10; Δlíquido/h 0.00";
+sinais;deslocamento maior reduz o líquido por hora comprometida;ok;"Δcontribuição 0.00; Δlíquido/h -1.26";
+sinais;erro de dimensionamento da Marilene não é cobrado da cliente (D05);ok;preço fechado preservado;
+comportamentos esperados;adverso: resultado econômico piora com o volume (escala não salva contribuição negativa);ok;100/300/1000: [-17708, -38603, -111736];
+dupla contagem;fundador e substituto não somam horas na mesma tarefa: A0 e A1 têm as mesmas horas totais;ok;227.80 h × 227.80 h;
+comportamentos esperados;desconto financiado pela Marilene preserva o repasse (parecer 1, item 02);ok;repasse 130.00 = 130.00;
+comportamentos esperados;duas profissionais em 8h custam mais que uma (Bloco 3.1, robusta);ok;-31.89 × -84.90;
+casos extremos;premissa inválida é recusada: zero dias por serviço;ok;PremissaInvalida ou erro aritmético explícito;
+casos extremos;premissa inválida é recusada: zero profissionais;ok;PremissaInvalida ou erro aritmético explícito;
+casos extremos;premissa inválida é recusada: retenção zero;ok;PremissaInvalida ou erro aritmético explícito;
+casos extremos;volume zero: caixa = − custos externos fixos (sem receita, sem variáveis);ok;caixa -1120.42;
+casos extremos;lacuna (classe L) gera erro ao ser lida como número: vazio ≠ zero;ok;X01;
+arredondamentos;saídas do Bloco 4 com no máximo 2 casas decimais (centavos só na gravação);ok;0 colunas fora do padrão: [];
+arredondamentos;desembolso líquido publicado recompõe-se pelos componentes publicados;ok;maior diferença 0;
+consistência entre tabelas;caixa estável do Bloco 4 = caixa com degraus do Bloco 3.1 + entrevista da profissional (130/mês, A0, base);ok;3.1 29.86 + entrevista 162.50 = B4 192.36;
+consistência entre tabelas;entrevista da profissional feita pelo fundador classificada do mesmo modo em todos os blocos;ACHADO;"motor e caixa (Blocos 1.1 a 3.1): caixa a R$50/h; coortes (3.1) e Bloco 4: trabalho do fundador. Equilíbrio de caixa A0 base: 127/mês (3.1) × 111/mês (classificação do B4); R$1.25 por serviço";"achado A2: classificação conservadora nos blocos anteriores; resultados publicados preservados; Bloco 4 usa a classificação das coortes; não muda nenhuma conclusão qualitativa"
+consistência entre tabelas;equilíbrio de caixa A0 base: varredura inteira (3.1) dentro do passo da grade de 10 (Bloco 3);ok;"3.1: 127; Bloco 3: 130";
+consistência entre tabelas;IDs comuns v2.1 → v3.1 sem mudança de valor ou classe;ok;divergentes: nenhum;
+consistência entre tabelas;IDs comuns v3.1 → v4 sem mudança de valor ou classe;ok;divergentes: nenhum;
+consistência entre tabelas;CAC máximo do mix (Bloco 4) menor que o CAC máximo da cliente só de 4h (Bloco 3): medidas diferentes, ambas coerentes;ok;mix 76.01 × 4h 135.23;rotular sempre a base (mix × 4h) ao citar o CAC máximo
+consistência entre tabelas;CSVs publicados dos Blocos 1 a 3.1 intactos (manifesto);ok;47 idênticos, 0 diferentes;
+comportamentos esperados;variável fora do ranking de sensibilidade do Bloco 3 que muda o sinal: mix de durações;ACHADO;"contribuição após aquisição, base, A0: 4h 13.81; 6h -8.91; 8h -31.89; mix 50/35/15 -1.00";"achado A5: mix de durações é variável dominante não ranqueada; incluída no B08 como M15"
+metodologia;parâmetros K da IC04-A não imputados (vazio = desconhecido);ok;K com valor: nenhum;
+metodologia;todo parâmetro com classe F/D/I/H/L;ok;169 parâmetros;
+metodologia;nenhuma probabilidade atribuída nos resultados;ok;arquivos: nenhum;
+metodologia;"toda saída do B07/B08 marcada 'sob hipóteses H; não comprovado'";ok;sem marca: nenhum;

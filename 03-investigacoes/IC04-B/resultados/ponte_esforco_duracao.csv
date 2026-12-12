@@ -1,0 +1,61 @@
+cenario_ic03;m2;config_ic03;config_mercado;config_igual;modalidade;plataforma;horas_tela;profissionais_tela;horas_profissional_tela;preco_tela;brl_por_hora_profissional_tela;esforco_ic03_menor_h;esforco_ic03_intermediario_h;esforco_ic03_maior_h;tela_sobre_intermediario;tela_dentro_da_faixa_ic03;donamaid_tempo_estimado_h;aviso
+P01;30;1q1b0L;1q1b0L;sim;convencional;Contrataly;3;1;3;143.00;47.67;2.78;2.98;3.80;1.01;dentro;;
+P01;30;1q1b0L;1q1b0L;sim;convencional;Diarista Estrela;4;não informado;4;200.00;50.00;2.78;2.98;3.80;1.34;acima;;
+P01;30;1q1b0L;1q1b0L;sim;convencional;Donamaid;4;não informado;4;196.90;49.22;2.78;2.98;3.80;1.34;acima;3.17;circular: CLA02-D é a fórmula da Donamaid
+P01;30;1q1b0L;1q1b0L;sim;convencional;Donamaid;4;não informado;4;196.90;49.22;2.78;2.98;3.80;1.34;acima;;circular: CLA02-D é a fórmula da Donamaid
+P01;30;1q1b0L;1q1b0L;sim;convencional;Houser;4;não informado;4;;;2.78;2.98;3.80;1.34;acima;;
+P01;30;1q1b0L;1q1b0L;sim;convencional;Maria Brasileira;4;1;4;224.75;56.19;2.78;2.98;3.80;1.34;acima;;
+P01;30;1q1b0L;1q1b0L;sim;convencional;SOS Diaristas;4;não informado;4;160.00;40.00;2.78;2.98;3.80;1.34;acima;;
+P01;30;1q1b0L;1q1b0L;sim;pesada;Contrataly;7.5;1;7.5;288.00;38.40;4.13;5.81;6.65;1.29;acima;;
+P01;30;1q1b0L;1q1b0L;sim;pesada;Donamaid;6;não informado;6;242.90;40.48;4.13;5.81;6.65;1.03;dentro;5.55;circular: CLA02-D é a fórmula da Donamaid
+P01;30;1q1b0L;1q1b0L;sim;pre_mudanca;Contrataly;8.5;1;8.5;392.00;46.12;3.95;5.81;6.65;1.46;acima;;
+P01;30;1q1b0L;1q1b0L;sim;pre_mudanca;Donamaid;6;não informado;6;242.90;40.48;3.95;5.81;6.65;1.03;dentro;5.55;circular: CLA02-D é a fórmula da Donamaid
+P02;45;1q1b0L;1q1b0L;sim;convencional;Contrataly;3;1;3;143.00;47.67;3.08;3.12;3.80;0.96;abaixo;;
+P02;45;1q1b0L;1q1b0L;sim;convencional;Diarista Estrela;6;não informado;6;220.00;36.67;3.08;3.12;3.80;1.92;acima;;
+P02;45;1q1b0L;1q1b0L;sim;convencional;Donamaid;4;não informado;4;196.90;49.22;3.08;3.12;3.80;1.28;acima;3.17;circular: CLA02-D é a fórmula da Donamaid
+P02;45;1q1b0L;1q1b0L;sim;convencional;Donamaid;4;não informado;4;196.90;49.22;3.08;3.12;3.80;1.28;acima;;circular: CLA02-D é a fórmula da Donamaid
+P02;45;1q1b0L;1q1b0L;sim;convencional;Houser;4;não informado;4;;;3.08;3.12;3.80;1.28;acima;;
+P02;45;1q1b0L;1q1b0L;sim;convencional;Maria Brasileira;4;1;4;224.75;56.19;3.08;3.12;3.80;1.28;acima;;
+P02;45;1q1b0L;1q1b0L;sim;convencional;SOS Diaristas;4;não informado;4;160.00;40.00;3.08;3.12;3.80;1.28;acima;;
+P02;45;1q1b0L;1q1b0L;sim;pesada;Contrataly;7.5;1;7.5;288.00;38.40;4.51;6.44;6.65;1.16;acima;;
+P02;45;1q1b0L;1q1b0L;sim;pesada;Donamaid;6;não informado;6;242.90;40.48;4.51;6.44;6.65;0.93;dentro;5.55;circular: CLA02-D é a fórmula da Donamaid
+P02;45;1q1b0L;1q1b0L;sim;pre_mudanca;Contrataly;8.5;1;8.5;392.00;46.12;4.36;6.44;6.65;1.32;acima;;
+P02;45;1q1b0L;1q1b0L;sim;pre_mudanca;Donamaid;6;não informado;6;242.90;40.48;4.36;6.44;6.65;0.93;dentro;5.55;circular: CLA02-D é a fórmula da Donamaid
+P03;65;2q1b1L;2q1b1L;sim;convencional;Contrataly;4;1;4;169.00;42.25;3.83;3.93;4.76;1.02;dentro;;
+P03;65;2q1b1L;2q1b1L;sim;convencional;Diarista Estrela;6;não informado;6;220.00;36.67;3.83;3.93;4.76;1.53;acima;;
+P03;65;2q1b1L;2q1b1L;sim;convencional;Donamaid;5;não informado;5;219.90;43.98;3.83;3.93;4.76;1.27;acima;4.42;circular: CLA02-D é a fórmula da Donamaid
+P03;65;2q1b1L;2q1b1L;sim;convencional;Donamaid;5;não informado;5;219.90;43.98;3.83;3.93;4.76;1.27;acima;;circular: CLA02-D é a fórmula da Donamaid
+P03;65;2q1b1L;2q1b1L;sim;convencional;Houser;6;não informado;6;;;3.83;3.93;4.76;1.53;acima;;
+P03;65;2q1b1L;2q1b1L;sim;convencional;Maria Brasileira;6;1;6;245.75;40.96;3.83;3.93;4.76;1.53;acima;;
+P03;65;2q1b1L;2q1b1L;sim;convencional;SOS Diaristas;6;não informado;6;205.00;34.17;3.83;3.93;4.76;1.53;acima;;
+P03;65;2q1b1L;2q1b1L;sim;pesada;Contrataly;5;1;5;242.00;48.40;5.70;8.22;8.33;0.61;abaixo;;
+P03;65;2q1b1L;2q1b1L;sim;pesada;Donamaid;8;não informado;8;288.90;36.11;5.70;8.22;8.33;0.97;dentro;7.73;circular: CLA02-D é a fórmula da Donamaid
+P03;65;2q1b1L;2q1b1L;sim;pre_mudanca;Contrataly;5.25;2;10.5;478.00;45.52;5.41;8.22;8.33;1.28;acima;;
+P03;65;2q1b1L;2q1b1L;sim;pre_mudanca;Donamaid;8;não informado;8;288.90;36.11;5.41;8.22;8.33;0.97;dentro;7.73;circular: CLA02-D é a fórmula da Donamaid
+P04;90;3q2b0L;3q2b0L;sim;convencional;Contrataly;5.5;1;5.5;215.00;39.09;4.58;4.88;6.16;1.13;dentro;;
+P04;90;3q2b0L;3q2b0L;sim;convencional;Diarista Estrela;8;não informado;8;250.00;31.25;4.58;4.88;6.16;1.64;acima;;
+P04;90;3q2b0L;3q2b0L;sim;convencional;Donamaid;5;não informado;5;219.90;43.98;4.58;4.88;6.16;1.03;dentro;4.92;circular: CLA02-D é a fórmula da Donamaid
+P04;90;3q2b0L;3q2b0L;sim;convencional;Donamaid;6;não informado;6;242.90;40.48;4.58;4.88;6.16;1.23;dentro;;circular: CLA02-D é a fórmula da Donamaid
+P04;90;3q2b0L;3q2b0L;sim;convencional;Houser;8;não informado;8;;;4.58;4.88;6.16;1.64;acima;;
+P04;90;3q2b0L;3q2b0L;sim;convencional;Maria Brasileira;8;1;8;277.25;34.66;4.58;4.88;6.16;1.64;acima;;
+P04;90;3q2b0L;3q2b0L;sim;convencional;SOS Diaristas;8;não informado;8;245.00;30.62;4.58;4.88;6.16;1.64;acima;;
+P04;90;3q2b0L;3q2b0L;sim;pesada;Contrataly;6;2;12;468.00;39.00;7.25;10.32;10.78;1.16;acima;;
+P04;90;3q2b0L;3q2b0L;sim;pre_mudanca;Contrataly;7;2;14;633.00;45.21;6.78;10.32;10.78;1.36;acima;;
+P05;120;3q2b1L;3q2b1L;sim;convencional;Contrataly;5.5;1;5.5;215.00;39.09;4.92;5.74;7.18;0.96;dentro;;
+P05;120;3q2b1L;3q2b1L;sim;convencional;Donamaid;6;não informado;6;242.90;40.48;4.92;5.74;7.18;1.04;dentro;5.67;circular: CLA02-D é a fórmula da Donamaid
+P05;120;3q2b1L;3q2b1L;sim;convencional;Donamaid;6;não informado;6;242.90;40.48;4.92;5.74;7.18;1.04;dentro;;circular: CLA02-D é a fórmula da Donamaid
+P05;120;3q2b1L;3q2b1L;sim;convencional;Maria Brasileira;8;1;8;277.25;34.66;4.92;5.74;7.18;1.39;acima;;
+P05;120;3q2b1L;3q2b1L;sim;pesada;Contrataly;6;2;12;468.00;39.00;8.37;10.85;12.56;1.11;dentro;;
+P05;120;3q2b1L;3q2b1L;sim;pre_mudanca;Contrataly;7;2;14;633.00;45.21;7.95;10.85;12.56;1.29;acima;;
+P06;150;3q3b1L;3q3b1L;sim;convencional;Contrataly;6;1;6;229.00;38.17;5.58;6.94;8.70;0.86;dentro;;
+P06;150;3q3b1L;3q3b1L;sim;convencional;Donamaid;7;não informado;7;265.90;37.99;5.58;6.94;8.70;1.01;dentro;6.42;circular: CLA02-D é a fórmula da Donamaid
+P06;150;3q3b1L;3q3b1L;sim;convencional;Donamaid;7;não informado;7;265.90;37.99;5.58;6.94;8.70;1.01;dentro;;circular: CLA02-D é a fórmula da Donamaid
+P06;150;3q3b1L;3q3b1L;sim;convencional;Maria Brasileira;8;2;16;529.25;33.08;5.58;6.94;8.70;2.30;acima;;
+P06;150;3q3b1L;3q3b1L;sim;pesada;Contrataly;6.25;2;12.5;488.00;39.04;10.08;12.42;15.22;1.01;dentro;;
+P06;150;3q3b1L;3q3b1L;sim;pre_mudanca;Contrataly;7.75;2;15.5;699.00;45.10;9.65;12.42;15.22;1.25;acima;;
+P07;200;4q3b1L;4q3b1L;sim;convencional;Contrataly;7;1;7;257.00;36.71;6.00;7.80;10.20;0.90;dentro;;
+P07;200;4q3b1L;4q3b1L;sim;convencional;Donamaid;7;não informado;7;265.90;37.99;6.00;7.80;10.20;0.90;dentro;6.92;circular: CLA02-D é a fórmula da Donamaid
+P07;200;4q3b1L;4q3b1L;sim;convencional;Donamaid;7;não informado;7;265.90;37.99;6.00;7.80;10.20;0.90;dentro;;circular: CLA02-D é a fórmula da Donamaid
+P07;200;4q3b1L;4q3b1L;sim;convencional;Maria Brasileira;8;2;16;529.25;33.08;6.00;7.80;10.20;2.05;acima;;
+P07;200;4q3b1L;4q3b1L;sim;pesada;Contrataly;7.25;2;14.5;568.00;39.17;11.68;13.48;17.85;1.08;dentro;;
+P07;200;4q3b1L;4q3b1L;sim;pre_mudanca;Contrataly;8.75;2;17.5;787.00;44.97;11.18;13.48;17.85;1.30;dentro;;

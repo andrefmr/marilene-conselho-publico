@@ -1,0 +1,110 @@
+test_cada_real_tem_um_destino (test_bloco1.TestConservacao.test_cada_real_tem_um_destino) ... ok
+test_contribuicao_por_dois_caminhos (test_bloco1.TestConservacao.test_contribuicao_por_dois_caminhos)
+Pela receita ou pelo valor cobrado: o repasse não é subtraído duas vezes. ... ok
+test_desconto_financiado_uma_vez (test_bloco1.TestConservacao.test_desconto_financiado_uma_vez) ... ok
+test_duas_contas_sem_dupla_contagem_do_fundador (test_bloco1.TestConservacao.test_duas_contas_sem_dupla_contagem_do_fundador) ... ok
+test_fixos_mensais_duas_contas (test_bloco1.TestConservacao.test_fixos_mensais_duas_contas) ... ok
+test_processamento_uma_vez_por_cobranca (test_bloco1.TestConservacao.test_processamento_uma_vez_por_cobranca) ... ok
+test_repasse_por_lote_nao_por_servico (test_bloco1.TestConservacao.test_repasse_por_lote_nao_por_servico) ... ok
+test_estrutura_preco_reproduz_donamaid (test_bloco1.TestHarmonizacao.test_estrutura_preco_reproduz_donamaid) ... ok
+test_horas (test_bloco1.TestHarmonizacao.test_horas) ... ok
+test_K_vazios (test_bloco1.TestInventario.test_K_vazios) ... ok
+test_classes_originais_preservadas (test_bloco1.TestInventario.test_classes_originais_preservadas) ... ok
+test_contagens_ic04a (test_bloco1.TestInventario.test_contagens_ic04a) ... ok
+test_manifestos_internos (test_bloco1.TestInventario.test_manifestos_internos) ... ok
+test_origens_do_registro_existem (test_bloco1.TestInventario.test_origens_do_registro_existem) ... ok
+test_originais_conferem_manifesto (test_bloco1.TestInventario.test_originais_conferem_manifesto) ... ok
+test_cada_lacuna_K_tem_substituto_H (test_bloco1.TestRegistro.test_cada_lacuna_K_tem_substituto_H) ... ok
+test_faixas_hipoteticas_marcadas_H (test_bloco1.TestRegistro.test_faixas_hipoteticas_marcadas_H) ... ok
+test_lacunas_sem_valor (test_bloco1.TestRegistro.test_lacunas_sem_valor) ... ok
+test_registro_sem_erros (test_bloco1.TestRegistro.test_registro_sem_erros) ... ok
+test_validador_detecta_erros (test_bloco1.TestRegistro.test_validador_detecta_erros) ... ok
+test_vazio_nao_e_zero (test_bloco1.TestRegistro.test_vazio_nao_e_zero) ... ok
+test_D05_termino_antecipado_nao_reduz_remuneracao (test_bloco1.TestSinaisEUnidades.test_D05_termino_antecipado_nao_reduz_remuneracao)
+O repasse depende das horas contratadas, não das executadas. ... ok
+test_arredondamento_so_na_saida (test_bloco1.TestSinaisEUnidades.test_arredondamento_so_na_saida) ... ok
+test_casos_extremos (test_bloco1.TestSinaisEUnidades.test_casos_extremos) ... ok
+test_conversao_usd_separa_campos (test_bloco1.TestSinaisEUnidades.test_conversao_usd_separa_campos) ... ok
+test_desconto_da_marilene_nao_reduz_repasse (test_bloco1.TestSinaisEUnidades.test_desconto_da_marilene_nao_reduz_repasse) ... ok
+test_duas_profissionais_nao_dividem_tempo (test_bloco1.TestSinaisEUnidades.test_duas_profissionais_nao_dividem_tempo) ... ok
+test_equilibrio_definido_e_consistente (test_bloco1.TestSinaisEUnidades.test_equilibrio_definido_e_consistente) ... ok
+test_equilibrio_indefinido_com_contribuicao_nao_positiva (test_bloco1.TestSinaisEUnidades.test_equilibrio_indefinido_com_contribuicao_nao_positiva) ... ok
+test_fronteira_linear_preco_minimo (test_bloco1.TestSinaisEUnidades.test_fronteira_linear_preco_minimo) ... ok
+test_fronteira_linear_repasse_maximo (test_bloco1.TestSinaisEUnidades.test_fronteira_linear_repasse_maximo) ... ok
+test_hora_comprometida_maior_que_trabalhada (test_bloco1.TestSinaisEUnidades.test_hora_comprometida_maior_que_trabalhada) ... ok
+test_monotonicidade (test_bloco1.TestSinaisEUnidades.test_monotonicidade) ... ok
+test_triagem_roda_e_ordena (test_bloco1.TestTriagem.test_triagem_roda_e_ordena) ... ok
+test_B_diretriz_A_C_comparadores (test_bloco11.P01RemuneracaoPrecos.test_B_diretriz_A_C_comparadores) ... ok
+test_C09_separa_duracoes (test_bloco11.P01RemuneracaoPrecos.test_C09_separa_duracoes) ... ok
+test_R05_nao_e_ancora (test_bloco11.P01RemuneracaoPrecos.test_R05_nao_e_ancora) ... ok
+test_fronteira_fora_da_faixa_H (test_bloco11.P01RemuneracaoPrecos.test_fronteira_fora_da_faixa_H)
+Faixa H (25–45) não limita a fronteira: domínio próprio acha raiz fora dela. ... ok
+test_comissao_nao_e_margem (test_bloco11.P02Monetizacao.test_comissao_nao_e_margem) ... ok
+test_comissao_total_cobra_sobre_reembolso (test_bloco11.P02Monetizacao.test_comissao_total_cobra_sobre_reembolso) ... ok
+test_conservacao_todos_os_modos (test_bloco11.P02Monetizacao.test_conservacao_todos_os_modos) ... ok
+test_denominadores (test_bloco11.P02Monetizacao.test_denominadores) ... ok
+test_desconto_contra_profissional_exige_contrafactual (test_bloco11.P02Monetizacao.test_desconto_contra_profissional_exige_contrafactual) ... ok
+test_desconto_preserva_repasse (test_bloco11.P02Monetizacao.test_desconto_preserva_repasse) ... ok
+test_equivalencia_sem_reembolso_e_acrescimo (test_bloco11.P02Monetizacao.test_equivalencia_sem_reembolso_e_acrescimo) ... ok
+test_hibrido (test_bloco11.P02Monetizacao.test_hibrido) ... ok
+test_dominio_pix (test_bloco11.P03Pagamentos.test_dominio_pix) ... ok
+test_franquia_asaas (test_bloco11.P03Pagamentos.test_franquia_asaas) ... ok
+test_nao_verificados_explicitos (test_bloco11.P03Pagamentos.test_nao_verificados_explicitos) ... ok
+test_produto_determina_todos_os_componentes (test_bloco11.P03Pagamentos.test_produto_determina_todos_os_componentes) ... ok
+test_produto_inexistente (test_bloco11.P03Pagamentos.test_produto_inexistente) ... ok
+test_sem_mistura (test_bloco11.P03Pagamentos.test_sem_mistura)
+Trocar o produto troca todos os componentes juntos. ... ok
+test_K_RET2_no_registro (test_bloco11.P04Registro.test_K_RET2_no_registro) ... ok
+test_base_origem (test_bloco11.P04Registro.test_base_origem) ... ok
+test_cenario_sem_valores_padrao (test_bloco11.P04Registro.test_cenario_sem_valores_padrao) ... ok
+test_codigo_sem_literais_economicos (test_bloco11.P04Registro.test_codigo_sem_literais_economicos)
+motor.py e pagamentos.py não contêm literais decimais econômicos fora de 0, 1, 60 e 100. ... ok
+test_ids_duplicados_detectados (test_bloco11.P04Registro.test_ids_duplicados_detectados) ... ok
+test_lacuna_sem_valor_gera_erro (test_bloco11.P04Registro.test_lacuna_sem_valor_gera_erro) ... ok
+test_parametro_substituido_bloqueado (test_bloco11.P04Registro.test_parametro_substituido_bloqueado) ... ok
+test_validador_base_publicada_exige_F_ou_D (test_bloco11.P04Registro.test_validador_base_publicada_exige_F_ou_D) ... ok
+test_ampliacao_pela_cliente_e_cobrada (test_bloco11.P05Horas.test_ampliacao_pela_cliente_e_cobrada) ... ok
+test_conclusao_antecipada (test_bloco11.P05Horas.test_conclusao_antecipada) ... ok
+test_hierarquia_de_horas (test_bloco11.P05Horas.test_hierarquia_de_horas) ... ok
+test_subdimensionamento_em_comissao_nao_cobra_cliente (test_bloco11.P05Horas.test_subdimensionamento_em_comissao_nao_cobra_cliente) ... ok
+test_subdimensionamento_pago_pela_marilene (test_bloco11.P05Horas.test_subdimensionamento_pago_pela_marilene) ... ok
+test_subdimensionamento_pode_inverter_sinal (test_bloco11.P05Horas.test_subdimensionamento_pode_inverter_sinal) ... ok
+test_cac_amortizado_nao_entra_no_caixa_por_servico (test_bloco11.P06CaixaAquisicao.test_cac_amortizado_nao_entra_no_caixa_por_servico) ... ok
+test_picos_de_caixa (test_bloco11.P06CaixaAquisicao.test_picos_de_caixa) ... ok
+test_qualificacao_somada_uma_vez (test_bloco11.P06CaixaAquisicao.test_qualificacao_somada_uma_vez) ... ok
+test_antes_e_depois_da_aquisicao (test_bloco11.P07Fronteiras.test_antes_e_depois_da_aquisicao) ... ok
+test_comissao_total_nao_linear (test_bloco11.P07Fronteiras.test_comissao_total_nao_linear) ... ok
+test_dominio_invalido (test_bloco11.P07Fronteiras.test_dominio_invalido) ... ok
+test_equilibrio_com_degraus_e_capacidade (test_bloco11.P07Fronteiras.test_equilibrio_com_degraus_e_capacidade) ... ok
+test_equilibrio_inexistente (test_bloco11.P07Fronteiras.test_equilibrio_inexistente) ... ok
+test_multiplas_raizes_detectadas (test_bloco11.P07Fronteiras.test_multiplas_raizes_detectadas) ... ok
+test_raiz_validada (test_bloco11.P07Fronteiras.test_raiz_validada) ... ok
+test_sem_raiz_informada (test_bloco11.P07Fronteiras.test_sem_raiz_informada) ... ok
+test_degraus_de_capacidade (test_bloco11.P08CustosDelegabilidade.test_degraus_de_capacidade) ... ok
+test_executores_mistos_sem_dupla_contagem (test_bloco11.P08CustosDelegabilidade.test_executores_mistos_sem_dupla_contagem) ... ok
+test_identidade_das_contas_com_fundador (test_bloco11.P08CustosDelegabilidade.test_identidade_das_contas_com_fundador) ... ok
+test_perdas_categorias_exclusivas (test_bloco11.P08CustosDelegabilidade.test_perdas_categorias_exclusivas) ... ok
+test_tecnologia_separada (test_bloco11.P08CustosDelegabilidade.test_tecnologia_separada) ... ok
+test_duas_profissionais (test_bloco11.P09ExtremosEInvalidos.test_duas_profissionais) ... ok
+test_inversao_de_sinal (test_bloco11.P09ExtremosEInvalidos.test_inversao_de_sinal) ... ok
+test_minimo_garantido (test_bloco11.P09ExtremosEInvalidos.test_minimo_garantido) ... ok
+test_premissas_invalidas (test_bloco11.P09ExtremosEInvalidos.test_premissas_invalidas) ... ok
+test_tributo_nao_negativo (test_bloco11.P09ExtremosEInvalidos.test_tributo_nao_negativo) ... ok
+test_visita_hora (test_bloco11.P09ExtremosEInvalidos.test_visita_hora) ... ok
+test_cliente_avulsa_reduz_repasse_suportavel (test_bloco2.TestB01.test_cliente_avulsa_reduz_repasse_suportavel) ... ok
+test_hora_comprometida_menor_e_deslocamento (test_bloco2.TestB01.test_hora_comprometida_menor_e_deslocamento) ... ok
+test_repasse_maximo_cai_com_a_duracao_em_B (test_bloco2.TestB01.test_repasse_maximo_cai_com_a_duracao_em_B) ... ok
+test_ordem_dos_posicionamentos (test_bloco2.TestB02.test_ordem_dos_posicionamentos) ... ok
+test_sem_duas_profissionais_nem_testes (test_bloco2.TestB02.test_sem_duas_profissionais_nem_testes) ... ok
+test_so_mesma_duracao (test_bloco2.TestB02.test_so_mesma_duracao) ... ok
+test_custos_seis_categorias_e_sem_duplicidade (test_bloco2.TestB03B04.test_custos_seis_categorias_e_sem_duplicidade) ... ok
+test_delegavel_nao_menor_que_piloto (test_bloco2.TestB03B04.test_delegavel_nao_menor_que_piloto) ... ok
+test_modos_equivalentes (test_bloco2.TestB03B04.test_modos_equivalentes) ... ok
+test_buscas_dentro_do_limite (test_bloco2.TestRegistroV2.test_buscas_dentro_do_limite) ... ok
+test_carrega_e_evidencias (test_bloco2.TestRegistroV2.test_carrega_e_evidencias) ... ok
+test_mensageria_em_brl_sem_cambio (test_bloco2.TestRegistroV2.test_mensageria_em_brl_sem_cambio) ... ok
+
+----------------------------------------------------------------------
+Ran 100 tests in 1.400s
+
+OK

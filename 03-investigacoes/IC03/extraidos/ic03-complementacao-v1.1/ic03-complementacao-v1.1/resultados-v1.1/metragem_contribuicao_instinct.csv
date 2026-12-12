@@ -1,0 +1,57 @@
+cenario,m2,Q,R_instinct,modelo,minutos_INS02-D,minutos_modelo,contribuicao_da_area_min,bloco30_D,bloco30_modelo,classe_480_D,classe_480_modelo,sinalizacoes
+P01,30.0,1,45,INS02-E,185.0,167.0,-18.0,210,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+P01,30.0,1,45,INS02-F,185.0,167.0,-18.0,210,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+P02,45.0,1,45,INS02-E,185.0,185.0,0.0,210,210,individual,individual,frequencia:neutra_autor
+P02,45.0,1,45,INS02-F,185.0,185.0,0.0,210,210,individual,individual,frequencia:neutra_autor
+P03,65.0,2,65,INS02-E,230.0,230.0,0.0,240,240,individual,individual,frequencia:neutra_autor
+P03,65.0,2,65,INS02-F,230.0,230.0,0.0,240,240,individual,individual,frequencia:neutra_autor
+P04,90.0,3,85,INS02-E,275.0,281.0,6.0,300,300,individual,individual,frequencia:neutra_autor
+P04,90.0,3,85,INS02-F,275.0,281.0,6.0,300,300,individual,individual,frequencia:neutra_autor
+P05,120.0,3,85,INS02-E,295.0,337.0,42.0,300,360,individual,individual,frequencia:neutra_autor
+P05,120.0,3,85,INS02-F,295.0,334.0,39.0,300,360,individual,individual,frequencia:neutra_autor
+P06,150.0,3,85,INS02-E,335.0,413.0,78.0,360,420,individual,individual,frequencia:neutra_autor
+P06,150.0,3,85,INS02-F,335.0,392.0,57.0,360,420,individual,individual,frequencia:neutra_autor
+P07,200.0,4,105,INS02-E,360.0,474.0,114.0,360,480,individual,individual,frequencia:neutra_autor
+P07,200.0,4,105,INS02-F,360.0,435.0,75.0,360,450,individual,individual,frequencia:neutra_autor
+X01,90.0,2,65,INS02-E,210.0,240.0,30.0,210,240,individual,individual,frequencia:neutra_autor
+X01,90.0,2,65,INS02-F,210.0,240.0,30.0,210,240,individual,individual,frequencia:neutra_autor
+X02,90.0,4,105,INS02-E,300.0,282.0,-18.0,300,300,individual,individual,frequencia:neutra_autor
+X02,90.0,4,105,INS02-F,300.0,282.0,-18.0,300,300,individual,individual,frequencia:neutra_autor
+X03,90.0,3,85,INS02-E,255.0,261.0,6.0,270,270,individual,individual,frequencia:neutra_autor
+X03,90.0,3,85,INS02-F,255.0,261.0,6.0,270,270,individual,individual,frequencia:neutra_autor
+X04,90.0,2,65,INS02-E,270.0,300.0,30.0,270,300,individual,individual,frequencia:neutra_autor
+X04,90.0,2,65,INS02-F,270.0,300.0,30.0,270,300,individual,individual,frequencia:neutra_autor
+X05,50.0,2,65,INS02-E,230.0,212.0,-18.0,240,240,individual,individual,frequencia:neutra_autor
+X05,50.0,2,65,INS02-F,230.0,212.0,-18.0,240,240,individual,individual,frequencia:neutra_autor
+X06,80.0,2,65,INS02-E,230.0,248.0,18.0,240,270,individual,individual,frequencia:neutra_autor
+X06,80.0,2,65,INS02-F,230.0,248.0,18.0,240,270,individual,individual,frequencia:neutra_autor
+X07,100.0,2,65,INS02-E,230.0,272.0,42.0,240,300,individual,individual,frequencia:neutra_autor
+X07,100.0,2,65,INS02-F,230.0,269.0,39.0,240,270,individual,individual,frequencia:neutra_autor
+X08,70.0,3,85,INS02-E,275.0,257.0,-18.0,300,270,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X08,70.0,3,85,INS02-F,275.0,257.0,-18.0,300,270,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X09,110.0,3,85,INS02-E,275.0,305.0,30.0,300,330,individual,individual,frequencia:neutra_autor
+X09,110.0,3,85,INS02-F,275.0,305.0,30.0,300,330,individual,individual,frequencia:neutra_autor
+X10,130.0,3,85,INS02-E,275.0,329.0,54.0,300,330,individual,individual,frequencia:neutra_autor
+X10,130.0,3,85,INS02-F,275.0,320.0,45.0,300,330,individual,individual,frequencia:neutra_autor
+X11,22.0,0,45,INS02-E,140.0,112.4,-27.6,180,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | estudio:R_com_1_quarto_convencao_lab | frequencia:neutra_autor
+X11,22.0,0,45,INS02-F,140.0,112.4,-27.6,180,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | estudio:R_com_1_quarto_convencao_lab | frequencia:neutra_autor
+X12,35.0,1,45,INS02-E,185.0,173.0,-12.0,210,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X12,35.0,1,45,INS02-F,185.0,173.0,-12.0,210,180,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X13,120.0,1,45,INS02-E,205.0,295.0,90.0,210,300,individual,individual,frequencia:neutra_autor
+X13,120.0,1,45,INS02-F,205.0,268.0,63.0,210,270,individual,individual,frequencia:neutra_autor
+X14,150.0,2,65,INS02-E,250.0,352.0,102.0,270,360,individual,individual,frequencia:neutra_autor
+X14,150.0,2,65,INS02-F,250.0,319.0,69.0,270,330,individual,individual,frequencia:neutra_autor
+X15,60.0,2,65,INS02-E,270.0,264.0,-6.0,270,270,individual,individual,frequencia:neutra_autor
+X15,60.0,2,65,INS02-F,270.0,264.0,-6.0,270,270,individual,individual,frequencia:neutra_autor
+X16,75.0,3,85,INS02-E,315.0,303.0,-12.0,330,330,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X16,75.0,3,85,INS02-F,315.0,303.0,-12.0,330,330,individual,individual,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X17,180.0,3,85,INS02-E,335.0,449.0,114.0,360,450,individual,individual,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X17,180.0,3,85,INS02-F,335.0,410.0,75.0,360,420,individual,individual,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X18,260.0,4,105,INS02-E,400.0,586.0,186.0,420,600,individual,requer_divisao,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X18,260.0,4,105,INS02-F,400.0,511.0,111.0,420,540,individual,requer_divisao,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X19,140.0,3,85,INS02-E,295.0,361.0,66.0,300,390,individual,individual,frequencia:neutra_autor
+X19,140.0,3,85,INS02-F,295.0,346.0,51.0,300,360,individual,individual,frequencia:neutra_autor
+X20,170.0,4,105,INS02-E,340.0,418.0,78.0,360,420,individual,individual,frequencia:neutra_autor
+X20,170.0,4,105,INS02-F,340.0,397.0,57.0,360,420,individual,individual,frequencia:neutra_autor
+X21,230.0,4,105,INS02-E,360.0,510.0,150.0,360,510,individual,requer_divisao,frequencia:neutra_autor
+X21,230.0,4,105,INS02-F,360.0,453.0,93.0,360,480,individual,individual,frequencia:neutra_autor

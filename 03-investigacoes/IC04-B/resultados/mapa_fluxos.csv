@@ -1,0 +1,19 @@
+ordem;fluxo;de;para;base_de_calculo;momento;quem_financia;conta;parametros
+1;Preço de lista do serviço;—;—;regra de monetização (M01/M02) ou preço fechado;na contratação;—;ambas;C07 a C09, M01, M02
+2;Desconto ou subsídio;Marilene ou profissional;cliente;% do preço de lista;na cobrança;M03: fração Marilene (base 1);ambas;M03
+3;Pagamento da cliente;cliente;conta de pagamento;preço − desconto + gorjeta;D0 (Pix até T+2, cartão até 30 d);cliente;ambas;F10, F11
+4;Custo de processamento;conta de pagamento;processador;uma vez por cobrança, sobre o total cobrado;na liquidação;Marilene (cenário base);ambas;F01 a F05, F08
+5;Repasse devido à profissional;conta de pagamento;profissional;repasse/h × horas pagas − desconto financiado por ela;por lote (F12);—;ambas;R08, F12
+6;Reembolsos e gorjeta;conta de pagamento;profissional;repasse integral, sem taxa;com o repasse;cliente;ambas;R09
+7;Custo de repasse;Marilene;processador;% do lote + fixo por lote + conta ativa/mês;por lote e por mês;Marilene;ambas;F06, F07
+8;Receita econômica da Marilene;conta de pagamento;Marilene;preço − valor da profissional − reembolsos − desconto da Marilene;com a liquidação;—;ambas;M01, M02
+9;Tributos;Marilene;fisco;T-A: receita própria · T-B: valor cobrado sem gorjeta;mensal;Marilene;ambas;X01 a X03
+10;Custos variáveis de tecnologia;Marilene;fornecedores;mensagens e tokens × câmbio × spread × IOF;mensal;Marilene;ambas;G04 a G09, G12 a G14
+11;Perdas: contestação e exceções;Marilene;cliente ou profissional;incidência × perda líquida, uma vez por evento;no evento;Marilene quando o erro é dela;ambas;F09, O01, O02
+12;Horas humanas por serviço;Marilene;fundador ou equipe;minutos × custo/h;mensal;fundador (piloto) ou contratado (delegável);caixa: só contratado · econômica: todas;O03 a O05, P01, P03, P04
+13;Contribuição por serviço;—;—;receita − (4, 7, 9, 10, 11, 12);—;—;duas versões;
+14;Aquisição amortizada;Marilene;canais;CAC cliente ÷ serviços por cliente + CAC profissional ÷ serviços na vida;na aquisição;Marilene;ambas;K-CAC1, K-CAC2, K-RET1
+15;Custos fixos;Marilene;fornecedores e equipe;tecnologia, contabilidade, jurídico, seguro, gestão e manutenção;mensal;Marilene;caixa: sem horas do fundador · econômica: com substituição;G10, G11, P05 a P10
+16;Resultado operacional;—;—;serviços × (contribuição − aquisição) − fixos;mensal;—;duas versões;V01
+17;Caixa e capital de giro;Marilene;—;repasse antes do recebimento + reserva;diário;Marilene;caixa;F10 a F12, W01
+18;Memória: custo imputado do fundador;fundador;—;horas do fundador × custo de substituição;mensal;fundador (não desembolsado);só memória no piloto;P11, P06

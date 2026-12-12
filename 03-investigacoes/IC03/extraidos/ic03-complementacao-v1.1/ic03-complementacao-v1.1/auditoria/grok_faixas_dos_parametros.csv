@@ -1,0 +1,8 @@
+perfil,D_min_pelos_parametros_h,D_max_pelos_parametros_h,C_min_pelos_parametros_h,C_max_pelos_parametros_h,obs
+P01,2.58,4.08,1.75,2.00,
+P02,2.58,4.08,2.62,3.00,
+P03,3.12,4.92,4.04,4.67,
+P04,3.83,5.92,5.75,6.67,
+P05,4.03,6.25,7.75,9.00,C sem redução acima de 100 m² (regra não definida pelo autor)
+P06,4.62,7.08,10.00,11.67,C sem redução acima de 100 m² (regra não definida pelo autor)
+P07,4.95,7.58,12.92,15.00,C sem redução acima de 100 m² (regra não definida pelo autor)

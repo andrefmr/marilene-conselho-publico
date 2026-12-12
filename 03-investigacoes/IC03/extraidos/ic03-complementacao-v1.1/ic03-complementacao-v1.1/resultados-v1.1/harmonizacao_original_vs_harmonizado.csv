@@ -1,0 +1,197 @@
+modelo,cenario,base_original,regra_frequencia,minutos_na_base_original,minutos_harmonizado_avulsa,minutos_harmonizado_recorrente,diferenca_avulsa_menos_original,origem_do_coeficiente
+HIST-V3,P01,avulsa,valor_unico_historico,150.0,150.0,150.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P02,avulsa,valor_unico_historico,225.0,225.0,225.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P03,avulsa,valor_unico_historico,370.0,370.0,370.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P04,avulsa,valor_unico_historico,495.0,495.0,495.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P05,avulsa,valor_unico_historico,690.0,690.0,690.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P06,avulsa,valor_unico_historico,885.0,885.0,885.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,P07,avulsa,valor_unico_historico,1135.0,1135.0,1135.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X01,avulsa,valor_unico_historico,450.0,450.0,450.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X02,avulsa,valor_unico_historico,495.0,495.0,495.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X03,avulsa,valor_unico_historico,495.0,495.0,495.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X04,avulsa,valor_unico_historico,540.0,540.0,540.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X05,avulsa,valor_unico_historico,295.0,295.0,295.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X06,avulsa,valor_unico_historico,445.0,445.0,445.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X07,avulsa,valor_unico_historico,545.0,545.0,545.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X08,avulsa,valor_unico_historico,395.0,395.0,395.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X09,avulsa,valor_unico_historico,595.0,595.0,595.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X10,avulsa,valor_unico_historico,695.0,695.0,695.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X11,avulsa,valor_unico_historico,110.0,110.0,110.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X12,avulsa,valor_unico_historico,175.0,175.0,175.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X13,avulsa,valor_unico_historico,645.0,645.0,645.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X14,avulsa,valor_unico_historico,795.0,795.0,795.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X15,avulsa,valor_unico_historico,390.0,390.0,390.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X16,avulsa,valor_unico_historico,465.0,465.0,465.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X17,avulsa,valor_unico_historico,1035.0,1035.0,1035.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X18,avulsa,valor_unico_historico,1480.0,1480.0,1480.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X19,avulsa,valor_unico_historico,790.0,790.0,790.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X20,avulsa,valor_unico_historico,940.0,940.0,940.0,0.0,regra histórica sem distinção de frequência
+HIST-V3,X21,avulsa,valor_unico_historico,1285.0,1285.0,1285.0,0.0,regra histórica sem distinção de frequência
+CLA02-D,P01,recorrente,multiplicador_autor,190.0,228.0,190.0,38.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P02,recorrente,multiplicador_autor,190.0,228.0,190.0,38.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P03,recorrente,multiplicador_autor,235.0,282.0,235.0,47.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P04,recorrente,multiplicador_autor,295.0,354.0,295.0,59.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P05,recorrente,multiplicador_autor,310.0,372.0,310.0,62.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P06,recorrente,multiplicador_autor,355.0,426.0,355.0,71.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,P07,recorrente,multiplicador_autor,385.0,462.0,385.0,77.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X01,recorrente,multiplicador_autor,220.0,264.0,220.0,44.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X02,recorrente,multiplicador_autor,325.0,390.0,325.0,65.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X03,recorrente,multiplicador_autor,265.0,318.0,265.0,53.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X04,recorrente,multiplicador_autor,280.0,336.0,280.0,56.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X05,recorrente,multiplicador_autor,235.0,282.0,235.0,47.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X06,recorrente,multiplicador_autor,235.0,282.0,235.0,47.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X07,recorrente,multiplicador_autor,235.0,282.0,235.0,47.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X08,recorrente,multiplicador_autor,295.0,354.0,295.0,59.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X09,recorrente,multiplicador_autor,295.0,354.0,295.0,59.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X10,recorrente,multiplicador_autor,295.0,354.0,295.0,59.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X11,recorrente,multiplicador_autor,160.0,192.0,160.0,32.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X12,recorrente,multiplicador_autor,190.0,228.0,190.0,38.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X13,recorrente,multiplicador_autor,205.0,246.0,205.0,41.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X14,recorrente,multiplicador_autor,265.0,318.0,265.0,53.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X15,recorrente,multiplicador_autor,280.0,336.0,280.0,56.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X16,recorrente,multiplicador_autor,340.0,408.0,340.0,68.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X17,recorrente,multiplicador_autor,355.0,426.0,355.0,71.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X18,recorrente,multiplicador_autor,430.0,516.0,430.0,86.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X19,recorrente,multiplicador_autor,310.0,372.0,310.0,62.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X20,recorrente,multiplicador_autor,370.0,444.0,370.0,74.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-D,X21,recorrente,multiplicador_autor,385.0,462.0,385.0,77.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P01,recorrente,multiplicador_autor,166.0,199.2,166.0,33.2,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P02,recorrente,multiplicador_autor,184.0,220.8,184.0,36.8,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P03,recorrente,multiplicador_autor,238.0,285.6,238.0,47.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P04,recorrente,multiplicador_autor,308.0,369.6,308.0,61.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P05,recorrente,multiplicador_autor,359.0,430.8,359.0,71.8,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P06,recorrente,multiplicador_autor,435.0,522.0,435.0,87.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,P07,recorrente,multiplicador_autor,510.0,612.0,510.0,102.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X01,recorrente,multiplicador_autor,253.0,303.6,253.0,50.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X02,recorrente,multiplicador_autor,323.0,387.6,323.0,64.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X03,recorrente,multiplicador_autor,283.0,339.6,283.0,56.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X04,recorrente,multiplicador_autor,308.0,369.6,308.0,61.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X05,recorrente,multiplicador_autor,220.0,264.0,220.0,44.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X06,recorrente,multiplicador_autor,256.0,307.2,256.0,51.2,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X07,recorrente,multiplicador_autor,280.0,336.0,280.0,56.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X08,recorrente,multiplicador_autor,284.0,340.8,284.0,56.8,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X09,recorrente,multiplicador_autor,332.0,398.4,332.0,66.4,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X10,recorrente,multiplicador_autor,356.0,427.2,356.0,71.2,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X11,recorrente,multiplicador_autor,141.4,169.7,141.4,28.3,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X12,recorrente,multiplicador_autor,172.0,206.4,172.0,34.4,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X13,recorrente,multiplicador_autor,289.0,346.8,289.0,57.8,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X14,recorrente,multiplicador_autor,365.0,438.0,365.0,73.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X15,recorrente,multiplicador_autor,272.0,326.4,272.0,54.4,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X16,recorrente,multiplicador_autor,330.0,396.0,330.0,66.0,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X17,recorrente,multiplicador_autor,471.0,565.2,471.0,94.2,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X18,recorrente,multiplicador_autor,622.0,746.4,622.0,124.4,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X19,recorrente,multiplicador_autor,383.0,459.6,383.0,76.6,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X20,recorrente,multiplicador_autor,459.0,550.8,459.0,91.8,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+CLA02-E,X21,recorrente,multiplicador_autor,546.0,655.2,546.0,109.2,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+GPT02-E,P01,avulsa,neutra_autor,173.0,173.0,173.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P02,avulsa,neutra_autor,189.5,189.5,189.5,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P03,avulsa,neutra_autor,241.5,241.5,241.5,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P04,avulsa,neutra_autor,304.0,304.0,304.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P05,avulsa,neutra_autor,352.0,352.0,352.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P06,avulsa,neutra_autor,420.0,420.0,420.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,P07,avulsa,neutra_autor,490.0,490.0,490.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X01,avulsa,neutra_autor,254.0,254.0,254.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X02,avulsa,neutra_autor,319.0,319.0,319.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X03,avulsa,neutra_autor,284.0,284.0,284.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X04,avulsa,neutra_autor,304.0,304.0,304.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X05,avulsa,neutra_autor,225.0,225.0,225.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X06,avulsa,neutra_autor,258.0,258.0,258.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X07,avulsa,neutra_autor,280.0,280.0,280.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X08,avulsa,neutra_autor,282.0,282.0,282.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X09,avulsa,neutra_autor,326.0,326.0,326.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X10,avulsa,neutra_autor,348.0,348.0,348.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X11,avulsa,neutra_autor,149.2,149.2,149.2,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X12,avulsa,neutra_autor,178.5,178.5,178.5,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X13,avulsa,neutra_autor,287.0,287.0,287.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X14,avulsa,neutra_autor,355.0,355.0,355.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X15,avulsa,neutra_autor,271.0,271.0,271.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X16,avulsa,neutra_autor,322.5,322.5,322.5,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X17,avulsa,neutra_autor,453.0,453.0,453.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X18,avulsa,neutra_autor,591.0,591.0,591.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X19,avulsa,neutra_autor,374.0,374.0,374.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X20,avulsa,neutra_autor,442.0,442.0,442.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+GPT02-E,X21,avulsa,neutra_autor,523.0,523.0,523.0,0.0,o autor rejeita multiplicador automático de frequência [GPT §5.1]
+INS02-D,P01,avulsa,neutra_autor,185.0,185.0,185.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P02,avulsa,neutra_autor,185.0,185.0,185.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P03,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P04,avulsa,neutra_autor,275.0,275.0,275.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P05,avulsa,neutra_autor,295.0,295.0,295.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P06,avulsa,neutra_autor,335.0,335.0,335.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,P07,avulsa,neutra_autor,360.0,360.0,360.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X01,avulsa,neutra_autor,210.0,210.0,210.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X02,avulsa,neutra_autor,300.0,300.0,300.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X03,avulsa,neutra_autor,255.0,255.0,255.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X04,avulsa,neutra_autor,270.0,270.0,270.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X05,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X06,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X07,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X08,avulsa,neutra_autor,275.0,275.0,275.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X09,avulsa,neutra_autor,275.0,275.0,275.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X10,avulsa,neutra_autor,275.0,275.0,275.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X11,avulsa,neutra_autor,140.0,140.0,140.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X12,avulsa,neutra_autor,185.0,185.0,185.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X13,avulsa,neutra_autor,205.0,205.0,205.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X14,avulsa,neutra_autor,250.0,250.0,250.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X15,avulsa,neutra_autor,270.0,270.0,270.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X16,avulsa,neutra_autor,315.0,315.0,315.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X17,avulsa,neutra_autor,335.0,335.0,335.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X18,avulsa,neutra_autor,400.0,400.0,400.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X19,avulsa,neutra_autor,295.0,295.0,295.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X20,avulsa,neutra_autor,340.0,340.0,340.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-D,X21,avulsa,neutra_autor,360.0,360.0,360.0,0.0,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]
+INS02-E,P01,avulsa,neutra_autor,167.0,167.0,167.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P02,avulsa,neutra_autor,185.0,185.0,185.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P03,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P04,avulsa,neutra_autor,281.0,281.0,281.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P05,avulsa,neutra_autor,337.0,337.0,337.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P06,avulsa,neutra_autor,413.0,413.0,413.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,P07,avulsa,neutra_autor,474.0,474.0,474.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X01,avulsa,neutra_autor,240.0,240.0,240.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X02,avulsa,neutra_autor,282.0,282.0,282.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X03,avulsa,neutra_autor,261.0,261.0,261.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X04,avulsa,neutra_autor,300.0,300.0,300.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X05,avulsa,neutra_autor,212.0,212.0,212.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X06,avulsa,neutra_autor,248.0,248.0,248.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X07,avulsa,neutra_autor,272.0,272.0,272.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X08,avulsa,neutra_autor,257.0,257.0,257.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X09,avulsa,neutra_autor,305.0,305.0,305.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X10,avulsa,neutra_autor,329.0,329.0,329.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X11,avulsa,neutra_autor,112.4,112.4,112.4,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X12,avulsa,neutra_autor,173.0,173.0,173.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X13,avulsa,neutra_autor,295.0,295.0,295.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X14,avulsa,neutra_autor,352.0,352.0,352.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X15,avulsa,neutra_autor,264.0,264.0,264.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X16,avulsa,neutra_autor,303.0,303.0,303.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X17,avulsa,neutra_autor,449.0,449.0,449.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X18,avulsa,neutra_autor,586.0,586.0,586.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X19,avulsa,neutra_autor,361.0,361.0,361.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X20,avulsa,neutra_autor,418.0,418.0,418.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-E,X21,avulsa,neutra_autor,510.0,510.0,510.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P01,avulsa,neutra_autor,167.0,167.0,167.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P02,avulsa,neutra_autor,185.0,185.0,185.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P03,avulsa,neutra_autor,230.0,230.0,230.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P04,avulsa,neutra_autor,281.0,281.0,281.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P05,avulsa,neutra_autor,334.0,334.0,334.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P06,avulsa,neutra_autor,392.0,392.0,392.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,P07,avulsa,neutra_autor,435.0,435.0,435.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X01,avulsa,neutra_autor,240.0,240.0,240.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X02,avulsa,neutra_autor,282.0,282.0,282.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X03,avulsa,neutra_autor,261.0,261.0,261.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X04,avulsa,neutra_autor,300.0,300.0,300.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X05,avulsa,neutra_autor,212.0,212.0,212.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X06,avulsa,neutra_autor,248.0,248.0,248.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X07,avulsa,neutra_autor,269.0,269.0,269.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X08,avulsa,neutra_autor,257.0,257.0,257.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X09,avulsa,neutra_autor,305.0,305.0,305.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X10,avulsa,neutra_autor,320.0,320.0,320.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X11,avulsa,neutra_autor,112.4,112.4,112.4,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X12,avulsa,neutra_autor,173.0,173.0,173.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X13,avulsa,neutra_autor,268.0,268.0,268.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X14,avulsa,neutra_autor,319.0,319.0,319.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X15,avulsa,neutra_autor,264.0,264.0,264.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X16,avulsa,neutra_autor,303.0,303.0,303.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X17,avulsa,neutra_autor,410.0,410.0,410.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X18,avulsa,neutra_autor,511.0,511.0,511.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X19,avulsa,neutra_autor,346.0,346.0,346.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X20,avulsa,neutra_autor,397.0,397.0,397.0,0.0,avulsa; semanal = avulsa [Instinct p.3]
+INS02-F,X21,avulsa,neutra_autor,453.0,453.0,453.0,0.0,avulsa; semanal = avulsa [Instinct p.3]

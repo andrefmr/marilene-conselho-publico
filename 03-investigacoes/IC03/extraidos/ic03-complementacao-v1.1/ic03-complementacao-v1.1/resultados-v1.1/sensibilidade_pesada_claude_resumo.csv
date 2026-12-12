@@ -1,0 +1,13 @@
+modelo,multiplicador_pesada,composicao,fator_total,acima_480,acima_510,acima_540,acima_570,acima_600
+CLA02-D,1.5,sem_x1.2_pesada_ja_cobre_condicao,1.5,8,6,4,3,1
+CLA02-D,1.5,com_x1.2_avulsa_motor_atual,1.8,16,14,10,8,7
+CLA02-D,1.75,sem_x1.2_pesada_ja_cobre_condicao,1.75,16,14,10,7,6
+CLA02-D,1.75,com_x1.2_avulsa_motor_atual,2.1,22,18,18,16,14
+CLA02-D,2.0,sem_x1.2_pesada_ja_cobre_condicao,2.0,18,18,16,14,10
+CLA02-D,2.0,com_x1.2_avulsa_motor_atual,2.4,24,23,22,18,18
+CLA02-E,1.5,sem_x1.2_pesada_ja_cobre_condicao,1.5,13,10,8,7,6
+CLA02-E,1.5,com_x1.2_avulsa_motor_atual,1.8,20,17,15,13,10
+CLA02-E,1.75,sem_x1.2_pesada_ja_cobre_condicao,1.75,19,15,13,12,10
+CLA02-E,1.75,com_x1.2_avulsa_motor_atual,2.1,23,22,20,20,16
+CLA02-E,2.0,sem_x1.2_pesada_ja_cobre_condicao,2.0,22,21,20,16,15
+CLA02-E,2.0,com_x1.2_avulsa_motor_atual,2.4,24,24,23,23,22

@@ -1,0 +1,225 @@
+modelo,condicao,n,n_calculaveis,erro_abs_medio_vs_C1_min,erro_abs_max_vs_C1_min,pct_muda_bloco30,n_muda_encaminhamento
+HIST-V3,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+HIST-V3,C2a sem m,28,28,174.6,550.0,82.1,10
+HIST-V3,C2b sem m,28,27,174.1,550.0,92.6,10
+HIST-V3,C2c sem m,28,28,167.9,512.5,92.9,9
+HIST-V3,"C3a m conhecida, sanitários por regra padrão [H]",28,28,40.2,135.0,60.7,2
+HIST-V3,"C3b m conhecida, sanitários em faixa",28,28,32.9,67.5,64.3,2
+HIST-V3,C4 informal,28,28,144.7,497.5,85.7,5
+HIST-V0,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+HIST-V0,C2a sem m,28,28,79.3,300.0,57.1,6
+HIST-V0,C2b sem m,28,27,82.2,300.0,59.3,6
+HIST-V0,C2c sem m,28,28,71.8,270.0,78.6,5
+HIST-V0,"C3a m conhecida, sanitários por regra padrão [H]",28,28,40.2,135.0,60.7,3
+HIST-V0,"C3b m conhecida, sanitários em faixa",28,28,32.9,67.5,78.6,2
+HIST-V0,C4 informal,28,28,93.8,315.0,75.0,8
+CLA02-C,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+CLA02-C,C2a sem m,28,28,111.8,352.0,75.0,5
+CLA02-C,C2b sem m,28,27,111.4,352.0,81.5,5
+CLA02-C,C2c sem m,28,28,107.5,328.0,78.6,5
+CLA02-C,"C3a m conhecida, sanitários por regra padrão [H]",28,28,19.8,75.0,57.1,2
+CLA02-C,"C3b m conhecida, sanitários em faixa",28,28,19.3,37.5,53.6,0
+CLA02-C,C4 informal,28,28,86.7,307.0,71.4,4
+CLA02-D,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+CLA02-D,C2a sem m,28,28,0.0,0.0,0.0,0
+CLA02-D,C2b sem m,28,28,0.0,0.0,0.0,0
+CLA02-D,C2c sem m,28,28,0.0,0.0,0.0,0
+CLA02-D,"C3a m conhecida, sanitários por regra padrão [H]",28,28,26.2,105.0,46.4,0
+CLA02-D,"C3b m conhecida, sanitários em faixa",28,28,27.6,60.0,71.4,0
+CLA02-D,C4 informal,28,28,26.2,105.0,46.4,0
+CLA02-E,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+CLA02-E,C2a sem m,28,28,41.9,132.0,75.0,2
+CLA02-E,C2b sem m,28,27,41.8,132.0,77.8,2
+CLA02-E,C2c sem m,28,28,40.3,123.0,75.0,2
+CLA02-E,"C3a m conhecida, sanitários por regra padrão [H]",28,28,24.1,95.0,46.4,1
+CLA02-E,"C3b m conhecida, sanitários em faixa",28,28,24.8,52.5,75.0,0
+CLA02-E,C4 informal,28,28,49.2,182.0,67.9,3
+CLA02-F,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+CLA02-F,C2a sem m,28,28,68.0,176.0,71.4,4
+CLA02-F,C2b sem m,28,27,66.8,176.0,77.8,4
+CLA02-F,C2c sem m,28,28,66.6,173.6,71.4,4
+CLA02-F,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,46.4,2
+CLA02-F,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,71.4,0
+CLA02-F,C4 informal,28,28,61.0,201.0,78.6,5
+CLA02-G,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+CLA02-G,C2a sem m,28,28,39.6,150.0,57.1,2
+CLA02-G,C2b sem m,28,27,41.1,150.0,59.3,2
+CLA02-G,C2c sem m,28,28,35.9,135.0,57.1,1
+CLA02-G,"C3a m conhecida, sanitários por regra padrão [H]",28,28,19.8,75.0,60.7,2
+CLA02-G,"C3b m conhecida, sanitários em faixa",28,28,19.3,37.5,67.9,1
+CLA02-G,C4 informal,28,28,46.6,165.0,75.0,2
+GPT02-C,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GPT02-C,C2a sem m,28,28,62.9,198.0,78.6,2
+GPT02-C,C2b sem m,28,27,62.7,198.0,88.9,2
+GPT02-C,C2c sem m,28,28,60.5,184.5,85.7,2
+GPT02-C,"C3a m conhecida, sanitários por regra padrão [H]",28,28,0.0,0.0,0.0,0
+GPT02-C,"C3b m conhecida, sanitários em faixa",28,28,0.0,0.0,0.0,0
+GPT02-C,C4 informal,28,28,38.0,135.0,60.7,2
+GPT02-D,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GPT02-D,C2a sem m,28,28,0.0,0.0,0.0,0
+GPT02-D,C2b sem m,28,28,0.0,0.0,0.0,0
+GPT02-D,C2c sem m,28,28,0.0,0.0,0.0,0
+GPT02-D,"C3a m conhecida, sanitários por regra padrão [H]",28,28,24.1,95.0,46.4,0
+GPT02-D,"C3b m conhecida, sanitários em faixa",28,28,24.8,52.5,75.0,0
+GPT02-D,C4 informal,28,28,24.1,95.0,46.4,0
+GPT02-E,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GPT02-E,C2a sem m,28,28,38.4,121.0,75.0,3
+GPT02-E,C2b sem m,28,27,38.3,121.0,74.1,3
+GPT02-E,C2c sem m,28,28,37.0,112.8,71.4,3
+GPT02-E,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,53.6,2
+GPT02-E,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,64.3,0
+GPT02-E,C4 informal,28,28,45.0,164.8,78.6,3
+GPT02-F,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GPT02-F,C2a sem m,28,28,25.4,68.8,64.3,1
+GPT02-F,C2b sem m,28,27,25.1,68.8,59.3,1
+GPT02-F,C2c sem m,28,28,24.7,65.3,60.7,1
+GPT02-F,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,46.4,1
+GPT02-F,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,67.9,1
+GPT02-F,C4 informal,28,28,36.8,129.3,67.9,1
+GEM02-C,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GEM02-C,C2a sem m,28,28,87.3,275.0,71.4,2
+GEM02-C,C2b sem m,28,27,87.0,275.0,77.8,2
+GEM02-C,C2c sem m,28,28,84.0,256.2,75.0,3
+GEM02-C,"C3a m conhecida, sanitários por regra padrão [H]",28,28,19.8,75.0,53.6,1
+GEM02-C,"C3b m conhecida, sanitários em faixa",28,28,19.3,37.5,50.0,0
+GEM02-C,C4 informal,28,28,72.1,256.2,78.6,3
+GEM02-D,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GEM02-D,C2a sem m,28,28,0.0,0.0,0.0,0
+GEM02-D,C2b sem m,28,28,0.0,0.0,0.0,0
+GEM02-D,C2c sem m,28,28,0.0,0.0,0.0,0
+GEM02-D,"C3a m conhecida, sanitários por regra padrão [H]",28,28,26.2,105.0,57.1,0
+GEM02-D,"C3b m conhecida, sanitários em faixa",28,28,27.6,60.0,71.4,0
+GEM02-D,C4 informal,28,28,26.2,105.0,57.1,0
+GEM02-E,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GEM02-E,C2a sem m,28,28,62.9,198.0,78.6,2
+GEM02-E,C2b sem m,28,27,62.7,198.0,81.5,2
+GEM02-E,C2c sem m,28,28,60.5,184.5,78.6,2
+GEM02-E,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,46.4,1
+GEM02-E,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,64.3,1
+GEM02-E,C4 informal,28,28,59.6,215.5,75.0,3
+GEM02-F,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GEM02-F,C2a sem m,28,28,43.9,114.0,71.4,3
+GEM02-F,C2b sem m,28,27,43.3,114.0,74.1,3
+GEM02-F,C2c sem m,28,28,43.6,115.2,71.4,3
+GEM02-F,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,46.4,2
+GEM02-F,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,71.4,2
+GEM02-F,C4 informal,28,28,47.2,157.5,71.4,4
+GEM02-G,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GEM02-G,C2a sem m,28,28,43.9,114.0,71.4,3
+GEM02-G,C2b sem m,28,27,43.3,114.0,74.1,3
+GEM02-G,C2c sem m,28,28,43.6,115.2,71.4,3
+GEM02-G,"C3a m conhecida, sanitários por regra padrão [H]",28,28,22.0,85.0,46.4,2
+GEM02-G,"C3b m conhecida, sanitários em faixa",28,28,22.1,45.0,71.4,2
+GEM02-G,C4 informal,28,28,47.2,157.5,71.4,4
+GRK02-C-R,C1 metragem e configuração,28,16,0.0,0.0,0.0,0
+GRK02-C-R,C2a sem m,28,15,50.7,150.0,46.7,0
+GRK02-C-R,C2b sem m,28,14,53.6,131.2,64.3,0
+GRK02-C-R,C2c sem m,28,11,57.0,138.8,45.5,0
+GRK02-C-R,"C3a m conhecida, sanitários por regra padrão [H]",28,16,14.2,52.5,37.5,0
+GRK02-C-R,"C3b m conhecida, sanitários em faixa",28,16,26.2,43.8,62.5,0
+GRK02-C-R,C4 informal,28,15,36.2,111.2,60.0,0
+GRK02-D-R,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GRK02-D-R,C2a sem m,28,28,0.0,0.0,0.0,0
+GRK02-D-R,C2b sem m,28,28,0.0,0.0,0.0,0
+GRK02-D-R,C2c sem m,28,28,0.0,0.0,0.0,0
+GRK02-D-R,"C3a m conhecida, sanitários por regra padrão [H]",28,28,25.6,101.0,64.3,0
+GRK02-D-R,"C3b m conhecida, sanitários em faixa",28,28,26.4,55.8,75.0,0
+GRK02-D-R,C4 informal,28,28,25.6,101.0,64.3,0
+GRK02-E-R,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GRK02-E-R,C2a sem m,28,28,34.9,110.0,60.7,1
+GRK02-E-R,C2b sem m,28,27,34.8,110.0,66.7,1
+GRK02-E-R,C2c sem m,28,28,33.6,102.5,64.3,1
+GRK02-E-R,"C3a m conhecida, sanitários por regra padrão [H]",28,28,25.6,101.0,53.6,1
+GRK02-E-R,"C3b m conhecida, sanitários em faixa",28,28,26.4,55.8,82.1,0
+GRK02-E-R,C4 informal,28,28,46.5,173.5,75.0,1
+GRK02-F-R,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GRK02-F-R,C2a sem m,28,28,106.6,291.5,75.0,7
+GRK02-F-R,C2b sem m,28,27,105.3,291.5,81.5,7
+GRK02-F-R,C2c sem m,28,28,104.2,275.8,85.7,7
+GRK02-F-R,"C3a m conhecida, sanitários por regra padrão [H]",28,28,23.1,87.5,57.1,1
+GRK02-F-R,"C3b m conhecida, sanitários em faixa",28,28,22.5,43.8,53.6,0
+GRK02-F-R,C4 informal,28,28,85.0,279.6,78.6,7
+GRK02-G-R,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+GRK02-G-R,C2a sem m,28,28,0.0,0.0,0.0,0
+GRK02-G-R,C2b sem m,28,28,0.0,0.0,0.0,0
+GRK02-G-R,C2c sem m,28,28,0.0,0.0,0.0,0
+GRK02-G-R,"C3a m conhecida, sanitários por regra padrão [H]",28,28,0.0,0.0,0.0,0
+GRK02-G-R,"C3b m conhecida, sanitários em faixa",28,28,0.0,0.0,0.0,0
+GRK02-G-R,C4 informal,28,28,0.0,0.0,0.0,0
+PPX02-B,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+PPX02-B,C2a sem m,28,28,139.7,440.0,75.0,9
+PPX02-B,C2b sem m,28,27,139.3,440.0,85.2,9
+PPX02-B,C2c sem m,28,28,134.4,410.0,96.4,9
+PPX02-B,"C3a m conhecida, sanitários por regra padrão [H]",28,28,40.2,135.0,60.7,1
+PPX02-B,"C3b m conhecida, sanitários em faixa",28,28,32.9,67.5,60.7,0
+PPX02-B,C4 informal,28,28,123.8,425.0,78.6,6
+PPX02-C,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+PPX02-C,C2a sem m,28,28,111.8,352.0,75.0,6
+PPX02-C,C2b sem m,28,27,111.4,352.0,74.1,6
+PPX02-C,C2c sem m,28,28,107.5,328.0,71.4,6
+PPX02-C,"C3a m conhecida, sanitários por regra padrão [H]",28,28,40.2,135.0,60.7,2
+PPX02-C,"C3b m conhecida, sanitários em faixa",28,28,32.9,67.5,60.7,2
+PPX02-C,C4 informal,28,28,107.1,367.0,78.6,5
+PPX02-D,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+PPX02-D,C2a sem m,28,28,0.0,0.0,0.0,0
+PPX02-D,C2b sem m,28,28,0.0,0.0,0.0,0
+PPX02-D,C2c sem m,28,28,0.0,0.0,0.0,0
+PPX02-D,"C3a m conhecida, sanitários por regra padrão [H]",28,28,28.6,110.0,46.4,0
+PPX02-D,"C3b m conhecida, sanitários em faixa",28,28,28.5,57.5,75.0,0
+PPX02-D,C4 informal,28,28,28.6,110.0,46.4,0
+PPX02-E,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+PPX02-E,C2a sem m,28,28,30.0,110.0,57.1,1
+PPX02-E,C2b sem m,28,27,30.0,110.0,59.3,1
+PPX02-E,C2c sem m,28,28,25.6,80.0,64.3,1
+PPX02-E,"C3a m conhecida, sanitários por regra padrão [H]",28,28,28.6,110.0,60.7,1
+PPX02-E,"C3b m conhecida, sanitários em faixa",28,28,28.5,57.5,75.0,0
+PPX02-E,C4 informal,28,28,47.5,182.5,71.4,1
+PPX02-F,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+PPX02-F,C2a sem m,28,28,46.5,154.0,60.7,3
+PPX02-F,C2b sem m,28,27,46.1,143.2,70.4,3
+PPX02-F,C2c sem m,28,28,39.6,129.7,71.4,3
+PPX02-F,"C3a m conhecida, sanitários por regra padrão [H]",28,28,35.0,144.8,60.7,3
+PPX02-F,"C3b m conhecida, sanitários em faixa",28,28,32.2,72.4,82.1,2
+PPX02-F,C4 informal,28,28,59.4,209.3,67.9,3
+INS02-C,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+INS02-C,C2a sem m,28,28,104.8,330.0,75.0,5
+INS02-C,C2b sem m,28,27,104.4,330.0,85.2,5
+INS02-C,C2c sem m,28,28,100.8,307.5,82.1,2
+INS02-C,"C3a m conhecida, sanitários por regra padrão [H]",28,28,0.0,0.0,0.0,0
+INS02-C,"C3b m conhecida, sanitários em faixa",28,28,0.0,0.0,0.0,0
+INS02-C,C4 informal,28,28,63.2,225.0,64.3,2
+INS02-D,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+INS02-D,C2a sem m,28,28,0.0,0.0,0.0,0
+INS02-D,C2b sem m,28,28,0.0,0.0,0.0,0
+INS02-D,C2c sem m,28,28,0.0,0.0,0.0,0
+INS02-D,"C3a m conhecida, sanitários por regra padrão [H]",28,28,26.4,100.0,53.6,0
+INS02-D,"C3b m conhecida, sanitários em faixa",28,28,25.7,50.0,71.4,0
+INS02-D,C4 informal,28,28,26.4,100.0,53.6,0
+INS02-E,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+INS02-E,C2a sem m,28,28,41.9,132.0,67.9,2
+INS02-E,C2b sem m,28,27,41.8,132.0,70.4,2
+INS02-E,C2c sem m,28,28,40.3,123.0,67.9,2
+INS02-E,"C3a m conhecida, sanitários por regra padrão [H]",28,28,26.4,100.0,60.7,2
+INS02-E,"C3b m conhecida, sanitários em faixa",28,28,25.7,50.0,75.0,1
+INS02-E,C4 informal,28,28,51.5,187.0,71.4,3
+INS02-F,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+INS02-F,C2a sem m,28,28,30.7,75.0,71.4,1
+INS02-F,C2b sem m,28,27,30.1,69.0,74.1,1
+INS02-F,C2c sem m,28,28,30.7,71.4,71.4,1
+INS02-F,"C3a m conhecida, sanitários por regra padrão [H]",28,28,26.4,100.0,57.1,1
+INS02-F,"C3b m conhecida, sanitários em faixa",28,28,25.7,50.0,71.4,0
+INS02-F,C4 informal,28,28,43.0,143.5,71.4,1
+LAB03-H1,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+LAB03-H1,C2a sem m,28,28,34.9,110.0,67.9,1
+LAB03-H1,C2b sem m,28,27,34.8,110.0,70.4,1
+LAB03-H1,C2c sem m,28,28,33.6,102.5,71.4,1
+LAB03-H1,"C3a m conhecida, sanitários por regra padrão [H]",28,28,25.9,103.0,57.1,1
+LAB03-H1,"C3b m conhecida, sanitários em faixa",28,28,27.0,57.9,67.9,0
+LAB03-H1,C4 informal,28,28,46.8,175.5,78.6,1
+LAB03-H2,C1 metragem e configuração,28,28,0.0,0.0,0.0,0
+LAB03-H2,C2a sem m,28,28,28.5,64.2,67.9,1
+LAB03-H2,C2b sem m,28,28,29.1,64.2,67.9,1
+LAB03-H2,C2c sem m,28,28,28.1,53.5,82.1,1
+LAB03-H2,"C3a m conhecida, sanitários por regra padrão [H]",28,28,28.5,118.4,50.0,1
+LAB03-H2,"C3b m conhecida, sanitários em faixa",28,28,28.0,59.2,75.0,1
+LAB03-H2,C4 informal,28,28,28.5,118.4,50.0,1

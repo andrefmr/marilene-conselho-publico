@@ -1,0 +1,897 @@
+modelo,cenario_base,variacao,base_min,novo_min,delta_min,muda_bloco30
+HIST-V3,P03,+10 m2,370.0,420.0,50.0,sim
+HIST-V3,P03,+1 quarto (mesma área),370.0,370.0,0.0,nao
+HIST-V3,P03,+1 banheiro completo,370.0,415.0,45.0,sim
+HIST-V3,P03,+1 lavabo,370.0,415.0,45.0,sim
+HIST-V3,P03,condição acumulada,370.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V3,P03,frequência avulsa (vs base do autor),370.0,370.0,0.0,nao
+HIST-V3,P03,frequência recorrente (vs base do autor),370.0,370.0,0.0,nao
+HIST-V3,P04,+10 m2,495.0,545.0,50.0,sim
+HIST-V3,P04,+1 quarto (mesma área),495.0,495.0,0.0,nao
+HIST-V3,P04,+1 banheiro completo,495.0,540.0,45.0,sim
+HIST-V3,P04,+1 lavabo,495.0,540.0,45.0,sim
+HIST-V3,P04,condição acumulada,495.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V3,P04,frequência avulsa (vs base do autor),495.0,495.0,0.0,nao
+HIST-V3,P04,frequência recorrente (vs base do autor),495.0,495.0,0.0,nao
+HIST-V3,P05,+10 m2,690.0,740.0,50.0,sim
+HIST-V3,P05,+1 quarto (mesma área),690.0,690.0,0.0,nao
+HIST-V3,P05,+1 banheiro completo,690.0,735.0,45.0,sim
+HIST-V3,P05,+1 lavabo,690.0,735.0,45.0,sim
+HIST-V3,P05,condição acumulada,690.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V3,P05,frequência avulsa (vs base do autor),690.0,690.0,0.0,nao
+HIST-V3,P05,frequência recorrente (vs base do autor),690.0,690.0,0.0,nao
+HIST-V3,P07,+10 m2,1135.0,1185.0,50.0,sim
+HIST-V3,P07,+1 quarto (mesma área),1135.0,1135.0,0.0,nao
+HIST-V3,P07,+1 banheiro completo,1135.0,1180.0,45.0,sim
+HIST-V3,P07,+1 lavabo,1135.0,1180.0,45.0,sim
+HIST-V3,P07,condição acumulada,1135.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V3,P07,frequência avulsa (vs base do autor),1135.0,1135.0,0.0,nao
+HIST-V3,P07,frequência recorrente (vs base do autor),1135.0,1135.0,0.0,nao
+HIST-V0,P03,+10 m2,345.0,345.0,0.0,nao
+HIST-V0,P03,+1 quarto (mesma área),345.0,405.0,60.0,sim
+HIST-V0,P03,+1 banheiro completo,345.0,390.0,45.0,sim
+HIST-V0,P03,+1 lavabo,345.0,390.0,45.0,sim
+HIST-V0,P03,condição acumulada,345.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V0,P03,frequência avulsa (vs base do autor),345.0,345.0,0.0,nao
+HIST-V0,P03,frequência recorrente (vs base do autor),345.0,345.0,0.0,nao
+HIST-V0,P04,+10 m2,405.0,405.0,0.0,nao
+HIST-V0,P04,+1 quarto (mesma área),405.0,525.0,120.0,sim
+HIST-V0,P04,+1 banheiro completo,405.0,450.0,45.0,sim
+HIST-V0,P04,+1 lavabo,405.0,450.0,45.0,sim
+HIST-V0,P04,condição acumulada,405.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V0,P04,frequência avulsa (vs base do autor),405.0,405.0,0.0,nao
+HIST-V0,P04,frequência recorrente (vs base do autor),405.0,405.0,0.0,nao
+HIST-V0,P05,+10 m2,510.0,570.0,60.0,sim
+HIST-V0,P05,+1 quarto (mesma área),510.0,570.0,60.0,sim
+HIST-V0,P05,+1 banheiro completo,510.0,555.0,45.0,sim
+HIST-V0,P05,+1 lavabo,510.0,555.0,45.0,sim
+HIST-V0,P05,condição acumulada,510.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V0,P05,frequência avulsa (vs base do autor),510.0,510.0,0.0,nao
+HIST-V0,P05,frequência recorrente (vs base do autor),510.0,510.0,0.0,nao
+HIST-V0,P07,+10 m2,855.0,915.0,60.0,sim
+HIST-V0,P07,+1 quarto (mesma área),855.0,AUSENTE,AUSENTE,AUSENTE
+HIST-V0,P07,+1 banheiro completo,855.0,900.0,45.0,sim
+HIST-V0,P07,+1 lavabo,855.0,900.0,45.0,sim
+HIST-V0,P07,condição acumulada,855.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+HIST-V0,P07,frequência avulsa (vs base do autor),855.0,855.0,0.0,nao
+HIST-V0,P07,frequência recorrente (vs base do autor),855.0,855.0,0.0,nao
+CLA02-C,P03,+10 m2,223.0,255.0,32.0,sim
+CLA02-C,P03,+1 quarto (mesma área),223.0,223.0,0.0,nao
+CLA02-C,P03,+1 banheiro completo,223.0,253.0,30.0,sim
+CLA02-C,P03,+1 lavabo,223.0,238.0,15.0,nao
+CLA02-C,P03,condição acumulada,223.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-C,P03,frequência avulsa (vs base do autor),223.0,267.6,44.6,sim
+CLA02-C,P03,frequência recorrente (vs base do autor),223.0,223.0,0.0,nao
+CLA02-C,P04,+10 m2,318.0,350.0,32.0,sim
+CLA02-C,P04,+1 quarto (mesma área),318.0,318.0,0.0,nao
+CLA02-C,P04,+1 banheiro completo,318.0,348.0,30.0,sim
+CLA02-C,P04,+1 lavabo,318.0,333.0,15.0,sim
+CLA02-C,P04,condição acumulada,318.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-C,P04,frequência avulsa (vs base do autor),318.0,381.6,63.6,sim
+CLA02-C,P04,frequência recorrente (vs base do autor),318.0,318.0,0.0,nao
+CLA02-C,P05,+10 m2,429.0,461.0,32.0,sim
+CLA02-C,P05,+1 quarto (mesma área),429.0,429.0,0.0,nao
+CLA02-C,P05,+1 banheiro completo,429.0,459.0,30.0,sim
+CLA02-C,P05,+1 lavabo,429.0,444.0,15.0,nao
+CLA02-C,P05,condição acumulada,429.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-C,P05,frequência avulsa (vs base do autor),429.0,514.8,85.8,sim
+CLA02-C,P05,frequência recorrente (vs base do autor),429.0,429.0,0.0,nao
+CLA02-C,P07,+10 m2,715.0,747.0,32.0,sim
+CLA02-C,P07,+1 quarto (mesma área),715.0,715.0,0.0,nao
+CLA02-C,P07,+1 banheiro completo,715.0,745.0,30.0,sim
+CLA02-C,P07,+1 lavabo,715.0,730.0,15.0,sim
+CLA02-C,P07,condição acumulada,715.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-C,P07,frequência avulsa (vs base do autor),715.0,858.0,143.0,sim
+CLA02-C,P07,frequência recorrente (vs base do autor),715.0,715.0,0.0,nao
+CLA02-D,P03,+10 m2,235.0,235.0,0.0,nao
+CLA02-D,P03,+1 quarto (mesma área),235.0,265.0,30.0,sim
+CLA02-D,P03,+1 banheiro completo,235.0,280.0,45.0,sim
+CLA02-D,P03,+1 lavabo,235.0,250.0,15.0,sim
+CLA02-D,P03,condição acumulada,235.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-D,P03,frequência avulsa (vs base do autor),235.0,282.0,47.0,sim
+CLA02-D,P03,frequência recorrente (vs base do autor),235.0,235.0,0.0,nao
+CLA02-D,P04,+10 m2,295.0,295.0,0.0,nao
+CLA02-D,P04,+1 quarto (mesma área),295.0,325.0,30.0,sim
+CLA02-D,P04,+1 banheiro completo,295.0,340.0,45.0,sim
+CLA02-D,P04,+1 lavabo,295.0,310.0,15.0,sim
+CLA02-D,P04,condição acumulada,295.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-D,P04,frequência avulsa (vs base do autor),295.0,354.0,59.0,sim
+CLA02-D,P04,frequência recorrente (vs base do autor),295.0,295.0,0.0,nao
+CLA02-D,P05,+10 m2,310.0,310.0,0.0,nao
+CLA02-D,P05,+1 quarto (mesma área),310.0,340.0,30.0,sim
+CLA02-D,P05,+1 banheiro completo,310.0,355.0,45.0,sim
+CLA02-D,P05,+1 lavabo,310.0,325.0,15.0,nao
+CLA02-D,P05,condição acumulada,310.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-D,P05,frequência avulsa (vs base do autor),310.0,372.0,62.0,sim
+CLA02-D,P05,frequência recorrente (vs base do autor),310.0,310.0,0.0,nao
+CLA02-D,P07,+10 m2,385.0,385.0,0.0,nao
+CLA02-D,P07,+1 quarto (mesma área),385.0,415.0,30.0,sim
+CLA02-D,P07,+1 banheiro completo,385.0,430.0,45.0,sim
+CLA02-D,P07,+1 lavabo,385.0,400.0,15.0,sim
+CLA02-D,P07,condição acumulada,385.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-D,P07,frequência avulsa (vs base do autor),385.0,462.0,77.0,sim
+CLA02-D,P07,frequência recorrente (vs base do autor),385.0,385.0,0.0,nao
+CLA02-E,P03,+10 m2,238.0,250.0,12.0,sim
+CLA02-E,P03,+1 quarto (mesma área),238.0,253.0,15.0,sim
+CLA02-E,P03,+1 banheiro completo,238.0,278.0,40.0,sim
+CLA02-E,P03,+1 lavabo,238.0,253.0,15.0,sim
+CLA02-E,P03,condição acumulada,238.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-E,P03,frequência avulsa (vs base do autor),238.0,285.6,47.6,sim
+CLA02-E,P03,frequência recorrente (vs base do autor),238.0,238.0,0.0,nao
+CLA02-E,P04,+10 m2,308.0,320.0,12.0,nao
+CLA02-E,P04,+1 quarto (mesma área),308.0,323.0,15.0,nao
+CLA02-E,P04,+1 banheiro completo,308.0,348.0,40.0,sim
+CLA02-E,P04,+1 lavabo,308.0,323.0,15.0,nao
+CLA02-E,P04,condição acumulada,308.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-E,P04,frequência avulsa (vs base do autor),308.0,369.6,61.6,sim
+CLA02-E,P04,frequência recorrente (vs base do autor),308.0,308.0,0.0,nao
+CLA02-E,P05,+10 m2,359.0,371.0,12.0,sim
+CLA02-E,P05,+1 quarto (mesma área),359.0,374.0,15.0,sim
+CLA02-E,P05,+1 banheiro completo,359.0,399.0,40.0,sim
+CLA02-E,P05,+1 lavabo,359.0,374.0,15.0,sim
+CLA02-E,P05,condição acumulada,359.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-E,P05,frequência avulsa (vs base do autor),359.0,430.8,71.8,sim
+CLA02-E,P05,frequência recorrente (vs base do autor),359.0,359.0,0.0,nao
+CLA02-E,P07,+10 m2,510.0,522.0,12.0,sim
+CLA02-E,P07,+1 quarto (mesma área),510.0,525.0,15.0,sim
+CLA02-E,P07,+1 banheiro completo,510.0,550.0,40.0,sim
+CLA02-E,P07,+1 lavabo,510.0,525.0,15.0,sim
+CLA02-E,P07,condição acumulada,510.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-E,P07,frequência avulsa (vs base do autor),510.0,612.0,102.0,sim
+CLA02-E,P07,frequência recorrente (vs base do autor),510.0,510.0,0.0,nao
+CLA02-F,P03,+10 m2,231.0,255.0,24.0,sim
+CLA02-F,P03,+1 quarto (mesma área),231.0,231.0,0.0,nao
+CLA02-F,P03,+1 banheiro completo,231.0,266.0,35.0,sim
+CLA02-F,P03,+1 lavabo,231.0,246.0,15.0,sim
+CLA02-F,P03,condição acumulada,231.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-F,P03,frequência avulsa (vs base do autor),231.0,277.2,46.2,sim
+CLA02-F,P03,frequência recorrente (vs base do autor),231.0,231.0,0.0,nao
+CLA02-F,P04,+10 m2,311.0,335.0,24.0,sim
+CLA02-F,P04,+1 quarto (mesma área),311.0,311.0,0.0,nao
+CLA02-F,P04,+1 banheiro completo,311.0,346.0,35.0,sim
+CLA02-F,P04,+1 lavabo,311.0,326.0,15.0,nao
+CLA02-F,P04,condição acumulada,311.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-F,P04,frequência avulsa (vs base do autor),311.0,373.2,62.2,sim
+CLA02-F,P04,frequência recorrente (vs base do autor),311.0,311.0,0.0,nao
+CLA02-F,P05,+10 m2,382.0,398.0,16.0,sim
+CLA02-F,P05,+1 quarto (mesma área),382.0,382.0,0.0,nao
+CLA02-F,P05,+1 banheiro completo,382.0,417.0,35.0,sim
+CLA02-F,P05,+1 lavabo,382.0,397.0,15.0,sim
+CLA02-F,P05,condição acumulada,382.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-F,P05,frequência avulsa (vs base do autor),382.0,458.4,76.4,sim
+CLA02-F,P05,frequência recorrente (vs base do autor),382.0,382.0,0.0,nao
+CLA02-F,P07,+10 m2,545.0,561.0,16.0,nao
+CLA02-F,P07,+1 quarto (mesma área),545.0,545.0,0.0,nao
+CLA02-F,P07,+1 banheiro completo,545.0,580.0,35.0,sim
+CLA02-F,P07,+1 lavabo,545.0,560.0,15.0,nao
+CLA02-F,P07,condição acumulada,545.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-F,P07,frequência avulsa (vs base do autor),545.0,654.0,109.0,sim
+CLA02-F,P07,frequência recorrente (vs base do autor),545.0,545.0,0.0,nao
+CLA02-G,P03,+10 m2,255.0,255.0,0.0,nao
+CLA02-G,P03,+1 quarto (mesma área),255.0,315.0,60.0,sim
+CLA02-G,P03,+1 banheiro completo,255.0,285.0,30.0,sim
+CLA02-G,P03,+1 lavabo,255.0,270.0,15.0,nao
+CLA02-G,P03,condição acumulada,255.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-G,P03,frequência avulsa (vs base do autor),255.0,306.0,51.0,sim
+CLA02-G,P03,frequência recorrente (vs base do autor),255.0,255.0,0.0,nao
+CLA02-G,P04,+10 m2,330.0,330.0,0.0,nao
+CLA02-G,P04,+1 quarto (mesma área),330.0,390.0,60.0,sim
+CLA02-G,P04,+1 banheiro completo,330.0,360.0,30.0,sim
+CLA02-G,P04,+1 lavabo,330.0,345.0,15.0,sim
+CLA02-G,P04,condição acumulada,330.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-G,P04,frequência avulsa (vs base do autor),330.0,396.0,66.0,sim
+CLA02-G,P04,frequência recorrente (vs base do autor),330.0,330.0,0.0,nao
+CLA02-G,P05,+10 m2,375.0,405.0,30.0,sim
+CLA02-G,P05,+1 quarto (mesma área),375.0,405.0,30.0,sim
+CLA02-G,P05,+1 banheiro completo,375.0,405.0,30.0,sim
+CLA02-G,P05,+1 lavabo,375.0,390.0,15.0,nao
+CLA02-G,P05,condição acumulada,375.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-G,P05,frequência avulsa (vs base do autor),375.0,450.0,75.0,sim
+CLA02-G,P05,frequência recorrente (vs base do autor),375.0,375.0,0.0,nao
+CLA02-G,P07,+10 m2,555.0,585.0,30.0,sim
+CLA02-G,P07,+1 quarto (mesma área),555.0,AUSENTE,AUSENTE,AUSENTE
+CLA02-G,P07,+1 banheiro completo,555.0,585.0,30.0,sim
+CLA02-G,P07,+1 lavabo,555.0,570.0,15.0,nao
+CLA02-G,P07,condição acumulada,555.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+CLA02-G,P07,frequência avulsa (vs base do autor),555.0,666.0,111.0,sim
+CLA02-G,P07,frequência recorrente (vs base do autor),555.0,555.0,0.0,nao
+GPT02-C,P03,+10 m2,217.0,235.0,18.0,nao
+GPT02-C,P03,+1 quarto (mesma área),217.0,217.0,0.0,nao
+GPT02-C,P03,+1 banheiro completo,217.0,217.0,0.0,nao
+GPT02-C,P03,+1 lavabo,217.0,217.0,0.0,nao
+GPT02-C,P03,condição acumulada,217.0,271.2,54.2,sim
+GPT02-C,P03,frequência avulsa (vs base do autor),217.0,217.0,0.0,nao
+GPT02-C,P03,frequência recorrente (vs base do autor),217.0,217.0,0.0,nao
+GPT02-C,P04,+10 m2,262.0,280.0,18.0,sim
+GPT02-C,P04,+1 quarto (mesma área),262.0,262.0,0.0,nao
+GPT02-C,P04,+1 banheiro completo,262.0,262.0,0.0,nao
+GPT02-C,P04,+1 lavabo,262.0,262.0,0.0,nao
+GPT02-C,P04,condição acumulada,262.0,327.5,65.5,sim
+GPT02-C,P04,frequência avulsa (vs base do autor),262.0,262.0,0.0,nao
+GPT02-C,P04,frequência recorrente (vs base do autor),262.0,262.0,0.0,nao
+GPT02-C,P05,+10 m2,316.0,334.0,18.0,sim
+GPT02-C,P05,+1 quarto (mesma área),316.0,316.0,0.0,nao
+GPT02-C,P05,+1 banheiro completo,316.0,316.0,0.0,nao
+GPT02-C,P05,+1 lavabo,316.0,316.0,0.0,nao
+GPT02-C,P05,condição acumulada,316.0,395.0,79.0,sim
+GPT02-C,P05,frequência avulsa (vs base do autor),316.0,316.0,0.0,nao
+GPT02-C,P05,frequência recorrente (vs base do autor),316.0,316.0,0.0,nao
+GPT02-C,P07,+10 m2,460.0,478.0,18.0,nao
+GPT02-C,P07,+1 quarto (mesma área),460.0,460.0,0.0,nao
+GPT02-C,P07,+1 banheiro completo,460.0,460.0,0.0,nao
+GPT02-C,P07,+1 lavabo,460.0,460.0,0.0,nao
+GPT02-C,P07,condição acumulada,460.0,575.0,115.0,sim
+GPT02-C,P07,frequência avulsa (vs base do autor),460.0,460.0,0.0,nao
+GPT02-C,P07,frequência recorrente (vs base do autor),460.0,460.0,0.0,nao
+GPT02-D,P03,+10 m2,235.0,235.0,0.0,nao
+GPT02-D,P03,+1 quarto (mesma área),235.0,265.0,30.0,sim
+GPT02-D,P03,+1 banheiro completo,235.0,275.0,40.0,sim
+GPT02-D,P03,+1 lavabo,235.0,250.0,15.0,sim
+GPT02-D,P03,condição acumulada,235.0,293.8,58.8,sim
+GPT02-D,P03,frequência avulsa (vs base do autor),235.0,235.0,0.0,nao
+GPT02-D,P03,frequência recorrente (vs base do autor),235.0,235.0,0.0,nao
+GPT02-D,P04,+10 m2,290.0,290.0,0.0,nao
+GPT02-D,P04,+1 quarto (mesma área),290.0,320.0,30.0,sim
+GPT02-D,P04,+1 banheiro completo,290.0,330.0,40.0,sim
+GPT02-D,P04,+1 lavabo,290.0,305.0,15.0,sim
+GPT02-D,P04,condição acumulada,290.0,362.5,72.5,sim
+GPT02-D,P04,frequência avulsa (vs base do autor),290.0,290.0,0.0,nao
+GPT02-D,P04,frequência recorrente (vs base do autor),290.0,290.0,0.0,nao
+GPT02-D,P05,+10 m2,305.0,305.0,0.0,nao
+GPT02-D,P05,+1 quarto (mesma área),305.0,335.0,30.0,sim
+GPT02-D,P05,+1 banheiro completo,305.0,345.0,40.0,sim
+GPT02-D,P05,+1 lavabo,305.0,320.0,15.0,nao
+GPT02-D,P05,condição acumulada,305.0,381.2,76.2,sim
+GPT02-D,P05,frequência avulsa (vs base do autor),305.0,305.0,0.0,nao
+GPT02-D,P05,frequência recorrente (vs base do autor),305.0,305.0,0.0,nao
+GPT02-D,P07,+10 m2,375.0,375.0,0.0,nao
+GPT02-D,P07,+1 quarto (mesma área),375.0,405.0,30.0,sim
+GPT02-D,P07,+1 banheiro completo,375.0,415.0,40.0,sim
+GPT02-D,P07,+1 lavabo,375.0,390.0,15.0,nao
+GPT02-D,P07,condição acumulada,375.0,468.8,93.8,sim
+GPT02-D,P07,frequência avulsa (vs base do autor),375.0,375.0,0.0,nao
+GPT02-D,P07,frequência recorrente (vs base do autor),375.0,375.0,0.0,nao
+GPT02-E,P03,+10 m2,241.5,252.5,11.0,nao
+GPT02-E,P03,+1 quarto (mesma área),241.5,256.5,15.0,nao
+GPT02-E,P03,+1 banheiro completo,241.5,276.5,35.0,sim
+GPT02-E,P03,+1 lavabo,241.5,256.5,15.0,nao
+GPT02-E,P03,condição acumulada,241.5,301.9,60.4,sim
+GPT02-E,P03,frequência avulsa (vs base do autor),241.5,241.5,0.0,nao
+GPT02-E,P03,frequência recorrente (vs base do autor),241.5,241.5,0.0,nao
+GPT02-E,P04,+10 m2,304.0,315.0,11.0,nao
+GPT02-E,P04,+1 quarto (mesma área),304.0,319.0,15.0,nao
+GPT02-E,P04,+1 banheiro completo,304.0,339.0,35.0,sim
+GPT02-E,P04,+1 lavabo,304.0,319.0,15.0,nao
+GPT02-E,P04,condição acumulada,304.0,380.0,76.0,sim
+GPT02-E,P04,frequência avulsa (vs base do autor),304.0,304.0,0.0,nao
+GPT02-E,P04,frequência recorrente (vs base do autor),304.0,304.0,0.0,nao
+GPT02-E,P05,+10 m2,352.0,363.0,11.0,sim
+GPT02-E,P05,+1 quarto (mesma área),352.0,367.0,15.0,sim
+GPT02-E,P05,+1 banheiro completo,352.0,387.0,35.0,sim
+GPT02-E,P05,+1 lavabo,352.0,367.0,15.0,sim
+GPT02-E,P05,condição acumulada,352.0,440.0,88.0,sim
+GPT02-E,P05,frequência avulsa (vs base do autor),352.0,352.0,0.0,nao
+GPT02-E,P05,frequência recorrente (vs base do autor),352.0,352.0,0.0,nao
+GPT02-E,P07,+10 m2,490.0,501.0,11.0,nao
+GPT02-E,P07,+1 quarto (mesma área),490.0,505.0,15.0,nao
+GPT02-E,P07,+1 banheiro completo,490.0,525.0,35.0,sim
+GPT02-E,P07,+1 lavabo,490.0,505.0,15.0,nao
+GPT02-E,P07,condição acumulada,490.0,612.5,122.5,sim
+GPT02-E,P07,frequência avulsa (vs base do autor),490.0,490.0,0.0,nao
+GPT02-E,P07,frequência recorrente (vs base do autor),490.0,490.0,0.0,nao
+GPT02-F,P03,+10 m2,242.0,250.2,8.2,nao
+GPT02-F,P03,+1 quarto (mesma área),242.0,257.0,15.0,nao
+GPT02-F,P03,+1 banheiro completo,242.0,277.0,35.0,sim
+GPT02-F,P03,+1 lavabo,242.0,257.0,15.0,nao
+GPT02-F,P03,condição acumulada,242.0,302.5,60.5,sim
+GPT02-F,P03,frequência avulsa (vs base do autor),242.0,242.0,0.0,nao
+GPT02-F,P03,frequência recorrente (vs base do autor),242.0,242.0,0.0,nao
+GPT02-F,P04,+10 m2,296.9,304.5,7.6,sim
+GPT02-F,P04,+1 quarto (mesma área),296.9,311.9,15.0,sim
+GPT02-F,P04,+1 banheiro completo,296.9,331.9,35.0,sim
+GPT02-F,P04,+1 lavabo,296.9,311.9,15.0,sim
+GPT02-F,P04,condição acumulada,296.9,371.1,74.2,sim
+GPT02-F,P04,frequência avulsa (vs base do autor),296.9,296.9,0.0,nao
+GPT02-F,P04,frequência recorrente (vs base do autor),296.9,296.9,0.0,nao
+GPT02-F,P05,+10 m2,334.0,341.1,7.1,nao
+GPT02-F,P05,+1 quarto (mesma área),334.0,349.0,15.0,nao
+GPT02-F,P05,+1 banheiro completo,334.0,369.0,35.0,sim
+GPT02-F,P05,+1 lavabo,334.0,349.0,15.0,nao
+GPT02-F,P05,condição acumulada,334.0,417.5,83.5,sim
+GPT02-F,P05,frequência avulsa (vs base do autor),334.0,334.0,0.0,nao
+GPT02-F,P05,frequência recorrente (vs base do autor),334.0,334.0,0.0,nao
+GPT02-F,P07,+10 m2,437.3,443.5,6.2,nao
+GPT02-F,P07,+1 quarto (mesma área),437.3,452.3,15.0,sim
+GPT02-F,P07,+1 banheiro completo,437.3,472.3,35.0,sim
+GPT02-F,P07,+1 lavabo,437.3,452.3,15.0,sim
+GPT02-F,P07,condição acumulada,437.3,546.6,109.3,sim
+GPT02-F,P07,frequência avulsa (vs base do autor),437.3,437.3,0.0,nao
+GPT02-F,P07,frequência recorrente (vs base do autor),437.3,437.3,0.0,nao
+GEM02-C,P03,+10 m2,237.5,262.5,25.0,sim
+GEM02-C,P03,+1 quarto (mesma área),237.5,237.5,0.0,nao
+GEM02-C,P03,+1 banheiro completo,237.5,267.5,30.0,sim
+GEM02-C,P03,+1 lavabo,237.5,252.5,15.0,sim
+GEM02-C,P03,condição acumulada,237.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-C,P03,frequência avulsa (vs base do autor),237.5,237.5,0.0,nao
+GEM02-C,P03,frequência recorrente (vs base do autor),237.5,237.5,0.0,nao
+GEM02-C,P04,+10 m2,315.0,340.0,25.0,sim
+GEM02-C,P04,+1 quarto (mesma área),315.0,315.0,0.0,nao
+GEM02-C,P04,+1 banheiro completo,315.0,345.0,30.0,sim
+GEM02-C,P04,+1 lavabo,315.0,330.0,15.0,nao
+GEM02-C,P04,condição acumulada,315.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-C,P04,frequência avulsa (vs base do autor),315.0,315.0,0.0,nao
+GEM02-C,P04,frequência recorrente (vs base do autor),315.0,315.0,0.0,nao
+GEM02-C,P05,+10 m2,405.0,430.0,25.0,sim
+GEM02-C,P05,+1 quarto (mesma área),405.0,405.0,0.0,nao
+GEM02-C,P05,+1 banheiro completo,405.0,435.0,30.0,sim
+GEM02-C,P05,+1 lavabo,405.0,420.0,15.0,nao
+GEM02-C,P05,condição acumulada,405.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-C,P05,frequência avulsa (vs base do autor),405.0,405.0,0.0,nao
+GEM02-C,P05,frequência recorrente (vs base do autor),405.0,405.0,0.0,nao
+GEM02-C,P07,+10 m2,635.0,660.0,25.0,nao
+GEM02-C,P07,+1 quarto (mesma área),635.0,635.0,0.0,nao
+GEM02-C,P07,+1 banheiro completo,635.0,665.0,30.0,sim
+GEM02-C,P07,+1 lavabo,635.0,650.0,15.0,nao
+GEM02-C,P07,condição acumulada,635.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-C,P07,frequência avulsa (vs base do autor),635.0,635.0,0.0,nao
+GEM02-C,P07,frequência recorrente (vs base do autor),635.0,635.0,0.0,nao
+GEM02-D,P03,+10 m2,225.0,225.0,0.0,nao
+GEM02-D,P03,+1 quarto (mesma área),225.0,255.0,30.0,sim
+GEM02-D,P03,+1 banheiro completo,225.0,270.0,45.0,sim
+GEM02-D,P03,+1 lavabo,225.0,240.0,15.0,nao
+GEM02-D,P03,condição acumulada,225.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-D,P03,frequência avulsa (vs base do autor),225.0,225.0,0.0,nao
+GEM02-D,P03,frequência recorrente (vs base do autor),225.0,225.0,0.0,nao
+GEM02-D,P04,+10 m2,285.0,285.0,0.0,nao
+GEM02-D,P04,+1 quarto (mesma área),285.0,315.0,30.0,sim
+GEM02-D,P04,+1 banheiro completo,285.0,330.0,45.0,sim
+GEM02-D,P04,+1 lavabo,285.0,300.0,15.0,nao
+GEM02-D,P04,condição acumulada,285.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-D,P04,frequência avulsa (vs base do autor),285.0,285.0,0.0,nao
+GEM02-D,P04,frequência recorrente (vs base do autor),285.0,285.0,0.0,nao
+GEM02-D,P05,+10 m2,300.0,300.0,0.0,nao
+GEM02-D,P05,+1 quarto (mesma área),300.0,330.0,30.0,sim
+GEM02-D,P05,+1 banheiro completo,300.0,345.0,45.0,sim
+GEM02-D,P05,+1 lavabo,300.0,315.0,15.0,sim
+GEM02-D,P05,condição acumulada,300.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-D,P05,frequência avulsa (vs base do autor),300.0,300.0,0.0,nao
+GEM02-D,P05,frequência recorrente (vs base do autor),300.0,300.0,0.0,nao
+GEM02-D,P07,+10 m2,375.0,375.0,0.0,nao
+GEM02-D,P07,+1 quarto (mesma área),375.0,405.0,30.0,sim
+GEM02-D,P07,+1 banheiro completo,375.0,420.0,45.0,sim
+GEM02-D,P07,+1 lavabo,375.0,390.0,15.0,nao
+GEM02-D,P07,condição acumulada,375.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-D,P07,frequência avulsa (vs base do autor),375.0,375.0,0.0,nao
+GEM02-D,P07,frequência recorrente (vs base do autor),375.0,375.0,0.0,nao
+GEM02-E,P03,+10 m2,257.0,275.0,18.0,sim
+GEM02-E,P03,+1 quarto (mesma área),257.0,272.0,15.0,sim
+GEM02-E,P03,+1 banheiro completo,257.0,292.0,35.0,sim
+GEM02-E,P03,+1 lavabo,257.0,272.0,15.0,sim
+GEM02-E,P03,condição acumulada,257.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-E,P03,frequência avulsa (vs base do autor),257.0,257.0,0.0,nao
+GEM02-E,P03,frequência recorrente (vs base do autor),257.0,257.0,0.0,nao
+GEM02-E,P04,+10 m2,337.0,355.0,18.0,nao
+GEM02-E,P04,+1 quarto (mesma área),337.0,352.0,15.0,nao
+GEM02-E,P04,+1 banheiro completo,337.0,372.0,35.0,sim
+GEM02-E,P04,+1 lavabo,337.0,352.0,15.0,nao
+GEM02-E,P04,condição acumulada,337.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-E,P04,frequência avulsa (vs base do autor),337.0,337.0,0.0,nao
+GEM02-E,P04,frequência recorrente (vs base do autor),337.0,337.0,0.0,nao
+GEM02-E,P05,+10 m2,406.0,424.0,18.0,sim
+GEM02-E,P05,+1 quarto (mesma área),406.0,421.0,15.0,sim
+GEM02-E,P05,+1 banheiro completo,406.0,441.0,35.0,sim
+GEM02-E,P05,+1 lavabo,406.0,421.0,15.0,sim
+GEM02-E,P05,condição acumulada,406.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-E,P05,frequência avulsa (vs base do autor),406.0,406.0,0.0,nao
+GEM02-E,P05,frequência recorrente (vs base do autor),406.0,406.0,0.0,nao
+GEM02-E,P07,+10 m2,600.0,618.0,18.0,sim
+GEM02-E,P07,+1 quarto (mesma área),600.0,615.0,15.0,sim
+GEM02-E,P07,+1 banheiro completo,600.0,635.0,35.0,sim
+GEM02-E,P07,+1 lavabo,600.0,615.0,15.0,sim
+GEM02-E,P07,condição acumulada,600.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-E,P07,frequência avulsa (vs base do autor),600.0,600.0,0.0,nao
+GEM02-E,P07,frequência recorrente (vs base do autor),600.0,600.0,0.0,nao
+GEM02-F,P03,+10 m2,262.0,276.0,14.0,sim
+GEM02-F,P03,+1 quarto (mesma área),262.0,277.0,15.0,sim
+GEM02-F,P03,+1 banheiro completo,262.0,297.0,35.0,sim
+GEM02-F,P03,+1 lavabo,262.0,277.0,15.0,sim
+GEM02-F,P03,condição acumulada,262.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-F,P03,frequência avulsa (vs base do autor),262.0,262.0,0.0,nao
+GEM02-F,P03,frequência recorrente (vs base do autor),262.0,262.0,0.0,nao
+GEM02-F,P04,+10 m2,332.0,346.0,14.0,nao
+GEM02-F,P04,+1 quarto (mesma área),332.0,347.0,15.0,nao
+GEM02-F,P04,+1 banheiro completo,332.0,367.0,35.0,sim
+GEM02-F,P04,+1 lavabo,332.0,347.0,15.0,nao
+GEM02-F,P04,condição acumulada,332.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-F,P04,frequência avulsa (vs base do autor),332.0,332.0,0.0,nao
+GEM02-F,P04,frequência recorrente (vs base do autor),332.0,332.0,0.0,nao
+GEM02-F,P05,+10 m2,389.0,399.0,10.0,sim
+GEM02-F,P05,+1 quarto (mesma área),389.0,404.0,15.0,sim
+GEM02-F,P05,+1 banheiro completo,389.0,424.0,35.0,sim
+GEM02-F,P05,+1 lavabo,389.0,404.0,15.0,sim
+GEM02-F,P05,condição acumulada,389.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-F,P05,frequência avulsa (vs base do autor),389.0,389.0,0.0,nao
+GEM02-F,P05,frequência recorrente (vs base do autor),389.0,389.0,0.0,nao
+GEM02-F,P07,+10 m2,519.0,529.0,10.0,nao
+GEM02-F,P07,+1 quarto (mesma área),519.0,534.0,15.0,nao
+GEM02-F,P07,+1 banheiro completo,519.0,554.0,35.0,sim
+GEM02-F,P07,+1 lavabo,519.0,534.0,15.0,nao
+GEM02-F,P07,condição acumulada,519.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-F,P07,frequência avulsa (vs base do autor),519.0,519.0,0.0,nao
+GEM02-F,P07,frequência recorrente (vs base do autor),519.0,519.0,0.0,nao
+GEM02-G,P03,+10 m2,262.0,276.0,14.0,sim
+GEM02-G,P03,+1 quarto (mesma área),262.0,277.0,15.0,sim
+GEM02-G,P03,+1 banheiro completo,262.0,297.0,35.0,sim
+GEM02-G,P03,+1 lavabo,262.0,277.0,15.0,sim
+GEM02-G,P03,condição acumulada,262.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-G,P03,frequência avulsa (vs base do autor),262.0,262.0,0.0,nao
+GEM02-G,P03,frequência recorrente (vs base do autor),262.0,235.8,-26.2,sim
+GEM02-G,P04,+10 m2,332.0,346.0,14.0,nao
+GEM02-G,P04,+1 quarto (mesma área),332.0,347.0,15.0,nao
+GEM02-G,P04,+1 banheiro completo,332.0,367.0,35.0,sim
+GEM02-G,P04,+1 lavabo,332.0,347.0,15.0,nao
+GEM02-G,P04,condição acumulada,332.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-G,P04,frequência avulsa (vs base do autor),332.0,332.0,0.0,nao
+GEM02-G,P04,frequência recorrente (vs base do autor),332.0,298.8,-33.2,sim
+GEM02-G,P05,+10 m2,389.0,399.0,10.0,sim
+GEM02-G,P05,+1 quarto (mesma área),389.0,404.0,15.0,sim
+GEM02-G,P05,+1 banheiro completo,389.0,424.0,35.0,sim
+GEM02-G,P05,+1 lavabo,389.0,404.0,15.0,sim
+GEM02-G,P05,condição acumulada,389.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-G,P05,frequência avulsa (vs base do autor),389.0,389.0,0.0,nao
+GEM02-G,P05,frequência recorrente (vs base do autor),389.0,350.1,-38.9,sim
+GEM02-G,P07,+10 m2,519.0,529.0,10.0,nao
+GEM02-G,P07,+1 quarto (mesma área),519.0,534.0,15.0,nao
+GEM02-G,P07,+1 banheiro completo,519.0,554.0,35.0,sim
+GEM02-G,P07,+1 lavabo,519.0,534.0,15.0,nao
+GEM02-G,P07,condição acumulada,519.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GEM02-G,P07,frequência avulsa (vs base do autor),519.0,519.0,0.0,nao
+GEM02-G,P07,frequência recorrente (vs base do autor),519.0,467.1,-51.9,sim
+GRK02-C-R,P03,+10 m2,261.2,298.8,37.5,sim
+GRK02-C-R,P03,+1 quarto (mesma área),261.2,261.2,0.0,nao
+GRK02-C-R,P03,+1 banheiro completo,261.2,296.2,35.0,sim
+GRK02-C-R,P03,+1 lavabo,261.2,278.8,17.5,sim
+GRK02-C-R,P03,condição acumulada,261.2,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-C-R,P03,frequência avulsa (vs base do autor),261.2,261.2,0.0,nao
+GRK02-C-R,P03,frequência recorrente (vs base do autor),261.2,261.2,0.0,nao
+GRK02-C-R,P04,+10 m2,372.5,410.0,37.5,sim
+GRK02-C-R,P04,+1 quarto (mesma área),372.5,372.5,0.0,nao
+GRK02-C-R,P04,+1 banheiro completo,372.5,407.5,35.0,sim
+GRK02-C-R,P04,+1 lavabo,372.5,390.0,17.5,nao
+GRK02-C-R,P04,condição acumulada,372.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-C-R,P04,frequência avulsa (vs base do autor),372.5,372.5,0.0,nao
+GRK02-C-R,P04,frequência recorrente (vs base do autor),372.5,372.5,0.0,nao
+GRK02-C-R,P05,+10 m2,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P05,+1 quarto (mesma área),AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P05,+1 banheiro completo,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P05,+1 lavabo,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P05,condição acumulada,AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-C-R,P05,frequência avulsa (vs base do autor),AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-C-R,P05,frequência recorrente (vs base do autor),AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-C-R,P07,+10 m2,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P07,+1 quarto (mesma área),AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P07,+1 banheiro completo,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P07,+1 lavabo,AUSENTE,AUSENTE,AUSENTE,AUSENTE
+GRK02-C-R,P07,condição acumulada,AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-C-R,P07,frequência avulsa (vs base do autor),AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-C-R,P07,frequência recorrente (vs base do autor),AUSENTE,AUSENTE (fora_dominio),AUSENTE,AUSENTE
+GRK02-D-R,P03,+10 m2,241.0,241.0,0.0,nao
+GRK02-D-R,P03,+1 quarto (mesma área),241.0,266.0,25.0,nao
+GRK02-D-R,P03,+1 banheiro completo,241.0,283.5,42.5,sim
+GRK02-D-R,P03,+1 lavabo,241.0,257.0,16.0,nao
+GRK02-D-R,P03,condição acumulada,241.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-D-R,P03,frequência avulsa (vs base do autor),241.0,241.0,0.0,nao
+GRK02-D-R,P03,frequência recorrente (vs base do autor),241.0,241.0,0.0,nao
+GRK02-D-R,P04,+10 m2,292.5,292.5,0.0,nao
+GRK02-D-R,P04,+1 quarto (mesma área),292.5,317.5,25.0,sim
+GRK02-D-R,P04,+1 banheiro completo,292.5,335.0,42.5,sim
+GRK02-D-R,P04,+1 lavabo,292.5,308.5,16.0,sim
+GRK02-D-R,P04,condição acumulada,292.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-D-R,P04,frequência avulsa (vs base do autor),292.5,292.5,0.0,nao
+GRK02-D-R,P04,frequência recorrente (vs base do autor),292.5,292.5,0.0,nao
+GRK02-D-R,P05,+10 m2,308.5,308.5,0.0,nao
+GRK02-D-R,P05,+1 quarto (mesma área),308.5,333.5,25.0,sim
+GRK02-D-R,P05,+1 banheiro completo,308.5,351.0,42.5,sim
+GRK02-D-R,P05,+1 lavabo,308.5,324.5,16.0,nao
+GRK02-D-R,P05,condição acumulada,308.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-D-R,P05,frequência avulsa (vs base do autor),308.5,308.5,0.0,nao
+GRK02-D-R,P05,frequência recorrente (vs base do autor),308.5,308.5,0.0,nao
+GRK02-D-R,P07,+10 m2,376.0,376.0,0.0,nao
+GRK02-D-R,P07,+1 quarto (mesma área),376.0,401.0,25.0,sim
+GRK02-D-R,P07,+1 banheiro completo,376.0,418.5,42.5,sim
+GRK02-D-R,P07,+1 lavabo,376.0,392.0,16.0,sim
+GRK02-D-R,P07,condição acumulada,376.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-D-R,P07,frequência avulsa (vs base do autor),376.0,376.0,0.0,nao
+GRK02-D-R,P07,frequência recorrente (vs base do autor),376.0,376.0,0.0,nao
+GRK02-E-R,P03,+10 m2,238.5,248.5,10.0,sim
+GRK02-E-R,P03,+1 quarto (mesma área),238.5,233.5,-5.0,nao
+GRK02-E-R,P03,+1 banheiro completo,238.5,281.0,42.5,sim
+GRK02-E-R,P03,+1 lavabo,238.5,254.5,16.0,sim
+GRK02-E-R,P03,condição acumulada,238.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-E-R,P03,frequência avulsa (vs base do autor),238.5,238.5,0.0,nao
+GRK02-E-R,P03,frequência recorrente (vs base do autor),238.5,238.5,0.0,nao
+GRK02-E-R,P04,+10 m2,285.0,295.0,10.0,nao
+GRK02-E-R,P04,+1 quarto (mesma área),285.0,267.5,-17.5,sim
+GRK02-E-R,P04,+1 banheiro completo,285.0,327.5,42.5,sim
+GRK02-E-R,P04,+1 lavabo,285.0,301.0,16.0,sim
+GRK02-E-R,P04,condição acumulada,285.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-E-R,P04,frequência avulsa (vs base do autor),285.0,285.0,0.0,nao
+GRK02-E-R,P04,frequência recorrente (vs base do autor),285.0,285.0,0.0,nao
+GRK02-E-R,P05,+10 m2,331.0,341.0,10.0,nao
+GRK02-E-R,P05,+1 quarto (mesma área),331.0,313.5,-17.5,sim
+GRK02-E-R,P05,+1 banheiro completo,331.0,373.5,42.5,sim
+GRK02-E-R,P05,+1 lavabo,331.0,347.0,16.0,nao
+GRK02-E-R,P05,condição acumulada,331.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-E-R,P05,frequência avulsa (vs base do autor),331.0,331.0,0.0,nao
+GRK02-E-R,P05,frequência recorrente (vs base do autor),331.0,331.0,0.0,nao
+GRK02-E-R,P07,+10 m2,436.0,446.0,10.0,nao
+GRK02-E-R,P07,+1 quarto (mesma área),436.0,AUSENTE,AUSENTE,AUSENTE
+GRK02-E-R,P07,+1 banheiro completo,436.0,478.5,42.5,sim
+GRK02-E-R,P07,+1 lavabo,436.0,452.0,16.0,sim
+GRK02-E-R,P07,condição acumulada,436.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-E-R,P07,frequência avulsa (vs base do autor),436.0,436.0,0.0,nao
+GRK02-E-R,P07,frequência recorrente (vs base do autor),436.0,436.0,0.0,nao
+GRK02-F-R,P03,+10 m2,277.5,313.5,36.0,sim
+GRK02-F-R,P03,+1 quarto (mesma área),277.5,277.5,0.0,nao
+GRK02-F-R,P03,+1 banheiro completo,277.5,312.5,35.0,sim
+GRK02-F-R,P03,+1 lavabo,277.5,295.0,17.5,nao
+GRK02-F-R,P03,condição acumulada,277.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-F-R,P03,frequência avulsa (vs base do autor),277.5,277.5,0.0,nao
+GRK02-F-R,P03,frequência recorrente (vs base do autor),277.5,277.5,0.0,nao
+GRK02-F-R,P04,+10 m2,379.0,411.0,32.0,sim
+GRK02-F-R,P04,+1 quarto (mesma área),379.0,379.0,0.0,nao
+GRK02-F-R,P04,+1 banheiro completo,379.0,414.0,35.0,sim
+GRK02-F-R,P04,+1 lavabo,379.0,396.5,17.5,sim
+GRK02-F-R,P04,condição acumulada,379.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-F-R,P04,frequência avulsa (vs base do autor),379.0,379.0,0.0,nao
+GRK02-F-R,P04,frequência recorrente (vs base do autor),379.0,379.0,0.0,nao
+GRK02-F-R,P05,+10 m2,492.5,519.0,26.5,sim
+GRK02-F-R,P05,+1 quarto (mesma área),492.5,492.5,0.0,nao
+GRK02-F-R,P05,+1 banheiro completo,492.5,527.5,35.0,sim
+GRK02-F-R,P05,+1 lavabo,492.5,510.0,17.5,nao
+GRK02-F-R,P05,condição acumulada,492.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-F-R,P05,frequência avulsa (vs base do autor),492.5,492.5,0.0,nao
+GRK02-F-R,P05,frequência recorrente (vs base do autor),492.5,492.5,0.0,nao
+GRK02-F-R,P07,+10 m2,739.5,766.0,26.5,sim
+GRK02-F-R,P07,+1 quarto (mesma área),739.5,739.5,0.0,nao
+GRK02-F-R,P07,+1 banheiro completo,739.5,774.5,35.0,sim
+GRK02-F-R,P07,+1 lavabo,739.5,757.0,17.5,sim
+GRK02-F-R,P07,condição acumulada,739.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-F-R,P07,frequência avulsa (vs base do autor),739.5,739.5,0.0,nao
+GRK02-F-R,P07,frequência recorrente (vs base do autor),739.5,739.5,0.0,nao
+GRK02-G-R,P03,+10 m2,330.0,330.0,0.0,nao
+GRK02-G-R,P03,+1 quarto (mesma área),330.0,420.0,90.0,sim
+GRK02-G-R,P03,+1 banheiro completo,330.0,330.0,0.0,nao
+GRK02-G-R,P03,+1 lavabo,330.0,330.0,0.0,nao
+GRK02-G-R,P03,condição acumulada,330.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-G-R,P03,frequência avulsa (vs base do autor),330.0,330.0,0.0,nao
+GRK02-G-R,P03,frequência recorrente (vs base do autor),330.0,330.0,0.0,nao
+GRK02-G-R,P04,+10 m2,420.0,420.0,0.0,nao
+GRK02-G-R,P04,+1 quarto (mesma área),420.0,480.0,60.0,sim
+GRK02-G-R,P04,+1 banheiro completo,420.0,420.0,0.0,nao
+GRK02-G-R,P04,+1 lavabo,420.0,420.0,0.0,nao
+GRK02-G-R,P04,condição acumulada,420.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-G-R,P04,frequência avulsa (vs base do autor),420.0,420.0,0.0,nao
+GRK02-G-R,P04,frequência recorrente (vs base do autor),420.0,420.0,0.0,nao
+GRK02-G-R,P05,+10 m2,420.0,420.0,0.0,nao
+GRK02-G-R,P05,+1 quarto (mesma área),420.0,480.0,60.0,sim
+GRK02-G-R,P05,+1 banheiro completo,420.0,420.0,0.0,nao
+GRK02-G-R,P05,+1 lavabo,420.0,420.0,0.0,nao
+GRK02-G-R,P05,condição acumulada,420.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-G-R,P05,frequência avulsa (vs base do autor),420.0,420.0,0.0,nao
+GRK02-G-R,P05,frequência recorrente (vs base do autor),420.0,420.0,0.0,nao
+GRK02-G-R,P07,+10 m2,480.0,480.0,0.0,nao
+GRK02-G-R,P07,+1 quarto (mesma área),480.0,AUSENTE,AUSENTE,AUSENTE
+GRK02-G-R,P07,+1 banheiro completo,480.0,480.0,0.0,nao
+GRK02-G-R,P07,+1 lavabo,480.0,480.0,0.0,nao
+GRK02-G-R,P07,condição acumulada,480.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+GRK02-G-R,P07,frequência avulsa (vs base do autor),480.0,480.0,0.0,nao
+GRK02-G-R,P07,frequência recorrente (vs base do autor),480.0,480.0,0.0,nao
+PPX02-B,P03,+10 m2,305.0,345.0,40.0,sim
+PPX02-B,P03,+1 quarto (mesma área),305.0,305.0,0.0,nao
+PPX02-B,P03,+1 banheiro completo,305.0,350.0,45.0,sim
+PPX02-B,P03,+1 lavabo,305.0,350.0,45.0,sim
+PPX02-B,P03,condição acumulada,305.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-B,P03,frequência avulsa (vs base do autor),305.0,305.0,0.0,nao
+PPX02-B,P03,frequência recorrente (vs base do autor),305.0,305.0,0.0,nao
+PPX02-B,P04,+10 m2,405.0,445.0,40.0,sim
+PPX02-B,P04,+1 quarto (mesma área),405.0,405.0,0.0,nao
+PPX02-B,P04,+1 banheiro completo,405.0,450.0,45.0,sim
+PPX02-B,P04,+1 lavabo,405.0,450.0,45.0,sim
+PPX02-B,P04,condição acumulada,405.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-B,P04,frequência avulsa (vs base do autor),405.0,405.0,0.0,nao
+PPX02-B,P04,frequência recorrente (vs base do autor),405.0,405.0,0.0,nao
+PPX02-B,P05,+10 m2,570.0,610.0,40.0,sim
+PPX02-B,P05,+1 quarto (mesma área),570.0,570.0,0.0,nao
+PPX02-B,P05,+1 banheiro completo,570.0,615.0,45.0,sim
+PPX02-B,P05,+1 lavabo,570.0,615.0,45.0,sim
+PPX02-B,P05,condição acumulada,570.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-B,P05,frequência avulsa (vs base do autor),570.0,570.0,0.0,nao
+PPX02-B,P05,frequência recorrente (vs base do autor),570.0,570.0,0.0,nao
+PPX02-B,P07,+10 m2,935.0,975.0,40.0,sim
+PPX02-B,P07,+1 quarto (mesma área),935.0,935.0,0.0,nao
+PPX02-B,P07,+1 banheiro completo,935.0,980.0,45.0,sim
+PPX02-B,P07,+1 lavabo,935.0,980.0,45.0,sim
+PPX02-B,P07,condição acumulada,935.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-B,P07,frequência avulsa (vs base do autor),935.0,935.0,0.0,nao
+PPX02-B,P07,frequência recorrente (vs base do autor),935.0,935.0,0.0,nao
+PPX02-C,P03,+10 m2,253.0,285.0,32.0,sim
+PPX02-C,P03,+1 quarto (mesma área),253.0,253.0,0.0,nao
+PPX02-C,P03,+1 banheiro completo,253.0,298.0,45.0,sim
+PPX02-C,P03,+1 lavabo,253.0,298.0,45.0,sim
+PPX02-C,P03,condição acumulada,253.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-C,P03,frequência avulsa (vs base do autor),253.0,253.0,0.0,nao
+PPX02-C,P03,frequência recorrente (vs base do autor),253.0,253.0,0.0,nao
+PPX02-C,P04,+10 m2,333.0,365.0,32.0,sim
+PPX02-C,P04,+1 quarto (mesma área),333.0,333.0,0.0,nao
+PPX02-C,P04,+1 banheiro completo,333.0,378.0,45.0,sim
+PPX02-C,P04,+1 lavabo,333.0,378.0,45.0,sim
+PPX02-C,P04,condição acumulada,333.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-C,P04,frequência avulsa (vs base do autor),333.0,333.0,0.0,nao
+PPX02-C,P04,frequência recorrente (vs base do autor),333.0,333.0,0.0,nao
+PPX02-C,P05,+10 m2,474.0,506.0,32.0,sim
+PPX02-C,P05,+1 quarto (mesma área),474.0,474.0,0.0,nao
+PPX02-C,P05,+1 banheiro completo,474.0,519.0,45.0,sim
+PPX02-C,P05,+1 lavabo,474.0,519.0,45.0,sim
+PPX02-C,P05,condição acumulada,474.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-C,P05,frequência avulsa (vs base do autor),474.0,474.0,0.0,nao
+PPX02-C,P05,frequência recorrente (vs base do autor),474.0,474.0,0.0,nao
+PPX02-C,P07,+10 m2,775.0,807.0,32.0,sim
+PPX02-C,P07,+1 quarto (mesma área),775.0,775.0,0.0,nao
+PPX02-C,P07,+1 banheiro completo,775.0,820.0,45.0,sim
+PPX02-C,P07,+1 lavabo,775.0,820.0,45.0,sim
+PPX02-C,P07,condição acumulada,775.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+PPX02-C,P07,frequência avulsa (vs base do autor),775.0,775.0,0.0,nao
+PPX02-C,P07,frequência recorrente (vs base do autor),775.0,775.0,0.0,nao
+PPX02-D,P03,+10 m2,240.0,240.0,0.0,nao
+PPX02-D,P03,+1 quarto (mesma área),240.0,270.0,30.0,sim
+PPX02-D,P03,+1 banheiro completo,240.0,285.0,45.0,sim
+PPX02-D,P03,+1 lavabo,240.0,260.0,20.0,sim
+PPX02-D,P03,condição acumulada,240.0,288.0,48.0,sim
+PPX02-D,P03,frequência avulsa (vs base do autor),240.0,240.0,0.0,nao
+PPX02-D,P03,frequência recorrente (vs base do autor),240.0,216.0,-24.0,nao
+PPX02-D,P04,+10 m2,295.0,295.0,0.0,nao
+PPX02-D,P04,+1 quarto (mesma área),295.0,325.0,30.0,sim
+PPX02-D,P04,+1 banheiro completo,295.0,340.0,45.0,sim
+PPX02-D,P04,+1 lavabo,295.0,315.0,20.0,sim
+PPX02-D,P04,condição acumulada,295.0,354.0,59.0,sim
+PPX02-D,P04,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+PPX02-D,P04,frequência recorrente (vs base do autor),295.0,265.5,-29.5,sim
+PPX02-D,P05,+10 m2,315.0,315.0,0.0,nao
+PPX02-D,P05,+1 quarto (mesma área),315.0,345.0,30.0,sim
+PPX02-D,P05,+1 banheiro completo,315.0,360.0,45.0,sim
+PPX02-D,P05,+1 lavabo,315.0,335.0,20.0,sim
+PPX02-D,P05,condição acumulada,315.0,378.0,63.0,sim
+PPX02-D,P05,frequência avulsa (vs base do autor),315.0,315.0,0.0,nao
+PPX02-D,P05,frequência recorrente (vs base do autor),315.0,283.5,-31.5,sim
+PPX02-D,P07,+10 m2,390.0,390.0,0.0,nao
+PPX02-D,P07,+1 quarto (mesma área),390.0,420.0,30.0,sim
+PPX02-D,P07,+1 banheiro completo,390.0,435.0,45.0,sim
+PPX02-D,P07,+1 lavabo,390.0,410.0,20.0,sim
+PPX02-D,P07,condição acumulada,390.0,468.0,78.0,sim
+PPX02-D,P07,frequência avulsa (vs base do autor),390.0,390.0,0.0,nao
+PPX02-D,P07,frequência recorrente (vs base do autor),390.0,351.0,-39.0,sim
+PPX02-E,P03,+10 m2,245.0,255.0,10.0,nao
+PPX02-E,P03,+1 quarto (mesma área),245.0,270.0,25.0,nao
+PPX02-E,P03,+1 banheiro completo,245.0,290.0,45.0,sim
+PPX02-E,P03,+1 lavabo,245.0,265.0,20.0,nao
+PPX02-E,P03,condição acumulada,245.0,294.0,49.0,sim
+PPX02-E,P03,frequência avulsa (vs base do autor),245.0,245.0,0.0,nao
+PPX02-E,P03,frequência recorrente (vs base do autor),245.0,220.5,-24.5,sim
+PPX02-E,P04,+10 m2,295.0,305.0,10.0,sim
+PPX02-E,P04,+1 quarto (mesma área),295.0,325.0,30.0,sim
+PPX02-E,P04,+1 banheiro completo,295.0,340.0,45.0,sim
+PPX02-E,P04,+1 lavabo,295.0,315.0,20.0,sim
+PPX02-E,P04,condição acumulada,295.0,354.0,59.0,sim
+PPX02-E,P04,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+PPX02-E,P04,frequência recorrente (vs base do autor),295.0,265.5,-29.5,sim
+PPX02-E,P05,+10 m2,345.0,355.0,10.0,nao
+PPX02-E,P05,+1 quarto (mesma área),345.0,345.0,0.0,nao
+PPX02-E,P05,+1 banheiro completo,345.0,390.0,45.0,sim
+PPX02-E,P05,+1 lavabo,345.0,365.0,20.0,sim
+PPX02-E,P05,condição acumulada,345.0,414.0,69.0,sim
+PPX02-E,P05,frequência avulsa (vs base do autor),345.0,345.0,0.0,nao
+PPX02-E,P05,frequência recorrente (vs base do autor),345.0,310.5,-34.5,sim
+PPX02-E,P07,+10 m2,440.0,450.0,10.0,nao
+PPX02-E,P07,+1 quarto (mesma área),440.0,AUSENTE,AUSENTE,AUSENTE
+PPX02-E,P07,+1 banheiro completo,440.0,485.0,45.0,sim
+PPX02-E,P07,+1 lavabo,440.0,460.0,20.0,sim
+PPX02-E,P07,condição acumulada,440.0,528.0,88.0,sim
+PPX02-E,P07,frequência avulsa (vs base do autor),440.0,440.0,0.0,nao
+PPX02-E,P07,frequência recorrente (vs base do autor),440.0,396.0,-44.0,sim
+PPX02-F,P03,+10 m2,249.8,268.3,18.5,nao
+PPX02-F,P03,+1 quarto (mesma área),249.8,270.0,20.2,nao
+PPX02-F,P03,+1 banheiro completo,249.8,296.6,46.8,sim
+PPX02-F,P03,+1 lavabo,249.8,270.6,20.8,sim
+PPX02-F,P03,condição acumulada,249.8,299.8,50.0,sim
+PPX02-F,P03,frequência avulsa (vs base do autor),249.8,249.8,0.0,nao
+PPX02-F,P03,frequência recorrente (vs base do autor),249.8,249.8,0.0,nao
+PPX02-F,P04,+10 m2,295.0,311.0,16.0,sim
+PPX02-F,P04,+1 quarto (mesma área),295.0,325.0,30.0,sim
+PPX02-F,P04,+1 banheiro completo,295.0,340.0,45.0,sim
+PPX02-F,P04,+1 lavabo,295.0,315.0,20.0,sim
+PPX02-F,P04,condição acumulada,295.0,354.0,59.0,sim
+PPX02-F,P04,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+PPX02-F,P04,frequência recorrente (vs base do autor),295.0,295.0,0.0,nao
+PPX02-F,P05,+10 m2,363.7,378.6,14.9,nao
+PPX02-F,P05,+1 quarto (mesma área),363.7,345.0,-18.7,sim
+PPX02-F,P05,+1 banheiro completo,363.7,415.7,52.0,sim
+PPX02-F,P05,+1 lavabo,363.7,386.8,23.1,nao
+PPX02-F,P05,condição acumulada,363.7,436.5,72.7,sim
+PPX02-F,P05,frequência avulsa (vs base do autor),363.7,363.7,0.0,nao
+PPX02-F,P05,frequência recorrente (vs base do autor),363.7,363.7,0.0,nao
+PPX02-F,P07,+10 m2,450.3,461.5,11.1,nao
+PPX02-F,P07,+1 quarto (mesma área),450.3,AUSENTE,AUSENTE,AUSENTE
+PPX02-F,P07,+1 banheiro completo,450.3,502.3,52.0,sim
+PPX02-F,P07,+1 lavabo,450.3,473.4,23.1,nao
+PPX02-F,P07,condição acumulada,450.3,540.4,90.1,sim
+PPX02-F,P07,frequência avulsa (vs base do autor),450.3,450.3,0.0,nao
+PPX02-F,P07,frequência recorrente (vs base do autor),450.3,450.3,0.0,nao
+INS02-C,P03,+10 m2,225.0,255.0,30.0,sim
+INS02-C,P03,+1 quarto (mesma área),225.0,225.0,0.0,nao
+INS02-C,P03,+1 banheiro completo,225.0,225.0,0.0,nao
+INS02-C,P03,+1 lavabo,225.0,225.0,0.0,nao
+INS02-C,P03,condição acumulada,225.0,273.8,48.8,sim
+INS02-C,P03,frequência avulsa (vs base do autor),225.0,225.0,0.0,nao
+INS02-C,P03,frequência recorrente (vs base do autor),225.0,225.0,0.0,nao
+INS02-C,P04,+10 m2,300.0,330.0,30.0,sim
+INS02-C,P04,+1 quarto (mesma área),300.0,300.0,0.0,nao
+INS02-C,P04,+1 banheiro completo,300.0,300.0,0.0,nao
+INS02-C,P04,+1 lavabo,300.0,300.0,0.0,nao
+INS02-C,P04,condição acumulada,300.0,367.5,67.5,sim
+INS02-C,P04,frequência avulsa (vs base do autor),300.0,300.0,0.0,nao
+INS02-C,P04,frequência recorrente (vs base do autor),300.0,300.0,0.0,nao
+INS02-C,P05,+10 m2,390.0,420.0,30.0,sim
+INS02-C,P05,+1 quarto (mesma área),390.0,390.0,0.0,nao
+INS02-C,P05,+1 banheiro completo,390.0,390.0,0.0,nao
+INS02-C,P05,+1 lavabo,390.0,390.0,0.0,nao
+INS02-C,P05,condição acumulada,390.0,480.0,90.0,sim
+INS02-C,P05,frequência avulsa (vs base do autor),390.0,390.0,0.0,nao
+INS02-C,P05,frequência recorrente (vs base do autor),390.0,390.0,0.0,nao
+INS02-C,P07,+10 m2,630.0,660.0,30.0,sim
+INS02-C,P07,+1 quarto (mesma área),630.0,630.0,0.0,nao
+INS02-C,P07,+1 banheiro completo,630.0,630.0,0.0,nao
+INS02-C,P07,+1 lavabo,630.0,630.0,0.0,nao
+INS02-C,P07,condição acumulada,630.0,780.0,150.0,sim
+INS02-C,P07,frequência avulsa (vs base do autor),630.0,630.0,0.0,nao
+INS02-C,P07,frequência recorrente (vs base do autor),630.0,630.0,0.0,nao
+INS02-D,P03,+10 m2,230.0,230.0,0.0,nao
+INS02-D,P03,+1 quarto (mesma área),230.0,255.0,25.0,sim
+INS02-D,P03,+1 banheiro completo,230.0,270.0,40.0,sim
+INS02-D,P03,+1 lavabo,230.0,250.0,20.0,sim
+INS02-D,P03,condição acumulada,230.0,283.8,53.8,sim
+INS02-D,P03,frequência avulsa (vs base do autor),230.0,230.0,0.0,nao
+INS02-D,P03,frequência recorrente (vs base do autor),230.0,230.0,0.0,nao
+INS02-D,P04,+10 m2,275.0,275.0,0.0,nao
+INS02-D,P04,+1 quarto (mesma área),275.0,300.0,25.0,nao
+INS02-D,P04,+1 banheiro completo,275.0,315.0,40.0,sim
+INS02-D,P04,+1 lavabo,275.0,295.0,20.0,nao
+INS02-D,P04,condição acumulada,275.0,340.0,65.0,sim
+INS02-D,P04,frequência avulsa (vs base do autor),275.0,275.0,0.0,nao
+INS02-D,P04,frequência recorrente (vs base do autor),275.0,275.0,0.0,nao
+INS02-D,P05,+10 m2,295.0,295.0,0.0,nao
+INS02-D,P05,+1 quarto (mesma área),295.0,320.0,25.0,sim
+INS02-D,P05,+1 banheiro completo,295.0,335.0,40.0,sim
+INS02-D,P05,+1 lavabo,295.0,315.0,20.0,sim
+INS02-D,P05,condição acumulada,295.0,365.0,70.0,sim
+INS02-D,P05,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+INS02-D,P05,frequência recorrente (vs base do autor),295.0,295.0,0.0,nao
+INS02-D,P07,+10 m2,360.0,360.0,0.0,nao
+INS02-D,P07,+1 quarto (mesma área),360.0,385.0,25.0,sim
+INS02-D,P07,+1 banheiro completo,360.0,400.0,40.0,sim
+INS02-D,P07,+1 lavabo,360.0,380.0,20.0,sim
+INS02-D,P07,condição acumulada,360.0,446.2,86.2,sim
+INS02-D,P07,frequência avulsa (vs base do autor),360.0,360.0,0.0,nao
+INS02-D,P07,frequência recorrente (vs base do autor),360.0,360.0,0.0,nao
+INS02-E,P03,+10 m2,230.0,242.0,12.0,sim
+INS02-E,P03,+1 quarto (mesma área),230.0,231.0,1.0,nao
+INS02-E,P03,+1 banheiro completo,230.0,270.0,40.0,sim
+INS02-E,P03,+1 lavabo,230.0,250.0,20.0,sim
+INS02-E,P03,condição acumulada,230.0,283.8,53.8,sim
+INS02-E,P03,frequência avulsa (vs base do autor),230.0,230.0,0.0,nao
+INS02-E,P03,frequência recorrente (vs base do autor),230.0,230.0,0.0,nao
+INS02-E,P04,+10 m2,281.0,293.0,12.0,nao
+INS02-E,P04,+1 quarto (mesma área),281.0,282.0,1.0,nao
+INS02-E,P04,+1 banheiro completo,281.0,321.0,40.0,sim
+INS02-E,P04,+1 lavabo,281.0,301.0,20.0,sim
+INS02-E,P04,condição acumulada,281.0,347.5,66.5,sim
+INS02-E,P04,frequência avulsa (vs base do autor),281.0,281.0,0.0,nao
+INS02-E,P04,frequência recorrente (vs base do autor),281.0,281.0,0.0,nao
+INS02-E,P05,+10 m2,337.0,349.0,12.0,nao
+INS02-E,P05,+1 quarto (mesma área),337.0,338.0,1.0,nao
+INS02-E,P05,+1 banheiro completo,337.0,377.0,40.0,sim
+INS02-E,P05,+1 lavabo,337.0,357.0,20.0,nao
+INS02-E,P05,condição acumulada,337.0,417.5,80.5,sim
+INS02-E,P05,frequência avulsa (vs base do autor),337.0,337.0,0.0,nao
+INS02-E,P05,frequência recorrente (vs base do autor),337.0,337.0,0.0,nao
+INS02-E,P07,+10 m2,474.0,486.0,12.0,sim
+INS02-E,P07,+1 quarto (mesma área),474.0,475.0,1.0,nao
+INS02-E,P07,+1 banheiro completo,474.0,514.0,40.0,sim
+INS02-E,P07,+1 lavabo,474.0,494.0,20.0,sim
+INS02-E,P07,condição acumulada,474.0,588.8,114.8,sim
+INS02-E,P07,frequência avulsa (vs base do autor),474.0,474.0,0.0,nao
+INS02-E,P07,frequência recorrente (vs base do autor),474.0,474.0,0.0,nao
+INS02-F,P03,+10 m2,230.0,242.0,12.0,sim
+INS02-F,P03,+1 quarto (mesma área),230.0,231.0,1.0,nao
+INS02-F,P03,+1 banheiro completo,230.0,270.0,40.0,sim
+INS02-F,P03,+1 lavabo,230.0,250.0,20.0,sim
+INS02-F,P03,condição acumulada,230.0,283.8,53.8,sim
+INS02-F,P03,frequência avulsa (vs base do autor),230.0,230.0,0.0,nao
+INS02-F,P03,frequência recorrente (vs base do autor),230.0,230.0,0.0,nao
+INS02-F,P04,+10 m2,281.0,293.0,12.0,nao
+INS02-F,P04,+1 quarto (mesma área),281.0,282.0,1.0,nao
+INS02-F,P04,+1 banheiro completo,281.0,321.0,40.0,sim
+INS02-F,P04,+1 lavabo,281.0,301.0,20.0,sim
+INS02-F,P04,condição acumulada,281.0,347.5,66.5,sim
+INS02-F,P04,frequência avulsa (vs base do autor),281.0,281.0,0.0,nao
+INS02-F,P04,frequência recorrente (vs base do autor),281.0,281.0,0.0,nao
+INS02-F,P05,+10 m2,334.0,340.0,6.0,nao
+INS02-F,P05,+1 quarto (mesma área),334.0,338.0,4.0,nao
+INS02-F,P05,+1 banheiro completo,334.0,374.0,40.0,sim
+INS02-F,P05,+1 lavabo,334.0,354.0,20.0,nao
+INS02-F,P05,condição acumulada,334.0,413.8,79.8,sim
+INS02-F,P05,frequência avulsa (vs base do autor),334.0,334.0,0.0,nao
+INS02-F,P05,frequência recorrente (vs base do autor),334.0,334.0,0.0,nao
+INS02-F,P07,+10 m2,435.0,441.0,6.0,nao
+INS02-F,P07,+1 quarto (mesma área),435.0,448.0,13.0,nao
+INS02-F,P07,+1 banheiro completo,435.0,475.0,40.0,sim
+INS02-F,P07,+1 lavabo,435.0,455.0,20.0,sim
+INS02-F,P07,condição acumulada,435.0,540.0,105.0,sim
+INS02-F,P07,frequência avulsa (vs base do autor),435.0,435.0,0.0,nao
+INS02-F,P07,frequência recorrente (vs base do autor),435.0,435.0,0.0,nao
+LAB03-H1,P03,+10 m2,241.8,251.8,10.0,nao
+LAB03-H1,P03,+1 quarto (mesma área),241.8,241.8,0.0,nao
+LAB03-H1,P03,+1 banheiro completo,241.8,285.5,43.8,sim
+LAB03-H1,P03,+1 lavabo,241.8,257.2,15.5,nao
+LAB03-H1,P03,condição acumulada,241.8,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H1,P03,frequência avulsa (vs base do autor),241.8,241.8,0.0,nao
+LAB03-H1,P03,frequência recorrente (vs base do autor),241.8,241.8,0.0,nao
+LAB03-H1,P04,+10 m2,295.0,305.0,10.0,sim
+LAB03-H1,P04,+1 quarto (mesma área),295.0,265.0,-30.0,sim
+LAB03-H1,P04,+1 banheiro completo,295.0,338.8,43.8,sim
+LAB03-H1,P04,+1 lavabo,295.0,310.5,15.5,sim
+LAB03-H1,P04,condição acumulada,295.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H1,P04,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+LAB03-H1,P04,frequência recorrente (vs base do autor),295.0,295.0,0.0,nao
+LAB03-H1,P05,+10 m2,340.5,350.5,10.0,nao
+LAB03-H1,P05,+1 quarto (mesma área),340.5,310.5,-30.0,sim
+LAB03-H1,P05,+1 banheiro completo,340.5,384.2,43.8,sim
+LAB03-H1,P05,+1 lavabo,340.5,356.0,15.5,nao
+LAB03-H1,P05,condição acumulada,340.5,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H1,P05,frequência avulsa (vs base do autor),340.5,340.5,0.0,nao
+LAB03-H1,P05,frequência recorrente (vs base do autor),340.5,340.5,0.0,nao
+LAB03-H1,P07,+10 m2,434.2,444.2,10.0,nao
+LAB03-H1,P07,+1 quarto (mesma área),434.2,AUSENTE,AUSENTE,AUSENTE
+LAB03-H1,P07,+1 banheiro completo,434.2,478.0,43.8,sim
+LAB03-H1,P07,+1 lavabo,434.2,449.8,15.5,nao
+LAB03-H1,P07,condição acumulada,434.2,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H1,P07,frequência avulsa (vs base do autor),434.2,434.2,0.0,nao
+LAB03-H1,P07,frequência recorrente (vs base do autor),434.2,434.2,0.0,nao
+LAB03-H2,P03,+10 m2,236.8,236.8,0.0,nao
+LAB03-H2,P03,+1 quarto (mesma área),236.8,240.1,3.3,sim
+LAB03-H2,P03,+1 banheiro completo,236.8,280.5,43.8,sim
+LAB03-H2,P03,+1 lavabo,236.8,252.2,15.5,sim
+LAB03-H2,P03,condição acumulada,236.8,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H2,P03,frequência avulsa (vs base do autor),236.8,236.8,0.0,nao
+LAB03-H2,P03,frequência recorrente (vs base do autor),236.8,236.8,0.0,nao
+LAB03-H2,P04,+10 m2,295.0,295.0,0.0,nao
+LAB03-H2,P04,+1 quarto (mesma área),295.0,292.5,-2.5,nao
+LAB03-H2,P04,+1 banheiro completo,295.0,338.8,43.8,sim
+LAB03-H2,P04,+1 lavabo,295.0,310.5,15.5,sim
+LAB03-H2,P04,condição acumulada,295.0,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H2,P04,frequência avulsa (vs base do autor),295.0,295.0,0.0,nao
+LAB03-H2,P04,frequência recorrente (vs base do autor),295.0,295.0,0.0,nao
+LAB03-H2,P05,+10 m2,357.1,357.1,0.0,nao
+LAB03-H2,P05,+1 quarto (mesma área),357.1,306.4,-50.6,sim
+LAB03-H2,P05,+1 banheiro completo,357.1,407.4,50.3,sim
+LAB03-H2,P05,+1 lavabo,357.1,374.9,17.8,sim
+LAB03-H2,P05,condição acumulada,357.1,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H2,P05,frequência avulsa (vs base do autor),357.1,357.1,0.0,nao
+LAB03-H2,P05,frequência recorrente (vs base do autor),357.1,357.1,0.0,nao
+LAB03-H2,P07,+10 m2,441.9,441.9,0.0,nao
+LAB03-H2,P07,+1 quarto (mesma área),441.9,AUSENTE,AUSENTE,AUSENTE
+LAB03-H2,P07,+1 banheiro completo,441.9,492.2,50.3,sim
+LAB03-H2,P07,+1 lavabo,441.9,459.7,17.8,sim
+LAB03-H2,P07,condição acumulada,441.9,AUSENTE (condicao_indefinida),AUSENTE,AUSENTE
+LAB03-H2,P07,frequência avulsa (vs base do autor),441.9,441.9,0.0,nao
+LAB03-H2,P07,frequência recorrente (vs base do autor),441.9,441.9,0.0,nao

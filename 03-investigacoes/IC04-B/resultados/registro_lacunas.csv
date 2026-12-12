@@ -1,0 +1,44 @@
+id;origem;descricao;classe;impeditiva_para_bloco;parametros_substitutos;tratamento
+A01;Comando IC04-B §5;Remuneração efetiva das diaristas em SP sem evidência representativa;L;não;R08 (faixa H);coleta futura pareada (K01 a K03)
+A02;Comando IC04-B §5;WhatsApp: tarifa em BRL, categorias, BSP e configuração da conta;L;não;G07 a G09, G12 a G14;busca oficial no Bloco 2 e lista ChatGPT
+A03;Comando IC04-B §5;Custos de aquisição, qualificação e manutenção desconhecidos;L;não;K-CAC1, K-CAC2, G11, S01, S03;sensibilidade e CAC máximo suportável (Bloco 3)
+A04;Comando IC04-B §5;Pagamentos e tributação: split, processamento e incidência;L;não;F01 a F12, X01 a X03;cenários T-A e T-B, busca oficial seletiva
+A05;Comando IC04-B §5;Fontes decisivas sem evidência documental local suficiente;L;não;ver lista de verificação;até 40 buscas, lista ChatGPT
+A06;Comando IC04-B §5;Segurança: identidade, documentos, qualificação e proteção de dados;L;não;S01 a S04;faixas H, admissibilidade jurídica (S02) segue L
+A07;Comando IC04-B §5;Conversão, ocupação, recorrência, retenção e exceções desconhecidas;L;não;K-RET1, O01, O02, R17, V01;sensibilidade e critérios do Bloco 4
+K01;IC04-A base (K);repasse real por modalidade e frequência;L;não;R08;"não imputar; faixa H separada só para sensibilidade"
+K02;IC04-A base (K);líquido após custos próprios;L;não;R09 a R12;"não imputar; faixa H separada só para sensibilidade"
+K03;IC04-A base (K);tempo total comprometido;L;não;R13, R14;"não imputar; faixa H separada só para sensibilidade"
+K04;IC04-A base (K);aceite, ocupação e duração real;L;não;R17, T07;"não imputar; faixa H separada só para sensibilidade"
+K05;IC04-A base (K);preço completo realmente pago;L;não;C07 a C09;"não imputar; faixa H separada só para sensibilidade"
+K06;IC04-A base (K);receita econômica de intermediação;L;não;M01, M02;"não imputar; faixa H separada só para sensibilidade"
+K07;IC04-A base (K);aquisição/retenção e ocupação;L;não;K-CAC1, K-CAC2, K-RET1;"não imputar; faixa H separada só para sensibilidade"
+K08;IC04-A base (K);incidência e perda líquida por exceção;L;não;O01, O02, O05, F09;"não imputar; faixa H separada só para sensibilidade"
+K09;IC04-A base (K);tempo fundador e capacidade de equipe;L;não;P07, P11, O03, O04;"não imputar; faixa H separada só para sensibilidade"
+K10;IC04-A base (K);regime, alíquota e base tributável;L;não;X02, X03;"não imputar; faixa H separada só para sensibilidade"
+K11;IC04-A base (K);custo por serviço de tecnologia/mensagens;L;não;G04 a G10;"não imputar; faixa H separada só para sensibilidade"
+K12;IC04-A base (K);ponto de equilíbrio e escala;L;não;V01 (grade, não meta);"não imputar; faixa H separada só para sensibilidade"
+K13;IC04-A base (K);capital de giro e contingência;L;não;W01, F10 a F12;"não imputar; faixa H separada só para sensibilidade"
+L01;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L02;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L03;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L04;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L05;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L06;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L07;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L08;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+L09;IC04-A 09-lacunas-e-contradicoes.md;ver documento de origem;L;não;;preservada, regras da IC04-A respeitadas
+P-13;IC03 v1.1 (decisão pendente do fundador);Pesada do Claude com ou sem ×1,2 (fator 1,75 ou 2,1);L;não;T02;rodar os dois valores, sem escolher
+P-15;IC03 v1.1 (decisão pendente do fundador);Escopo integral × janela priorizada;L;não;T08;rodar os dois casos, sem escolher
+IC03-MX;IC03 v1.1 (decisão pendente do fundador);Matriz de escopo pesada × serviços adicionais;L;não;;tratar extras como tempo adicional separado, sem sobrepor à pesada
+IC03-JUR;IC03 v1.1 (decisão pendente do fundador);Validação jurídica das fronteiras de 8h a 10h;L;não;T04;fronteiras como limite de cenário, sem conclusão jurídica
+IC03-AUTO;IC03 v1.1 (decisão pendente do fundador);Domínio do cálculo automático do dimensionamento;L;não;;fora do escopo econômico, só registrado
+LB-01;IC04-B Bloco 1;Câmbio, spread e IOF dos custos em dólar não consultados;L;não;G12 a G14;busca oficial no Bloco 2
+LB-02;IC04-B Bloco 1;Contribuição do MEI de 2026 e enquadramento da profissional;L;não;R12;busca oficial no Bloco 2
+LB-03;IC04-B Bloco 1;Prazo de liquidação e antecipação do cartão;L;não;F11;busca oficial no Bloco 2
+LB-04;IC04-B Bloco 1;Preço de APIs de verificação de identidade e de prova de vida;L;não;S01;busca no Bloco 2
+LB-05;IC04-B Bloco 1;Multiplicador de custo do empregador CLT (encargos e benefícios);L;não;P03;busca oficial no Bloco 2
+LB-06;IC04-B Bloco 1;Custo de split e de transferências do Asaas para a configuração da Marilene;L;não;F04, F05;E15a da IC04-A segue L
+LB-07;IC04-B Bloco 1;Preço de tela tem parte fixa por visita relevante: o preço por hora não é proporcional;L;não;C04;modelar preço como fixo + marginal no Bloco 2
+LB-08;IC04-B Bloco 1;88 de 91 imagens da IC04-A não inspecionadas individualmente;L;não;;não declarar ausência absoluta de dados sensíveis
+LB-09;IC04-B Bloco 1;Equivalência de escopo entre ofertas de tela (lavabo, extras, materiais);L;não;C01 a C03;comparar só escopos equivalentes

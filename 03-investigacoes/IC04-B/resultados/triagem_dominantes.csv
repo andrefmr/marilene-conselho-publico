@@ -1,0 +1,23 @@
+posicao;posicao_resultado_mensal;parametro;variavel;unidade;valor_min;valor_max;contrib_servico_no_min;contrib_servico_no_max;contrib_servico_base;amplitude_contribuicao_servico;muda_sinal_contribuicao;resultado_mensal_no_min;resultado_mensal_no_max;amplitude_resultado_mensal;classe;aviso
+1;1;K-RET1;servicos_por_cliente;serviços/cliente;1;20;-73.87;2.13;-13.87;76.00;sim;-12935.08;-5335.08;7600.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+2;3;K-CAC1;cac_cliente;BRL/cliente;20;250;1.13;-56.37;-13.87;57.50;sim;-5435.08;-11185.08;5750.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+3;6;M01;taxa_pct;%;10;30;-30.62;7.68;-13.87;38.30;sim;-8610.80;-4780.58;3830.22;H;triagem de estrutura em ponto ilustrativo, não resultado
+4;7;C08;preco_fechado (modo preço fechado);BRL/visita;190;230;0.52;35.30;13.57;34.78;não;-5496.06;-2018.06;3478.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+5;8;T07;erro de dimensionamento sob preço fechado C08 base;fator;0.7;1.3;13.57;-18.56;13.57;32.13;sim;-4191.81;-7404.81;3213.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+6;10;O03;suporte_min;min/serviço;10;60;-7.75;-28.14;-13.87;20.39;não;-6323.35;-8362.44;2039.09;H;triagem de estrutura em ponto ilustrativo, não resultado
+7;11;R08;repasse_hora;BRL/h;25;45;-17.75;-2.20;-13.87;15.55;não;-7323.83;-5768.83;1555.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+8;12;X03;base_tributaria:T-B;categoria;T-A;T-B;-13.87;-29.13;-13.87;15.26;não;-6935.08;-8461.44;1526.36;H;triagem de estrutura em ponto ilustrativo, não resultado
+9;13;O02;perda_excecao;BRL/exceção;0;150;-10.67;-22.67;-13.87;12.00;não;-6615.08;-7815.08;1200.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+10;14;O01;excecao_pct;% dos serviços;2;20;-10.73;-20.14;-13.87;9.40;não;-6621.67;-7561.90;940.22;H;triagem de estrutura em ponto ilustrativo, não resultado
+11;15;K-CAC2;cac_profissional;BRL/profissional;50;400;-11.37;-20.12;-13.87;8.75;não;-6685.08;-7560.08;875.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+12;17;X02;aliquota_pct;%;6;17;-12.13;-15.95;-13.87;3.82;não;-6761.63;-7143.22;381.59;H;triagem de estrutura em ponto ilustrativo, não resultado
+13;18;G04;mil_tokens_entrada;mil tokens/serviço;50;600;-13.29;-16.48;-13.87;3.19;não;-6877.02;-7196.37;319.35;H;triagem de estrutura em ponto ilustrativo, não resultado
+14;19;F08;pix_participacao;%;50;100;-15.44;-12.82;-13.87;2.62;não;-7092.48;-6830.15;262.33;H;triagem de estrutura em ponto ilustrativo, não resultado
+15;20;F09;perda_contestacao_pct;% do valor cobrado;0;1.5;-13.35;-15.95;-13.87;2.60;não;-6883.05;-7143.22;260.18;H;triagem de estrutura em ponto ilustrativo, não resultado
+16;22;G09;mensagens_faturaveis;mensagens/serviço;4;30;-13.63;-14.66;-13.87;1.03;não;-6911.39;-7014.05;102.66;H;triagem de estrutura em ponto ilustrativo, não resultado
+17;21;G12;cambio;BRL/USD;4.5;7.0;-13.56;-14.33;-13.87;0.77;não;-6840.81;-7076.49;235.69;H;triagem de estrutura em ponto ilustrativo, não resultado
+18;16;G10;tecnologia_usd;USD/mês;30;150;-13.87;-13.87;-13.87;0.00;não;-6760.89;-7457.65;696.76;H;triagem de estrutura em ponto ilustrativo, não resultado
+19;4;G11;manutencao_h;h/mês;4;40;-13.87;-13.87;-13.87;0.00;não;-5975.08;-10295.08;4320.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+20;2;P07;gestao_h;h/mês;20;160;-13.87;-13.87;-13.87;0.00;não;-4935.08;-11935.08;7000.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+21;5;P06;custo_hora_gestao;BRL/h;30;100;-13.87;-13.87;-13.87;0.00;não;-5735.08;-9935.08;4200.00;H;triagem de estrutura em ponto ilustrativo, não resultado
+22;9;P05;custo_hora_tecnico;BRL/h;60;250;-13.87;-13.87;-13.87;0.00;não;-6215.08;-8495.08;2280.00;H;triagem de estrutura em ponto ilustrativo, não resultado

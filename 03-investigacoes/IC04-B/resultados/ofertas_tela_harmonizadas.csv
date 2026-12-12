@@ -1,0 +1,174 @@
+plataforma;modalidade;m2;config;horas_tela;profissionais;preco_tela;tempo_estimado_min;preco_a_partir_de;condicao
+Apepê;Convencional;30;1q1b0L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;45;1q1b0L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;65;2q1b1L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;90;3q2b0L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;120;3q2b1L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;150;3q3b1L;;;;;sim;a partir de, não diária confirmada
+Apepê;Convencional;200;4q3b1L;;;;;sim;a partir de, não diária confirmada
+Contrataly;Convencional;30;1q1b0L;3;1;143.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;45;1q1b0L;3;1;143.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;65;2q1b1L;4;1;169.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;90;3q2b0L;5.5;1;215.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;120;3q2b1L;5.5;1;215.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;150;3q3b1L;6;1;229.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional;200;4q3b1L;7;1;257.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional (teste de banheiro cheio);65;2q1b1L;4.5;1;187.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional (teste de banheiro cheio);120;3q2b1L;6;1;229.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional (teste de banheiro cheio);150;3q3b1L;6.5;1;243.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Convencional (teste de banheiro cheio);200;4q3b1L;7.5;1;271.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;30;1q1b0L;7.5;1;288.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;45;1q1b0L;7.5;1;288.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;65;2q1b1L;5;1;242.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;90;3q2b0L;6;2;468.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;120;3q2b1L;6;2;468.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;150;3q3b1L;6.25;2;488.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada;200;4q3b1L;7.25;2;568.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada (teste de banheiro cheio);65;2q1b1L;5;2;388.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada (teste de banheiro cheio);120;3q2b1L;6.25;2;488.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada (teste de banheiro cheio);150;3q3b1L;6.5;2;508.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pesada (teste de banheiro cheio);200;4q3b1L;7.5;2;588.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;30;1q1b0L;8.5;1;392.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;45;1q1b0L;8.5;1;392.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;65;2q1b1L;5.25;2;478.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;90;3q2b0L;7;2;633.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;120;3q2b1L;7;2;633.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;150;3q3b1L;7.75;2;699.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança;200;4q3b1L;8.75;2;787.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança (teste de banheiro cheio);65;2q1b1L;6;2;543.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança (teste de banheiro cheio);120;3q2b1L;7.75;2;699.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança (teste de banheiro cheio);150;3q3b1L;8.5;2;765.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Contrataly;Pré-mudança (teste de banheiro cheio);200;4q3b1L;9.5;2;853.00;;;"taxa incluída, não discriminada; avulsa, sem cupom"
+Diarista Estrela;Convencional;30;1q1b0L;4;;200.00;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;45;1q1b0L;6;;220.00;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;65;2q1b1L;6;;220.00;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;90;3q2b0L;8;;250.00;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;120;3q2b1L;;;;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;150;3q3b1L;;;;;;"diária avulsa; condição de pacotes não apurada"
+Diarista Estrela;Convencional;200;4q3b1L;;;;;;"diária avulsa; condição de pacotes não apurada"
+Donamaid;Convencional;30;1q1b0L;4;;196.90;190;;Não discriminados
+Donamaid;Convencional;45;1q1b0L;4;;196.90;190;;Não discriminados
+Donamaid;Convencional;65;2q1b1L;5;;219.90;265;;Não discriminados
+Donamaid;Convencional;90;3q2b0L;5;;219.90;295;;Não discriminados
+Donamaid;Convencional;120;3q2b1L;6;;242.90;340;;Não discriminados
+Donamaid;Convencional;150;3q3b1L;7;;265.90;385;;Não discriminados
+Donamaid;Convencional;200;4q3b1L;7;;265.90;415;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;30;1q1b0L;4;;196.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;45;1q1b0L;4;;196.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;65;2q1b1L;5;;219.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;90;3q2b0L;6;;242.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;120;3q2b1L;6;;242.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;150;3q3b1L;7;;265.90;;;Não discriminados
+Donamaid;Convencional, calculadora da cidade;200;4q3b1L;7;;265.90;;;Não discriminados
+Donamaid;Pesada;30;1q1b0L;6;;242.90;333;;Não discriminados
+Donamaid;Pesada;45;1q1b0L;6;;242.90;333;;Não discriminados
+Donamaid;Pesada;65;2q1b1L;8;;288.90;464;;Não discriminados
+Donamaid;Pesada;90;3q2b0L;;;288.90;516;;Não discriminados
+Donamaid;Pesada;120;3q2b1L;;;288.90;595;;Não discriminados
+Donamaid;Pesada;150;3q3b1L;;;288.90;674;;Não discriminados
+Donamaid;Pesada;200;4q3b1L;;;288.90;726;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);30;1q1b0L;6;;242.90;333;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);45;1q1b0L;6;;242.90;333;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);65;2q1b1L;8;;288.90;464;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);90;3q2b0L;;;288.90;516;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);120;3q2b1L;;;288.90;595;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);150;3q3b1L;;;288.90;674;;Não discriminados
+Donamaid;Pré-mudança (modo Mudança, imóvel vazio);200;4q3b1L;;;288.90;726;;Não discriminados
+Houser;Convencional;30;1q1b0L;4;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;45;1q1b0L;4;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;65;2q1b1L;6;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;90;3q2b0L;8;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;120;3q2b1L;;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;150;3q3b1L;;;;;;"não validado para São Paulo; não usar como benchmark local"
+Houser;Convencional;200;4q3b1L;;;;;;"não validado para São Paulo; não usar como benchmark local"
+Limpa Tudo SP;Convencional;30;1q1b0L;;;;;;
+Limpa Tudo SP;Convencional;45;1q1b0L;;;;;;
+Limpa Tudo SP;Convencional;65;2q1b1L;;;;;;
+Limpa Tudo SP;Convencional;90;3q2b0L;;;;;;
+Limpa Tudo SP;Convencional;120;3q2b1L;;;;;;
+Limpa Tudo SP;Convencional;150;3q3b1L;;;;;;
+Limpa Tudo SP;Convencional;200;4q3b1L;;;;;;
+Limpa Tudo SP;Pesada;30;1q1b0L;;;;;;
+Limpa Tudo SP;Pesada;45;1q1b0L;;;;;;
+Limpa Tudo SP;Pesada;65;2q1b1L;;;;;;
+Limpa Tudo SP;Pesada;90;3q2b0L;;;;;;
+Limpa Tudo SP;Pesada;120;3q2b1L;;;;;;
+Limpa Tudo SP;Pesada;150;3q3b1L;;;;;;
+Limpa Tudo SP;Pesada;200;4q3b1L;;;;;;
+Limpa Tudo SP;Pré-mudança;30;1q1b0L;;;;;;
+Limpa Tudo SP;Pré-mudança;45;1q1b0L;;;;;;
+Limpa Tudo SP;Pré-mudança;65;2q1b1L;;;;;;
+Limpa Tudo SP;Pré-mudança;90;3q2b0L;;;;;;
+Limpa Tudo SP;Pré-mudança;120;3q2b1L;;;;;;
+Limpa Tudo SP;Pré-mudança;150;3q3b1L;;;;;;
+Limpa Tudo SP;Pré-mudança;200;4q3b1L;;;;;;
+Maria Brasileira;Convencional;30;1q1b0L;4;1;224.75;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;45;1q1b0L;4;1;224.75;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;65;2q1b1L;6;1;245.75;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;90;3q2b0L;8;1;277.25;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;120;3q2b1L;8;1;277.25;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;150;3q3b1L;8;2;529.25;;;R$20 fim de semana nos pacotes selecionados
+Maria Brasileira;Convencional;200;4q3b1L;8;2;529.25;;;R$20 fim de semana nos pacotes selecionados
+Mary Help SP Centro;Convencional;30;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Convencional;45;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Convencional;65;2q1b1L;;;;;;Não observado
+Mary Help SP Centro;Convencional;90;3q2b0L;;;;;;Não observado
+Mary Help SP Centro;Convencional;120;3q2b1L;;;;;;Não observado
+Mary Help SP Centro;Convencional;150;3q3b1L;;;;;;Não observado
+Mary Help SP Centro;Convencional;200;4q3b1L;;;;;;Não observado
+Mary Help SP Centro;Pesada;30;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Pesada;45;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Pesada;65;2q1b1L;;;;;;Não observado
+Mary Help SP Centro;Pesada;90;3q2b0L;;;;;;Não observado
+Mary Help SP Centro;Pesada;120;3q2b1L;;;;;;Não observado
+Mary Help SP Centro;Pesada;150;3q3b1L;;;;;;Não observado
+Mary Help SP Centro;Pesada;200;4q3b1L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;30;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;45;1q1b0L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;65;2q1b1L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;90;3q2b0L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;120;3q2b1L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;150;3q3b1L;;;;;;Não observado
+Mary Help SP Centro;Pré-mudança;200;4q3b1L;;;;;;Não observado
+Parafuzo;Convencional;30;1q1b0L;;;;;;Não observado
+Parafuzo;Convencional;45;1q1b0L;;;;;;Não observado
+Parafuzo;Convencional;65;2q1b1L;;;;;;Não observado
+Parafuzo;Convencional;90;3q2b0L;;;;;;Não observado
+Parafuzo;Convencional;120;3q2b1L;;;;;;Não observado
+Parafuzo;Convencional;150;3q3b1L;;;;;;Não observado
+Parafuzo;Convencional;200;4q3b1L;;;;;;Não observado
+Parafuzo;Pesada;30;1q1b0L;;;;;;Não observado
+Parafuzo;Pesada;45;1q1b0L;;;;;;Não observado
+Parafuzo;Pesada;65;2q1b1L;;;;;;Não observado
+Parafuzo;Pesada;90;3q2b0L;;;;;;Não observado
+Parafuzo;Pesada;120;3q2b1L;;;;;;Não observado
+Parafuzo;Pesada;150;3q3b1L;;;;;;Não observado
+Parafuzo;Pesada;200;4q3b1L;;;;;;Não observado
+Parafuzo;Pré-mudança;30;1q1b0L;;;;;;Não observado
+Parafuzo;Pré-mudança;45;1q1b0L;;;;;;Não observado
+Parafuzo;Pré-mudança;65;2q1b1L;;;;;;Não observado
+Parafuzo;Pré-mudança;90;3q2b0L;;;;;;Não observado
+Parafuzo;Pré-mudança;120;3q2b1L;;;;;;Não observado
+Parafuzo;Pré-mudança;150;3q3b1L;;;;;;Não observado
+Parafuzo;Pré-mudança;200;4q3b1L;;;;;;Não observado
+SOS Diaristas;Convencional;30;1q1b0L;4;;160.00;;;Promoção exibida: R$144,00. primeiro agendamento com cupom limpeza, seg–qua e Pi
+SOS Diaristas;Convencional;45;1q1b0L;4;;160.00;;;Promoção exibida: R$144,00. primeiro agendamento com cupom limpeza, seg–qua e Pi
+SOS Diaristas;Convencional;65;2q1b1L;6;;205.00;;;Promoção exibida: R$184,50. primeiro agendamento com cupom limpeza, seg–qua e Pi
+SOS Diaristas;Convencional;90;3q2b0L;8;;245.00;;;Promoção exibida: R$220,50. primeiro agendamento com cupom limpeza, seg–qua e Pi
+SOS Diaristas;Convencional;120;3q2b1L;;;;;;"primeiro agendamento com cupom limpeza, seg–qua e Pix; +R$10 sexta; demais exceç"
+SOS Diaristas;Convencional;150;3q3b1L;;;;;;"primeiro agendamento com cupom limpeza, seg–qua e Pix; +R$10 sexta; demais exceç"
+SOS Diaristas;Convencional;200;4q3b1L;;;;;;"primeiro agendamento com cupom limpeza, seg–qua e Pix; +R$10 sexta; demais exceç"
+SOS Diaristas;Pesada;30;1q1b0L;;;;;;
+SOS Diaristas;Pesada;45;1q1b0L;;;;;;
+SOS Diaristas;Pesada;65;2q1b1L;;;;;;
+SOS Diaristas;Pesada;90;3q2b0L;;;;;;
+SOS Diaristas;Pesada;120;3q2b1L;;;;;;
+SOS Diaristas;Pesada;150;3q3b1L;;;;;;
+SOS Diaristas;Pesada;200;4q3b1L;;;;;;
+SOS Diaristas;Pré-mudança;30;1q1b0L;;;;;;
+SOS Diaristas;Pré-mudança;45;1q1b0L;;;;;;
+SOS Diaristas;Pré-mudança;65;2q1b1L;;;;;;
+SOS Diaristas;Pré-mudança;90;3q2b0L;;;;;;
+SOS Diaristas;Pré-mudança;120;3q2b1L;;;;;;
+SOS Diaristas;Pré-mudança;150;3q3b1L;;;;;;
+SOS Diaristas;Pré-mudança;200;4q3b1L;;;;;;

@@ -1,0 +1,27 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://stripe.com/br/connect/pricing
+
+## Incluído
+
+Nenhuma tarifa para sua plataforma
+
+ Plataformas que permitem que a Stripe cobre diretamente tarifas de pagamento de suas contas conectadas não pagam tarifas adicionais por conta, repasse, volume de repasses ou relatórios fiscais. 
+
+# Você lida com os preços para seus usuários
+
+Recomendado para marketplaces ou plataformas que desejam implantar sua própria estratégia de preços de pagamentos.
+
+ Você é responsável pelas tarifas de processamento oriundas da Stripe e pode cobrá-las de seus usuários para ganhar receita em cada transação.
+
+## R$ 6
+
+por conta ativa no mês
+
+ Uma conta é considerada ativa em qualquer mês em que repasses são enviados para sua conta bancária ou cartão de débito. 
+
+## 0,25% + R$ 0,67
+
+por repasse enviado
+
+ Sua plataforma pode receber tarifas sobre pagamentos dos usuários a cada repasse enviado, mas a Stripe só cobra a plataforma ao final de cada mês com base no total de repasses enviados. 
+

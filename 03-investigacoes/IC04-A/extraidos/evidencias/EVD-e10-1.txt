@@ -1,0 +1,34 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://docs.asaas.com/docs/split-de-pagamentos
+
+Também é possível criar automações com Split utilizando o Make.
+
+Antes de começar
+
+Para configurar um Split:
+
+- cada recebedor deve possuir uma conta Asaas;
+- obtenha o `walletId` das contas que receberão os valores;
+- defina se cada repasse será fixo ou percentual;
+- não informe o `walletId` da própria conta que cria a cobrança.
+
+> 🚧
+> 
+> Habilite o Split antes de criar cobranças com divisão
+> 
+> A criação de Split fica bloqueada por padrão nas contas novas e nas contas que nunca criaram Split, considerando a conta principal e as subcontas. Contas que já utilizaram Split não são impactadas.
+> 
+
+
+Como funciona
+
+Considere uma venda realizada pela conta de João em que Marcelo deve receber 20%:
+
+1. João cria a cobrança em sua própria conta;
+2. o Split informa o `walletId` de Marcelo e o percentual de 20%;
+3. após o recebimento, o Asaas calcula o Split sobre o valor líquido da cobrança;
+4. o valor correspondente é repassado para Marcelo;
+5. o saldo líquido não distribuído permanece com João.
+
+
+> 📘

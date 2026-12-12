@@ -1,0 +1,7 @@
+conclusao;teste;resultado;classificacao
+Cliente avulsa com CAC base (R$80) não se paga com preço da amostra;demais hipóteses no extremo favorável, maior preço regular da amostra;-20.25 / -57.49 / -85.08;robusta
+Cliente avulsa com CAC mínimo (R$20);idem, CAC R$20;39.75 / 2.51 / -25.08;dependente de parâmetros
+6h e 8h com R$30/h e preço da amostra têm contribuição negativa;demais hipóteses favoráveis;21.51 / -6.08;dependente de parâmetros (positiva no favorável)
+Duas profissionais em 8h custam mais que uma, mesmo com sobrecarga zero;T05 = 0;-17.19 vs -36.60;robusta (estrutural: transporte e qualificação por profissional)
+IA e mensageria variáveis pesam pouco por serviço;máximos de tokens e mensagens com o modelo mais caro (Sonnet), contra a receita de 4h no preço médio da amostra;IA 16.22 + mensagens 1.05 por serviço = 23.96% da receita da Marilene;dependente do modelo de IA e do volume de tokens
+Subdimensionamento reduz a contribuição da Marilene (D05);estrutural: repasse pelas horas trabalhadas, preço pelas contratadas;sempre, por construção da regra aprovada;robusta (regra)

@@ -1,0 +1,8 @@
+modelo,base_original,frequencia,convencional,pesada,pre_mudanca,condicao,extras
+HIST-V3,avulsa,regra histórica sem distinção de frequência,base,coeficiente próprio,coeficiente próprio,AUSENTE,somados antes do arredondamento; tempos históricos ou faixas do conselho
+CLA02-D,recorrente,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]",base,×1.75,×1.75,AUSENTE,somados antes do arredondamento; tempos históricos ou faixas do conselho
+CLA02-E,recorrente,"recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]",base,×1.75,×1.75,AUSENTE,somados antes do arredondamento; tempos históricos ou faixas do conselho
+GPT02-E,avulsa,o autor rejeita multiplicador automático de frequência [GPT §5.1],base,multiplicador por componente,multiplicador por componente (imóvel vazio),leve 0.9 / normal 1.0 / acumulada 1.25 (aplica em total),somados antes do arredondamento; tempos históricos ou faixas do conselho
+INS02-D,avulsa,avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3],base,AUSENTE,AUSENTE,"normal 1.0 / acumulada 1.25 (aplica em ['modulos', 'quartos', 'banheiros', 'lavabos', 'area'])",somados antes do arredondamento; tempos históricos ou faixas do conselho
+INS02-E,avulsa,avulsa; semanal = avulsa [Instinct p.3],base,AUSENTE,AUSENTE,"normal 1.0 / acumulada 1.25 (aplica em ['modulos', 'quartos', 'banheiros', 'lavabos', 'area'])",somados antes do arredondamento; tempos históricos ou faixas do conselho
+INS02-F,avulsa,avulsa; semanal = avulsa [Instinct p.3],base,AUSENTE,AUSENTE,"normal 1.0 / acumulada 1.25 (aplica em ['modulos', 'quartos', 'banheiros', 'lavabos', 'area'])",somados antes do arredondamento; tempos históricos ou faixas do conselho

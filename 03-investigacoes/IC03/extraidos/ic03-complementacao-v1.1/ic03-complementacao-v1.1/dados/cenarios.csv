@@ -1,0 +1,29 @@
+id,grupo,tipo_imovel,m2,quartos,banheiros,lavabos,salas,cozinhas,areas_servico,pavimentos,justificativa
+P01,original,apartamento,30,1,1,0,1,1,1,1,perfil original do comando IC03
+P02,original,apartamento,45,1,1,0,1,1,1,1,perfil original
+P03,original,apartamento,65,2,1,1,1,1,1,1,perfil original (= Caso 002 de BH na configuração)
+P04,original,apartamento,90,3,2,0,1,1,1,1,perfil original
+P05,original,apartamento,120,3,2,1,1,1,1,1,perfil original
+P06,original,apartamento,150,3,3,1,1,1,1,1,perfil original
+P07,original,apartamento,200,4,3,1,1,1,1,1,perfil original
+X01,mesma_area_config_diferente,apartamento,90,2,1,0,1,1,1,1,isola configuração com área fixa (90 m²)
+X02,mesma_area_config_diferente,apartamento,90,4,2,0,1,1,1,1,isola quartos com área fixa
+X03,mesma_area_config_diferente,apartamento,90,3,1,1,1,1,1,1,troca banheiro por lavabo com área fixa
+X04,mesma_area_config_diferente,apartamento,90,2,2,1,1,1,1,1,mais sanitários na mesma área
+X05,mesma_config_area_diferente,apartamento,50,2,1,1,1,1,1,1,2q/1b/1L compacto
+X06,mesma_config_area_diferente,apartamento,80,2,1,1,1,1,1,1,2q/1b/1L amplo
+X07,mesma_config_area_diferente,apartamento,100,2,1,1,1,1,1,1,2q/1b/1L muito amplo
+X08,mesma_config_area_diferente,apartamento,70,3,2,0,1,1,1,1,3q/2b compacto
+X09,mesma_config_area_diferente,apartamento,110,3,2,0,1,1,1,1,3q/2b amplo
+X10,mesma_config_area_diferente,apartamento,130,3,2,0,1,1,1,1,3q/2b muito amplo
+X11,compacto,kitnet,22,0,1,0,1,1,0,1,kitnet/estúdio: testa piso de 3h e quarto = 0
+X12,compacto,apartamento,35,1,1,0,1,1,1,1,1q compacto
+X13,grande_poucos_ambientes,apartamento,120,1,1,1,1,1,1,1,loft: área grande com poucos cômodos
+X14,grande_poucos_ambientes,apartamento,150,2,2,0,1,1,1,1,área grande e 2 quartos
+X15,pequeno_muitos_banheiros,apartamento,60,2,2,1,1,1,1,1,área pequena com 3 sanitários
+X16,pequeno_muitos_banheiros,apartamento,75,3,3,0,1,1,1,1,área média com 3 banheiros
+X17,casa_pavimentos,casa,180,3,3,1,2,1,1,2,casa de 2 pavimentos com 2 salas (escada não modelada)
+X18,casa_pavimentos,casa,260,4,4,1,2,1,1,2,casa grande de 2 pavimentos
+X19,fronteira_8h,apartamento,140,3,2,1,1,1,1,1,próximo de 8h em vários modelos
+X20,fronteira_8h,apartamento,170,4,3,0,1,1,1,1,próximo de 8h em vários modelos
+X21,fronteira_8h,apartamento,230,4,3,1,1,1,1,1,acima de 200 m²

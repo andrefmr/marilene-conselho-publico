@@ -1,0 +1,17 @@
+id,tema,valor_ou_faixa,natureza,limitacao
+P-01,esforço por modelo,"6 candidatos + V3 controle, parâmetros dos autores (v1.1)",hipótese dos autores,nenhuma medição real
+P-02,frequência,"Claude ×1,2 avulsa; GPT/Instinct neutros; V3 valor único",regra dos autores,frequência real da demanda desconhecida
+P-03,pesada e pré-mudança,"Claude ×1,75; GPT por componente; V3 coef. 7,5; Instinct AUSENTE",regra dos autores,nenhum multiplicador validado
+P-04,fronteiras,8h; 8h30; 9h; 9h30; 10h — analíticas,deliberação D04,nenhuma homologada; depende de validação jurídica
+P-05,duas profissionais,sobrecarga 0/10/25% sobre horas-profissional,H-LAB,sem dados de duração com equipe
+P-06,dois dias,+15 ou +30 min por visita adicional,H-LAB (Instinct: 15 min fixos por visita),deslocamento real desconhecido
+P-07,combinações diárias,deslocamento 30/60/90; pausa 0/30/60; trajeto 0/60/120,H-LAB,dependem da região e da profissional
+P-08,erro de dimensionamento,"real = estimado × 0,7…1,3",H-LAB,variabilidade real desconhecida
+P-09,composição da demanda,3 composições hipotéticas por porte,H-LAB,sem distribuição real de imóveis
+P-10,faixas de incerteza,"camada própria de cada autor (U-CLA02, U-GPT02, U-INS02)",hipótese dos autores,não são intervalos estatísticos
+P-11,arredondamento,"bloco de 30 min, piso 3h",regra histórica,"decisão comercial, não de esforço"
+P-12,"remuneração, preço, margem",NÃO definidos,fora do escopo (IC04),decisão do fundador
+P-13,pesada × avulsa (Claude),"1,75 sem ou com ×1,2 (fator 1,75 ou 2,1); faixa do autor 1,5–2,0",questão aberta (pareceres),texto do autor não diz se a pesada parte da base recorrente
+P-14,margem implícita do arredondamento,≈ 11 a 16 min por serviço no bloco de 30 (≈ 25 a 33 min na hora inteira),resultado da matriz sintética,separar da calibração do esforço
+P-15,premissa de produto,escopo integral × janela de tempo com prioridades,decisão do fundador (não tomada),muda o que conta como subdimensionamento
+P-16,pagamento no término antecipado,remuneração integral com escopo e qualidade cumpridos (D05),deliberação D05,condição para o dado de duração ser informativo

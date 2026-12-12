@@ -1,0 +1,78 @@
+caso,modelo,status,minutos,detalhe
+m negativa,HIST-V3,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,CLA02-D,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,CLA02-E,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,GPT02-E,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,INS02-D,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,INS02-E,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m negativa,INS02-F,entrada_invalida,AUSENTE,m inválido (-10.0): número > 0 ou ausente (None)
+m zero,HIST-V3,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,CLA02-D,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,CLA02-E,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,GPT02-E,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,INS02-D,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,INS02-E,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+m zero,INS02-F,entrada_invalida,AUSENTE,m inválido (0.0): número > 0 ou ausente (None)
+quartos negativos,HIST-V3,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,CLA02-D,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,CLA02-E,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,GPT02-E,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,INS02-D,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,INS02-E,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos negativos,INS02-F,entrada_invalida,AUSENTE,Q inválido (-1): inteiro ≥ 0 exigido
+quartos fracionários,HIST-V3,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,CLA02-D,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,CLA02-E,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,GPT02-E,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,INS02-D,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,INS02-E,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+quartos fracionários,INS02-F,entrada_invalida,AUSENTE,Q inválido (1.5): inteiro ≥ 0 exigido
+banheiro como texto,HIST-V3,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,CLA02-D,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,CLA02-E,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,GPT02-E,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,INS02-D,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,INS02-E,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+banheiro como texto,INS02-F,entrada_invalida,AUSENTE,B inválido ('1'): inteiro ≥ 0 exigido
+lavabo ausente (None),HIST-V3,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),CLA02-D,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),CLA02-E,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),GPT02-E,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),INS02-D,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),INS02-E,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+lavabo ausente (None),INS02-F,entrada_invalida,AUSENTE,L inválido (None): inteiro ≥ 0 exigido
+m não numérica (NaN),HIST-V3,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),CLA02-D,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),CLA02-E,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),GPT02-E,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),INS02-D,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),INS02-E,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+m não numérica (NaN),INS02-F,entrada_invalida,AUSENTE,m inválido (nan): número > 0 ou ausente (None)
+sem banheiro (aviso),HIST-V3,ok,200.0,aviso:nenhum banheiro completo: fora das premissas dos autores | frequencia:valor_unico_historico
+sem banheiro (aviso),CLA02-D,ok,192.0,aviso:nenhum banheiro completo: fora das premissas dos autores
+sem banheiro (aviso),CLA02-E,ok,183.6,aviso:nenhum banheiro completo: fora das premissas dos autores
+sem banheiro (aviso),GPT02-E,ok,164.0,aviso:nenhum banheiro completo: fora das premissas dos autores | frequencia:neutra_autor
+sem banheiro (aviso),INS02-D,ok,165.0,aviso:nenhum banheiro completo: fora das premissas dos autores | frequencia:neutra_autor
+sem banheiro (aviso),INS02-E,ok,159.0,aviso:nenhum banheiro completo: fora das premissas dos autores | frequencia:neutra_autor
+sem banheiro (aviso),INS02-F,ok,159.0,aviso:nenhum banheiro completo: fora das premissas dos autores | frequencia:neutra_autor
+5 quartos (aviso),HIST-V3,ok,1385.0,aviso:5+ quartos: fora das matrizes dos autores | frequencia:valor_unico_historico
+5 quartos (aviso),CLA02-D,ok,498.0,aviso:5+ quartos: fora das matrizes dos autores
+5 quartos (aviso),CLA02-E,ok,702.0,aviso:5+ quartos: fora das matrizes dos autores
+5 quartos (aviso),GPT02-E,ok,560.0,aviso:5+ quartos: fora das matrizes dos autores | frequencia:neutra_autor
+5 quartos (aviso),INS02-D,ok,385.0,aviso:5+ quartos: fora das matrizes dos autores | frequencia:neutra_autor
+5 quartos (aviso),INS02-E,ok,535.0,aviso:5+ quartos: fora das matrizes dos autores | frequencia:neutra_autor
+5 quartos (aviso),INS02-F,ok,478.0,aviso:5+ quartos: fora das matrizes dos autores | frequencia:neutra_autor
+m implausível (aviso),HIST-V3,ok,170.0,aviso:metragem baixa para a configuração: conferir a informação | frequencia:valor_unico_historico
+m implausível (aviso),CLA02-D,ok,354.0,aviso:metragem baixa para a configuração: conferir a informação
+m implausível (aviso),CLA02-E,ok,276.0,aviso:metragem baixa para a configuração: conferir a informação
+m implausível (aviso),GPT02-E,ok,232.5,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+m implausível (aviso),INS02-D,ok,275.0,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+m implausível (aviso),INS02-E,ok,215.0,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+m implausível (aviso),INS02-F,ok,215.0,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+m ausente,HIST-V3,sem_area,AUSENTE,modelo exige metragem
+m ausente,CLA02-D,ok,282.0,
+m ausente,CLA02-E,sem_area,AUSENTE,modelo exige metragem
+m ausente,GPT02-E,sem_area,AUSENTE,modelo exige metragem
+m ausente,INS02-D,ok,230.0,frequencia:neutra_autor
+m ausente,INS02-E,ok,230.0,sem_area:regra_do_autor_m_igual_R | frequencia:neutra_autor
+m ausente,INS02-F,ok,230.0,sem_area:regra_do_autor_m_igual_R | frequencia:neutra_autor

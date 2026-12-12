@@ -1,0 +1,37 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing
+
+### Rate cards and volume tiers {#rate-cards-and-volume-tiers}
+
+Rate cards below reflect our current rates and volume tiers, effective October 1, 2026, based on your Messaging account timezone. Rates are also available interactively on our WhatsApp Business website.
+
+| Currency | Launched in 2026? | List rates (CSV) | Volume tiers for utility and authentication (CSV) | List rates and volume tiers (PDF) |
+| --- | --- | --- | --- | --- |
+| USD | Available already | USD list rates | USD volume tiers | USD rates and volume tiers |
+| AED | April 1, 2026 | AED list rates | AED volume tiers | AED rates and volume tiers |
+| ARS | April 1, 2026 | ARS list rates | ARS volume tiers | ARS rates and volume tiers |
+| AUD | Available already | AUD list rates | AUD volume tiers | AUD rates and volume tiers |
+| BRL | July 1, 2026 | BRL list rates | BRL volume tiers | BRL rates and volume tiers |
+| CLP | April 1, 2026 | CLP list rates | CLP volume tiers | CLP rates and volume tiers |
+| COP | April 1, 2026 | COP list rates | COP volume tiers | COP rates and volume tiers |
+| EUR | Available already | EUR list rates | EUR volume tiers | EUR rates and volume tiers |
+
+Below is a side-by-side comparison of the expected cost to send 10,000 AI-powered messages in response to users in Brazil via high-complexity AI models vs. Meta Business Agent. Estimates for 3rd-party AI solutions are based on publicly-available information and benchmarks.
+
+| Message category | Service | Meta Business Agent |
+| --- | --- | --- |
+| AI agent performance | Higher-complexity | Higher-complexity |
+| AI agent cost | ~9 ¢ per message (estimate of 3rd-party cost) | ~4-5 ¢ per message $2.00/1M tokens x ~25k tokens (estimate) |
+| Message delivery 1 | 0.68 ¢ per message1 | ~4-5 ¢ per message $2.00/1M tokens x ~25k tokens (estimate) |
+| Total | ~9-10 ¢ per message | ~4-5 ¢ per message |
+| Total for 10k messages | ~ $968 | ~ $400 - $500 |
+| 1 Based on Meta’s current rate for utility and authentication messages to users in Brazil. | 1 Based on Meta’s current rate for utility and authentication messages to users in Brazil. | 1 Based on Meta’s current rate for utility and authentication messages to users in Brazil. |
+
+Warning: This only applies to service messages, as of 12am by Messaging account timezone on October 1, 2026.
+
+As Meta resumes charging for service messages, Meta provides every business phone number with a free tier of 1,000 service messages per month.
+
+- Each business phone number has one free tier of 1,000 delivered service messages per month. Meta charges as of the 1,001st service message per month, after the free tier has been used.
+- Unused service messages in the free tier do not roll over to the next month. The free tier resets monthly for each business phone number (for example, 1,000 for October with no roll-over; 1,000 for November with no roll-over). This reset happens at 12am by Messaging account timezone.
+- If businesses do not have a payment method for their Messaging account(s), Meta will deliver service messages within the free tier but not deliver them after the free tier has been used. To ensure continuity of service messages as of October 1, 2026, please ensure you have a payment method in Billing Hub.
+

@@ -1,0 +1,13 @@
+fronteira;variavel;dominio;raizes;status;precisao_ok;aviso
+repasse_max_antes_aquisicao_P205;repasse_hora;0–150;40.4925;raiz_unica;True;ponto H ilustrativo
+repasse_max_apos_aquisicao_P205;repasse_hora;0–150;33.7348;raiz_unica;True;ponto H ilustrativo
+preco_min_antes_aquisicao_r30;preco_fechado;1–2000;161.9195;raiz_unica;True;ponto H ilustrativo
+preco_min_apos_aquisicao_r30;preco_fechado;1–2000;189.6653;raiz_unica;True;ponto H ilustrativo
+comissao_min_sem_reembolso_antes;comissao_pct;0–99;16.1774;raiz_unica;True;ponto H ilustrativo
+comissao_min_sem_reembolso_apos;comissao_pct;0–99;29.7857;raiz_unica;True;ponto H ilustrativo
+comissao_min_total_apos;comissao_pct;0–99;26.8396;raiz_unica;True;ponto H ilustrativo
+cac_max_cliente_P205;cac_cliente;;133.33;linear em CAC;True;ponto H ilustrativo
+equilibrio_resultado_economico_delegavel_fundador_executa;servicos_mes;1–5000;544;existe;True;"ponto H ilustrativo; não é meta"
+equilibrio_resultado_caixa_piloto_fundador_executa;servicos_mes;1–5000;46;existe;True;"ponto H ilustrativo; não é meta"
+equilibrio_resultado_caixa_piloto_atendimento=contratado_gestao_supervisao=contratado;servicos_mes;1–5000;337;existe;True;"ponto H ilustrativo; não é meta"
+equilibrio_resultado_caixa_piloto_manutencao_tecnologica=terceiro_evolucao_tecnologica=terceiro;servicos_mes;1–5000;75;existe;True;"ponto H ilustrativo; não é meta"

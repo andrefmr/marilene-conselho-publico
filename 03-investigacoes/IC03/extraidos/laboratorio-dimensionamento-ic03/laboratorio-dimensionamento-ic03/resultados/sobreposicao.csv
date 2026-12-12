@@ -1,0 +1,33 @@
+modelo,usa_area,termo_quartos,termo_banheiros,sinais
+HIST-V3,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | lavabo contado como banheiro completo (+45)
+HIST-V0,True,sim,sim,lavabo contado como banheiro completo (+45) | quartos e área somados sem área de referência contínua (degraus de 1h)
+CLA02-C,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+CLA02-D,False,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+CLA02-E,True,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+CLA02-F,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+CLA02-G,True,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+GPT02-C,True,nao,nao,nenhum sinal automático
+GPT02-D,False,sim,sim,nenhum sinal automático
+GPT02-E,True,sim,sim,nenhum sinal automático
+GPT02-F,True,sim,sim,nenhum sinal automático
+GEM02-C,True,nao,sim,nenhum sinal automático
+GEM02-D,False,sim,sim,nenhum sinal automático
+GEM02-E,True,sim,sim,nenhum sinal automático
+GEM02-F,True,sim,sim,nenhum sinal automático
+GEM02-G,True,sim,sim,"K_estado mistura frequência e condição num só fator (evita a duplicação, mas confunde as causas) | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo"
+GRK02-C-R,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+GRK02-D-R,False,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+GRK02-E-R,True,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+GRK02-F-R,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+GRK02-G-R,False,sim,nao,nenhum sinal automático
+PPX02-B,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | lavabo contado como banheiro completo (+45)
+PPX02-C,True,nao,sim,coeficiente de área alto (≥3 min/m²) somado a termo de banheiro: provável dupla contagem da área sanitária | lavabo contado como banheiro completo (+45)
+PPX02-D,False,sim,sim,frequência e condição como multiplicadores independentes: risco de duplicar o mesmo benefício | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+PPX02-E,True,sim,sim,frequência e condição como multiplicadores independentes: risco de duplicar o mesmo benefício | modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+PPX02-F,True,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+INS02-C,True,nao,nao,nenhum sinal automático
+INS02-D,False,sim,sim,nenhum sinal automático
+INS02-E,True,sim,sim,nenhum sinal automático
+INS02-F,True,sim,sim,nenhum sinal automático
+LAB03-H1,True,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo
+LAB03-H2,opcional,sim,sim,modalidade como multiplicador global: extras incluídos na pesada não devem somar de novo

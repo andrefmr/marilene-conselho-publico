@@ -1,0 +1,1187 @@
+{
+ "versao_config": "IC03-v1.1",
+ "data": "2026-12-11",
+ "aviso": "v1.1 = complementação final da IC03 (deliberações D01–D07 do Conselho). Parâmetros dos autores inalterados; nenhum coeficiente recalibrado. Mudanças: status dos modelos, regras de ambiente, frequência e ausência de área tiradas do texto original de cada autor, validação de entradas. v1.0 preservada em modelos-v1.json.",
+ "arredondamento_padrao": {
+  "bloco_min": 30,
+  "piso_min": 180
+ },
+ "conversao_quartos_m2": {
+  "historica_v3": {
+   "0": 30,
+   "1": 45,
+   "2": 60,
+   "3": 90,
+   "4": 150,
+   "origem": "DECISOES l.172-180 e l.778 (01/12 e 08/12/2025)"
+  },
+  "gemini_02": {
+   "1": 45,
+   "2": 65,
+   "3": 95,
+   "4": 150,
+   "origem": "parecer Gemini IC02 §7 (sem fonte declarada)"
+  }
+ },
+ "modelos": [
+  {
+   "id": "HIST-V3",
+   "autor": "Histórico Marilene",
+   "familia": "A",
+   "tipo": "v3",
+   "natureza": "regra histórica (teste)",
+   "formula_original": "T = c·m + 45·max(0, B+L−1); c = 5,0 conv / 7,5 pesada e pré",
+   "params": {
+    "coef": {
+     "convencional": 5.0,
+     "pesada": 7.5,
+     "pre_mudanca": 7.5
+    },
+    "banho_extra": 45
+   },
+   "origem_params": "5,0 escolhido para 60 m² = 5h; 1,5× sem justificativa; 45 herdado da V0",
+   "modalidade": {
+    "tipo": "interno"
+   },
+   "piso_min": 180,
+   "usa_area": true,
+   "status": "controle",
+   "frequencia_regra": "valor_unico_historico",
+   "base_frequencia_texto": "regra histórica sem distinção de frequência"
+  },
+  {
+   "id": "HIST-V0",
+   "autor": "Histórico Marilene",
+   "familia": "B",
+   "tipo": "v0",
+   "natureza": "regra histórica (produção antiga)",
+   "formula_original": "T = 60·(Hq + ceil(max(0, m − Lq)/20)) + 45·max(0, B+L−1); piso 240",
+   "params": {
+    "base_h": {
+     "convencional": {
+      "1": 4,
+      "2": 5,
+      "3": 6,
+      "4": 8
+     },
+     "pesada": {
+      "1": 5.5,
+      "2": 7,
+      "3": 9,
+      "4": 12
+     }
+    },
+    "limite_m2": {
+     "1": 70,
+     "2": 80,
+     "3": 100,
+     "4": 120
+    },
+    "bloco_m2": 20,
+    "min_por_bloco": 60,
+    "banho_extra": 45
+   },
+   "origem_params": "regra antiga de produção (Instinct A1/A2); lavabo como banheiro segue a reprodução do 021",
+   "modalidade": {
+    "tipo": "interno",
+    "pre_mudanca": "indefinido"
+   },
+   "piso_min": 240,
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "CLA02-C",
+   "autor": "Claude (IC02)",
+   "familia": "C",
+   "tipo": "linear",
+   "formula_original": "T = 3,2·m² + 30·(B−1) + 15·L",
+   "params": {
+    "m": 3.2,
+    "B_extra": 30,
+    "L": 15
+   },
+   "origem_params": "3,2 derivado de '150 m² em um dia' (circular)",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.75,
+    "pre_mudanca": 1.75,
+    "faixa_pesada": [
+     1.5,
+     2.0
+    ]
+   },
+   "frequencia": {
+    "recorrente": 1.0,
+    "avulsa": 1.2
+   },
+   "base_frequencia": "recorrente",
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "CLA02-D",
+   "autor": "Claude (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "formula_original": "T = 60 (cozinha) + 35 (sala) + 20 (área de serviço) + 30·Q + 45·B + 15·L",
+   "params": {
+    "modulos": {
+     "cozinha": 60,
+     "sala": 35,
+     "area_servico": 20
+    },
+    "Q": 30,
+    "B": 45,
+    "L": 15,
+    "modulos_regra": "premissa_fixa"
+   },
+   "origem_params": "minutos exibidos pela Donamaid (11/12); lavabo 15 [H]",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.75,
+    "pre_mudanca": 1.75,
+    "faixa_pesada": [
+     1.5,
+     2.0
+    ]
+   },
+   "frequencia": {
+    "recorrente": 1.0,
+    "avulsa": 1.2
+   },
+   "base_frequencia": "recorrente",
+   "usa_area": false,
+   "status": "candidato",
+   "frequencia_regra": "multiplicador_autor",
+   "base_frequencia_texto": "recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+  },
+  {
+   "id": "CLA02-E",
+   "autor": "Claude (IC02)",
+   "familia": "E",
+   "tipo": "linear",
+   "formula_original": "T = 75 + 1,2·m² + 15·Q + 40·B + 15·L",
+   "params": {
+    "fixo": 75,
+    "m": 1.2,
+    "Q": 15,
+    "B": 40,
+    "L": 15
+   },
+   "origem_params": "1,2 do benchmark EUA; 75/15/40 da Donamaid descontado piso, ajustado ao Caso 002 (circular)",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.75,
+    "pre_mudanca": 1.75,
+    "faixa_pesada": [
+     1.5,
+     2.0
+    ]
+   },
+   "frequencia": {
+    "recorrente": 1.0,
+    "avulsa": 1.2
+   },
+   "base_frequencia": "recorrente",
+   "usa_area": true,
+   "status": "candidato",
+   "frequencia_regra": "multiplicador_autor",
+   "base_frequencia_texto": "recorrente (×1,0); avulsa/primeira visita/>30 dias ×1,2 [parecer Claude §2]"
+  },
+  {
+   "id": "CLA02-F",
+   "autor": "Claude (IC02)",
+   "familia": "G",
+   "tipo": "area_faixas",
+   "formula_original": "3,6 min/m² até 50; 2,4 de 50 a 100; 1,6 acima de 100; + 35·(B−1) + 15·L",
+   "params": {
+    "faixas": [
+     [
+      50,
+      3.6
+     ],
+     [
+      100,
+      2.4
+     ],
+     [
+      null,
+      1.6
+     ]
+    ],
+    "B_extra": 35,
+    "L": 15
+   },
+   "origem_params": "escolhidos para 65 m² ≈ 4h e 150 m² ≈ 8h (circular)",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.75,
+    "pre_mudanca": 1.75,
+    "faixa_pesada": [
+     1.5,
+     2.0
+    ]
+   },
+   "frequencia": {
+    "recorrente": 1.0,
+    "avulsa": 1.2
+   },
+   "base_frequencia": "recorrente",
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "CLA02-G",
+   "autor": "Claude (IC02)",
+   "familia": "H",
+   "tipo": "quartos_limite_blocos",
+   "formula_original": "T = 90 + 60·Q + 30·B + 15·L; +30 min por 20 m² ou fração acima de 70/80/100/120",
+   "params": {
+    "fixo": 90,
+    "Q": 60,
+    "B": 30,
+    "L": 15,
+    "limite_m2": {
+     "1": 70,
+     "2": 80,
+     "3": 100,
+     "4": 120
+    },
+    "bloco_m2": 20,
+    "min_por_bloco": 30
+   },
+   "origem_params": "reproduz blocos da Contrataly; limites da V0 com acréscimo reduzido [H]",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.75,
+    "pre_mudanca": 1.75,
+    "faixa_pesada": [
+     1.5,
+     2.0
+    ]
+   },
+   "frequencia": {
+    "recorrente": 1.0,
+    "avulsa": 1.2
+   },
+   "base_frequencia": "recorrente",
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GPT02-C",
+   "autor": "GPT Anônimo (IC02)",
+   "familia": "C",
+   "tipo": "linear",
+   "formula_original": "T = 100 + 1,8·M + X",
+   "params": {
+    "fixo": 100,
+    "m": 1.8
+   },
+   "origem_params": "escolhidos para curva próxima das referências e do caso de 65 m²",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GPT02-D",
+   "autor": "GPT Anônimo (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "formula_original": "T = 120 + 30·Q + 40·B + 15·L + X (20 preparação + 50 cozinha + 35 sala + 15 área)",
+   "params": {
+    "modulos": {
+     "preparacao": 20,
+     "cozinha": 50,
+     "sala": 35,
+     "area_servico": 15
+    },
+    "Q": 30,
+    "B": 40,
+    "L": 15
+   },
+   "origem_params": "estrutura das referências comerciais; não medidos",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": false,
+   "status": "arquivado"
+  },
+  {
+   "id": "GPT02-E",
+   "autor": "GPT Anônimo (IC02)",
+   "familia": "E",
+   "tipo": "linear",
+   "formula_original": "T = 90 + 1,1·M + 15·Q + 35·B + 15·L + X",
+   "params": {
+    "fixo": 90,
+    "m": 1.1,
+    "Q": 15,
+    "B": 35,
+    "L": 15
+   },
+   "origem_params": "hipóteses do autor",
+   "modalidade": {
+    "tipo": "componentes",
+    "pesada": {
+     "fixo": 1.4,
+     "area": 1.4,
+     "quartos": 1.3,
+     "banheiros": 1.6,
+     "lavabos": 1.4
+    },
+    "pre_mudanca": {
+     "fixo": 1.4,
+     "area": 1.5,
+     "quartos": 0.6,
+     "banheiros": 1.5,
+     "lavabos": 1.4
+    }
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "candidato",
+   "frequencia_regra": "neutra_autor",
+   "base_frequencia_texto": "o autor rejeita multiplicador automático de frequência [GPT §5.1]"
+  },
+  {
+   "id": "GPT02-F",
+   "autor": "GPT Anônimo (IC02)",
+   "familia": "G",
+   "tipo": "area_potencia",
+   "formula_original": "T = 90 + 72·(M/65)^0,75 + 15·Q + 35·B + 15·L + X",
+   "params": {
+    "fixo": 90,
+    "k": 72,
+    "m0": 65,
+    "expo": 0.75,
+    "Q": 15,
+    "B": 35,
+    "L": 15
+   },
+   "origem_params": "expoente 0,75 hipótese; 72 normaliza para E em 65 m²",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GEM02-C",
+   "autor": "Gemini (IC02)",
+   "familia": "C",
+   "tipo": "linear",
+   "formula_original": "T = 60 + 2,5·A + 30·max(0, B−1) + 15·L",
+   "params": {
+    "fixo": 60,
+    "m": 2.5,
+    "B_extra": 30,
+    "L": 15
+   },
+   "origem_params": "hipótese do autor",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GEM02-D",
+   "autor": "Gemini (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "formula_original": "T = 105 + 30·Q + 45·B + 15·L (105 = 50 cozinha + 35 sala + 20 área)",
+   "params": {
+    "modulos": {
+     "cozinha": 50,
+     "sala": 35,
+     "area_servico": 20
+    },
+    "Q": 30,
+    "B": 45,
+    "L": 15
+   },
+   "origem_params": "estrutura Donamaid ajustada; o autor cita cozinha 60 da Donamaid mas usa 50",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "usa_area": false,
+   "status": "arquivado"
+  },
+  {
+   "id": "GEM02-E",
+   "autor": "Gemini (IC02)",
+   "familia": "E",
+   "tipo": "linear",
+   "formula_original": "T = 60 + 1,8·A + 15·Q + 35·B + 15·L",
+   "params": {
+    "fixo": 60,
+    "m": 1.8,
+    "Q": 15,
+    "B": 35,
+    "L": 15
+   },
+   "origem_params": "hipótese do autor",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GEM02-F",
+   "autor": "Gemini (IC02)",
+   "familia": "G",
+   "tipo": "area_faixas",
+   "formula_original": "T = 55 + f(A) + 15·Q + 35·B + 15·L; f: 2,0 até 60; 1,4 de 61 a 120; 1,0 acima",
+   "params": {
+    "fixo": 55,
+    "faixas": [
+     [
+      60,
+      2.0
+     ],
+     [
+      120,
+      1.4
+     ],
+     [
+      null,
+      1.0
+     ]
+    ],
+    "Q": 15,
+    "B": 35,
+    "L": 15
+   },
+   "origem_params": "hipótese; ajustado para 65 m² (×0,9) = 4h e 150 m² = 8h (circular)",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GEM02-G",
+   "autor": "Gemini (IC02)",
+   "familia": "H",
+   "tipo": "area_faixas",
+   "formula_original": "T = T_F × K_serviço × K_estado + extras; K_serv 1,0/1,4/1,3; K_estado 0,85–0,90 recorrente, 1,0 avulsa, 1,15 acumulada",
+   "params": {
+    "fixo": 55,
+    "faixas": [
+     [
+      60,
+      2.0
+     ],
+     [
+      120,
+      1.4
+     ],
+     [
+      null,
+      1.0
+     ]
+    ],
+    "Q": 15,
+    "B": 35,
+    "L": 15
+   },
+   "origem_params": "hipóteses do autor; matriz do autor usa K_estado 0,9",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.4,
+    "pre_mudanca": 1.3
+   },
+   "frequencia": {
+    "recorrente": 0.9,
+    "avulsa": 1.0,
+    "acumulada": 1.15
+   },
+   "base_frequencia": "avulsa",
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GRK02-C-R",
+   "autor": "Grok (IC02)",
+   "familia": "C",
+   "tipo": "linear",
+   "reconstrucao": "Original dá faixas (3,5–4,0 min/m²; banheiro adicional 30–40; lavabo 15–20) e 'coeficiente decrescente ou teto suave' acima de ~100 m² sem definição. Reconstrução: pontos médios; domínio limitado a m ≤ 100.",
+   "formula_original": "Minutos = m² × c' + ajustes leves de banheiro; c' 3,5–4,0 conv, 5,5–6,0 pesada (até ≈100 m²)",
+   "params": {
+    "m": 3.75,
+    "B_extra": 35,
+    "L": 17.5,
+    "m_max_dominio": 100
+   },
+   "origem_params": "âncoras de mercado + Caso 002",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5333,
+    "pre_mudanca": 1.5333
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GRK02-D-R",
+   "autor": "Grok (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "reconstrucao": "Original dá faixas por cômodo. Reconstrução: pontos médios (base 30, sala 32,5, cozinha 50, área 20, quarto 25, banheiro 42,5, lavabo 16); condição pesada 1,3–1,6 → 1,45.",
+   "formula_original": "Soma de blocos por cômodo (faixas) × condição (0,9/1,0/1,3–1,6)",
+   "params": {
+    "modulos": {
+     "base": 30,
+     "sala": 32.5,
+     "cozinha": 50,
+     "area_servico": 20
+    },
+    "Q": 25,
+    "B": 42.5,
+    "L": 16
+   },
+   "origem_params": "decomposição lógica + extras observados",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.45,
+    "pre_mudanca": 1.45
+   },
+   "usa_area": false,
+   "status": "arquivado"
+  },
+  {
+   "id": "GRK02-E-R",
+   "autor": "Grok (IC02)",
+   "familia": "F",
+   "tipo": "residual_aesp",
+   "reconstrucao": "Base D-R + 1,0 min/m² (ponto médio de 0,8–1,2) sobre a diferença para a área típica (pontos médios 45/67,5/97,5/140); sinal ± conforme o texto, sem limite.",
+   "formula_original": "Base D + correção ±0,8–1,2 min/m² sobre a área que excede a área típica dos cômodos",
+   "params": {
+    "modulos": {
+     "base": 30,
+     "sala": 32.5,
+     "cozinha": 50,
+     "area_servico": 20
+    },
+    "Q": 25,
+    "B": 42.5,
+    "L": 16,
+    "c": 1.0,
+    "simetrico": true,
+    "aesp": {
+     "1": 45,
+     "2": 67.5,
+     "3": 97.5,
+     "4": 140
+    }
+   },
+   "origem_params": "combinação de D e C",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.45,
+    "pre_mudanca": 1.45
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GRK02-F-R",
+   "autor": "Grok (IC02)",
+   "familia": "G",
+   "tipo": "area_faixas",
+   "reconstrucao": "Variante por faixas do original (4,0 até 70; 3,2 de 70 a 120; 2,5–2,8 acima → 2,65) + blocos de banheiro do C-R (35 por banheiro extra, 17,5 por lavabo), cuja inclusão o texto não especifica.",
+   "formula_original": "a·m^b + blocos (b 0,75–0,85) OU faixas 4,0/3,2/2,5–2,8 + blocos",
+   "params": {
+    "faixas": [
+     [
+      70,
+      4.0
+     ],
+     [
+      120,
+      3.2
+     ],
+     [
+      null,
+      2.65
+     ]
+    ],
+    "B_extra": 35,
+    "L": 17.5
+   },
+   "origem_params": "hipótese de não linearidade",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.45,
+    "pre_mudanca": 1.45
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "GRK02-G-R",
+   "autor": "Grok (IC02)",
+   "familia": "H",
+   "tipo": "blocos_quartos",
+   "reconstrucao": "Blocos: ≤1q → 4h; 2q → 5–6h (5,5); 3q → 6–8h (7); ≥4q → 8h+ (registrado 8, com alerta). Banheiros e condição sem regra numérica.",
+   "formula_original": "Blocos comerciais 4/6/8h/'equipe' ajustados por quartos+banheiros+condição",
+   "params": {
+    "horas": {
+     "1": 4,
+     "2": 5.5,
+     "3": 7,
+     "4": 8
+    }
+   },
+   "origem_params": "prática comercial observada",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "usa_area": false,
+   "status": "arquivado"
+  },
+  {
+   "id": "PPX02-B",
+   "autor": "Perplexity (IC02)",
+   "familia": "C",
+   "tipo": "v3",
+   "formula_original": "Igual à V3 com 4,0 min/m²",
+   "params": {
+    "coef": {
+     "convencional": 4.0,
+     "pesada": 6.0,
+     "pre_mudanca": 6.0
+    },
+    "banho_extra": 45
+   },
+   "origem_params": "sugestão do relatório 021 [H]; pesada ×1,5 por analogia (não declarada pelo autor)",
+   "modalidade": {
+    "tipo": "interno"
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "PPX02-C",
+   "autor": "Perplexity (IC02)",
+   "familia": "C",
+   "tipo": "v3",
+   "formula_original": "Igual à V3 com 3,2 min/m²",
+   "params": {
+    "coef": {
+     "convencional": 3.2,
+     "pesada": 4.8,
+     "pre_mudanca": 4.8
+    },
+    "banho_extra": 45
+   },
+   "origem_params": "construído a partir do Caso 002 (circular); pesada ×1,5 por analogia",
+   "modalidade": {
+    "tipo": "interno"
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "PPX02-D",
+   "autor": "Perplexity (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "formula_original": "T = 115 + 30q + 45b + 20l",
+   "params": {
+    "fixo": 115,
+    "Q": 30,
+    "B": 45,
+    "L": 20
+   },
+   "origem_params": "estrutura Donamaid; lavabo 20 reproduz 240 min no Caso 002 (circular)",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5,
+    "pre_mudanca": 1.5,
+    "variantes_pesada": [
+     1.5,
+     1.75
+    ]
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.2
+   },
+   "frequencia": {
+    "recorrente": 0.9,
+    "avulsa": 1.0
+   },
+   "base_frequencia": "avulsa",
+   "usa_area": false,
+   "status": "arquivado"
+  },
+  {
+   "id": "PPX02-E",
+   "autor": "Perplexity (IC02)",
+   "familia": "F",
+   "tipo": "residual_aesp",
+   "formula_original": "T = D + 1,0·max(0, m² − A_esp(q)); A_esp 45/60/90/150",
+   "params": {
+    "fixo": 115,
+    "Q": 30,
+    "B": 45,
+    "L": 20,
+    "c": 1.0,
+    "simetrico": false,
+    "aesp": {
+     "1": 45,
+     "2": 60,
+     "3": 90,
+     "4": 150
+    }
+   },
+   "origem_params": "A_esp = conversão histórica; 1,0 [H]",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5,
+    "pre_mudanca": 1.5,
+    "variantes_pesada": [
+     1.5,
+     1.75
+    ]
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.2
+   },
+   "frequencia": {
+    "recorrente": 0.9,
+    "avulsa": 1.0
+   },
+   "base_frequencia": "avulsa",
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "PPX02-F",
+   "autor": "Perplexity (IC02)",
+   "familia": "G",
+   "tipo": "mult_potencia_aesp",
+   "formula_original": "T = D·(max(m², A_esp)/A_esp)^0,5",
+   "params": {
+    "fixo": 115,
+    "Q": 30,
+    "B": 45,
+    "L": 20,
+    "expo": 0.5,
+    "aesp": {
+     "1": 45,
+     "2": 60,
+     "3": 90,
+     "4": 150
+    }
+   },
+   "origem_params": "expoente 0,5 ilustrativo",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5,
+    "pre_mudanca": 1.5,
+    "variantes_pesada": [
+     1.5,
+     1.75
+    ]
+   },
+   "condicao": {
+    "aplica_em": "total",
+    "leve": 0.9,
+    "normal": 1.0,
+    "acumulada": 1.2
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "INS02-C",
+   "autor": "Instinct (IC02)",
+   "familia": "C",
+   "tipo": "linear",
+   "formula_original": "T = 30 + 3·m·s + X",
+   "params": {
+    "fixo": 30,
+    "m": 3.0
+   },
+   "origem_params": "ponto experimental abaixo de 5",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": [
+     "area"
+    ],
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "INS02-D",
+   "autor": "Instinct (IC02)",
+   "familia": "D",
+   "tipo": "linear",
+   "formula_original": "W = 105 + 25q + 40b + 20l; T = 15 + W·s + X",
+   "params": {
+    "fixo": 15,
+    "modulos_W": {
+     "sala": 35,
+     "cozinha": 50,
+     "area_servico": 20
+    },
+    "Q": 25,
+    "B": 40,
+    "L": 20,
+    "modulos_regra": "retira_ausente"
+   },
+   "origem_params": "ordem de grandeza da Donamaid; lavabo = metade do banheiro [H]",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": [
+     "modulos",
+     "quartos",
+     "banheiros",
+     "lavabos",
+     "area"
+    ],
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": false,
+   "status": "candidato",
+   "frequencia_regra": "neutra_autor",
+   "base_frequencia_texto": "avulsa; semanal e avulsa iguais na mesma condição e escopo [Instinct p.3]"
+  },
+  {
+   "id": "INS02-E",
+   "autor": "Instinct (IC02)",
+   "familia": "F",
+   "tipo": "residual_instinct",
+   "formula_original": "R = 45 + 20(q−1); d = m − R; U = max(−60, 1,2·d); T = 15 + (W+U)·s + X",
+   "params": {
+    "fixo": 15,
+    "modulos_W": {
+     "sala": 35,
+     "cozinha": 50,
+     "area_servico": 20
+    },
+    "Q": 25,
+    "B": 40,
+    "L": 20,
+    "R0": 45,
+    "Rq": 20,
+    "slope": 1.2,
+    "cap": -60,
+    "limiar": null,
+    "slope2": null,
+    "modulos_regra": "retira_ausente",
+    "sem_area_regra": "m_igual_R"
+   },
+   "origem_params": "parâmetros experimentais",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": [
+     "modulos",
+     "quartos",
+     "banheiros",
+     "lavabos",
+     "area"
+    ],
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "candidato",
+   "frequencia_regra": "neutra_autor",
+   "base_frequencia_texto": "avulsa; semanal = avulsa [Instinct p.3]",
+   "sem_area_regra": "m_igual_R"
+  },
+  {
+   "id": "INS02-F",
+   "autor": "Instinct (IC02)",
+   "familia": "G",
+   "tipo": "residual_instinct",
+   "formula_original": "Como E; para d > 30: U = 36 + 0,6·(d − 30)",
+   "params": {
+    "fixo": 15,
+    "modulos_W": {
+     "sala": 35,
+     "cozinha": 50,
+     "area_servico": 20
+    },
+    "Q": 25,
+    "B": 40,
+    "L": 20,
+    "R0": 45,
+    "Rq": 20,
+    "slope": 1.2,
+    "cap": -60,
+    "limiar": 30,
+    "slope2": 0.6,
+    "modulos_regra": "retira_ausente",
+    "sem_area_regra": "m_igual_R"
+   },
+   "origem_params": "patamar e inclinação escolhas de sensibilidade",
+   "modalidade": {
+    "tipo": "indefinido"
+   },
+   "condicao": {
+    "aplica_em": [
+     "modulos",
+     "quartos",
+     "banheiros",
+     "lavabos",
+     "area"
+    ],
+    "normal": 1.0,
+    "acumulada": 1.25
+   },
+   "usa_area": true,
+   "status": "candidato",
+   "frequencia_regra": "neutra_autor",
+   "base_frequencia_texto": "avulsa; semanal = avulsa [Instinct p.3]",
+   "sem_area_regra": "m_igual_R"
+  },
+  {
+   "id": "LAB03-H1",
+   "autor": "Laboratório IC03 (nova hipótese)",
+   "familia": "F",
+   "tipo": "residual_instinct",
+   "formula_original": "Ambientes (medianas do conselho) + área residual linear com limite: T = 117,5 + 30Q + 43,75B + 15,5L + max(−60, 1,0·(m − Aref(Q))), Aref = conversão histórica 45/60/90/150",
+   "params": {
+    "fixo": 117.5,
+    "Q": 30,
+    "B": 43.75,
+    "L": 15.5,
+    "aref_tabela": {
+     "1": 45,
+     "2": 60,
+     "3": 90,
+     "4": 150
+    },
+    "slope": 1.0,
+    "cap": -60,
+    "limiar": null,
+    "slope2": null
+   },
+   "origem_params": "medianas dos módulos D dos 6 pareceres; inclinação mediana (1,0); limite −60 do Instinct. Mediana de opiniões NÃO é validação: serve só como comparador central.",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5,
+    "pre_mudanca": 1.5,
+    "faixa_pesada": [
+     1.4,
+     1.75
+    ]
+   },
+   "usa_area": true,
+   "status": "arquivado"
+  },
+  {
+   "id": "LAB03-H2",
+   "autor": "Laboratório IC03 (nova hipótese)",
+   "familia": "D",
+   "tipo": "porte_categorico",
+   "formula_original": "T = (117,5 + 30Q + 43,75B + 15,5L) × k_porte; k = 0,9 compacto / 1,0 típico / 1,15 amplo; porte vem de m/Aref(Q) (<0,85 compacto; >1,25 amplo) ou da descrição da cliente",
+   "params": {
+    "fixo": 117.5,
+    "Q": 30,
+    "B": 43.75,
+    "L": 15.5,
+    "aref_tabela": {
+     "1": 45,
+     "2": 60,
+     "3": 90,
+     "4": 150
+    },
+    "k": {
+     "compacto": 0.9,
+     "tipico": 1.0,
+     "amplo": 1.15
+    },
+    "corte_compacto": 0.85,
+    "corte_amplo": 1.25
+   },
+   "origem_params": "hipótese do laboratório para testar se uma pergunta categórica de porte substitui a metragem",
+   "modalidade": {
+    "tipo": "multiplicador",
+    "pesada": 1.5,
+    "pre_mudanca": 1.5,
+    "faixa_pesada": [
+     1.4,
+     1.75
+    ]
+   },
+   "usa_area": "opcional",
+   "status": "arquivado"
+  }
+ ],
+ "referencias_mercado": [
+  {
+   "id": "MKT-DONAMAID",
+   "formula": "T = 115 + 30q + 45(b+l)",
+   "natureza": "ajuste exato aos 6 perfis relatados (Perplexity e Claude, a partir da Pesquisa 11/12); minutos exibidos pelo simulador, NÃO tempo medido",
+   "fixo": 115,
+   "Q": 30,
+   "B": 45,
+   "L": 45,
+   "pesada_mult": 1.75,
+   "bloco_max_h": 8
+  },
+  {
+   "id": "MKT-CONTRATALY",
+   "formula": "T = 90 + 60q + 30b (lavabo sem campo)",
+   "natureza": "ajuste exato aos blocos sugeridos relatados; NÃO tempo medido",
+   "fixo": 90,
+   "Q": 60,
+   "B": 30,
+   "L": 0
+  }
+ ],
+ "camadas_incerteza": [
+  {
+   "id": "U-GPT02",
+   "autor": "GPT Anônimo",
+   "tipo": "relativa",
+   "inferior": 0.8,
+   "superior": 1.2
+  },
+  {
+   "id": "U-PPX02",
+   "autor": "Perplexity (modelo G)",
+   "tipo": "relativa",
+   "inferior": 0.85,
+   "superior": 1.25
+  },
+  {
+   "id": "U-CLA02",
+   "autor": "Claude",
+   "tipo": "relativa",
+   "inferior": 0.85,
+   "superior": 1.15,
+   "pesada": [
+    0.75,
+    1.25
+   ]
+  },
+  {
+   "id": "U-INS02",
+   "autor": "Instinct (modelo G)",
+   "tipo": "absoluta",
+   "menos_min": 30,
+   "mais_min": 30,
+   "sem_area_min": 60,
+   "piso_inferior_min": 15
+  }
+ ],
+ "extras_min": {
+  "geladeira": {
+   "historico": 30,
+   "faixa_conselho": [
+    30,
+    60
+   ]
+  },
+  "fogao_forno": {
+   "historico": 30,
+   "faixa_conselho": [
+    30,
+    45
+   ]
+  },
+  "armarios": {
+   "historico": 45,
+   "faixa_conselho": [
+    30,
+    60
+   ]
+  },
+  "janelas": {
+   "historico": 30,
+   "faixa_conselho": [
+    20,
+    60
+   ]
+  },
+  "varanda": {
+   "historico": 20,
+   "faixa_conselho": [
+    15,
+    40
+   ]
+  },
+  "passadoria_pequena": {
+   "historico": 90,
+   "faixa_conselho": [
+    60,
+    120
+   ]
+  },
+  "passadoria_grande": {
+   "historico": 180,
+   "faixa_conselho": [
+    120,
+    180
+   ]
+  }
+ },
+ "historico_versoes": [
+  {
+   "versao": "IC03-v1.0",
+   "data": "2026-12-11",
+   "resumo": "versão original do laboratório (32 modelos)"
+  },
+  {
+   "versao": "IC03-v1.1",
+   "data": "2026-12-11",
+   "mudancas": [
+    "D02: 6 candidatos + V3 controle; demais arquivados (mantidos no arquivo para rastreabilidade)",
+    "CLA02-D: módulos fixos na premissa do autor (1 sala/1 cozinha/1 área de serviço); cenários diferentes sinalizados, sem atribuir minutos ao autor (v1.0 multiplicava pela contagem)",
+    "INS02-D/E/F: retira o bloco de ambiente ausente (regra do autor); ambiente adicional contado uma vez e sinalizado (v1.0 multiplicava)",
+    "INS02-E/F: sem área usa m = R (regra do autor, modelo G); v1.0 devolvia AUSENTE",
+    "Frequência: Claude ×1,2 avulsa sobre base recorrente (autor); GPT e Instinct neutros por regra do autor; V3 valor único histórico (v1.0 tratava GPT/Instinct como indefinidos)",
+    "Validação de entradas (erros impedem cálculo; avisos sinalizados)"
+   ]
+  }
+ ]
+}

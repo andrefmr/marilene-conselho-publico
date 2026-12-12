@@ -1,0 +1,42 @@
+Consulta: 11/12/2026, São Paulo. Trechos documentais públicos na ordem da fonte; omissões entre blocos.
+https://sentry.io/pricing/
+
+Monthly Annually
+
+- ### Developer
+
+Free
+
+Free
+
+For solo devs working on small projects
+
+---
+
+- One user
+- Error Monitoring and Tracing
+- Alerts and notifications via email
+- 10 custom dashboards
+- CLI and MCP access
+
+start trial
+- ### Team
+
+$29/mo
+
+$29/mo
+
+For teams that need more powerful debugging
+
+---
+
+- Unlimited users
+- API & third-party integrations
+
+
+## Estimate your monthly cost
+
+Each plan includes a base quota. Any usage above your quota is billed at pay-as-you-go rates. You only pay for what you use.
+
+Plan Base$26.00/mo
+

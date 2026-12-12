@@ -1,0 +1,8 @@
+item_par8;verificacao;resultado;detalhe
+dupla contagem;conservação: cobrado = repasse + reembolsos + gorjeta + receita da Marilene;ok;cobrado 210.82 × soma 210.82
+sinais;CAC maior reduz a contribuição após aquisição;ok;monotonia
+sinais;retenção maior aumenta a contribuição após aquisição;ok;monotonia
+casos extremos;subsídio de atratividade nulo com alvo zero;ok;alvo 0
+consistência entre tabelas;registro v4 contém o v3.1 sem alteração;ok;149 + 20 novos
+arredondamentos;"cálculo em Decimal; arredondamento a centavos só na gravação";ok;Decimal
+comportamentos esperados;capital de giro calculado como diferença entre prazos reais e imediatos;ok;ver b07_etapas.csv

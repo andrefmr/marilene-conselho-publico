@@ -1,0 +1,22 @@
+cenario,salas,cozinhas,areas_servico,modelo,minutos_literal_autor,minutos_variante_H-LAB_conta_ambientes,diferenca_min,sinalizacoes
+X11,1,1,0,HIST-V3,110.0,sem módulos no modelo,AUSENTE,aviso:metragem baixa para a configuração: conferir a informação | frequencia:valor_unico_historico
+X11,1,1,0,CLA02-D,192.0,168.0,-24.0,aviso:metragem baixa para a configuração: conferir a informação | fora_da_premissa:area_servico=0
+X11,1,1,0,CLA02-E,169.7,sem módulos no modelo,AUSENTE,aviso:metragem baixa para a configuração: conferir a informação
+X11,1,1,0,GPT02-E,149.2,sem módulos no modelo,AUSENTE,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X11,1,1,0,INS02-D,140.0,140.0,0.0,aviso:metragem baixa para a configuração: conferir a informação | frequencia:neutra_autor
+X11,1,1,0,INS02-E,112.4,112.4,0.0,aviso:metragem baixa para a configuração: conferir a informação | estudio:R_com_1_quarto_convencao_lab | frequencia:neutra_autor
+X11,1,1,0,INS02-F,112.4,112.4,0.0,aviso:metragem baixa para a configuração: conferir a informação | estudio:R_com_1_quarto_convencao_lab | frequencia:neutra_autor
+X17,2,1,1,HIST-V3,1035.0,sem módulos no modelo,AUSENTE,frequencia:valor_unico_historico
+X17,2,1,1,CLA02-D,426.0,468.0,42.0,fora_da_premissa:sala=2
+X17,2,1,1,CLA02-E,565.2,sem módulos no modelo,AUSENTE,
+X17,2,1,1,GPT02-E,453.0,sem módulos no modelo,AUSENTE,frequencia:neutra_autor
+X17,2,1,1,INS02-D,335.0,370.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X17,2,1,1,INS02-E,449.0,484.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X17,2,1,1,INS02-F,410.0,445.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X18,2,1,1,HIST-V3,1480.0,sem módulos no modelo,AUSENTE,frequencia:valor_unico_historico
+X18,2,1,1,CLA02-D,516.0,558.0,42.0,fora_da_premissa:sala=2
+X18,2,1,1,CLA02-E,746.4,sem módulos no modelo,AUSENTE,
+X18,2,1,1,GPT02-E,591.0,sem módulos no modelo,AUSENTE,frequencia:neutra_autor
+X18,2,1,1,INS02-D,400.0,435.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X18,2,1,1,INS02-E,586.0,621.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor
+X18,2,1,1,INS02-F,511.0,546.0,35.0,ambiente_adicional_sem_regra:sala=2 | frequencia:neutra_autor

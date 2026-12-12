@@ -1,0 +1,1177 @@
+modelo,cenario,modalidade,comparacao,minutos_v1.0,minutos_v1.1,diferenca_min,motivo
+HIST-V3,P01,convencional,base original do autor,150.0,150.0,0.0,sem mudança
+HIST-V3,P01,convencional,harmonizado avulsa,150.0,150.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P01,pesada,base original do autor,225.0,225.0,0.0,sem mudança
+HIST-V3,P01,pesada,harmonizado avulsa,225.0,225.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P01,pre_mudanca,base original do autor,225.0,225.0,0.0,sem mudança
+HIST-V3,P01,pre_mudanca,harmonizado avulsa,225.0,225.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P02,convencional,base original do autor,225.0,225.0,0.0,sem mudança
+HIST-V3,P02,convencional,harmonizado avulsa,225.0,225.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P02,pesada,base original do autor,337.5,337.5,0.0,sem mudança
+HIST-V3,P02,pesada,harmonizado avulsa,337.5,337.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P02,pre_mudanca,base original do autor,337.5,337.5,0.0,sem mudança
+HIST-V3,P02,pre_mudanca,harmonizado avulsa,337.5,337.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P03,convencional,base original do autor,370.0,370.0,0.0,sem mudança
+HIST-V3,P03,convencional,harmonizado avulsa,370.0,370.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P03,pesada,base original do autor,532.5,532.5,0.0,sem mudança
+HIST-V3,P03,pesada,harmonizado avulsa,532.5,532.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P03,pre_mudanca,base original do autor,532.5,532.5,0.0,sem mudança
+HIST-V3,P03,pre_mudanca,harmonizado avulsa,532.5,532.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P04,convencional,base original do autor,495.0,495.0,0.0,sem mudança
+HIST-V3,P04,convencional,harmonizado avulsa,495.0,495.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P04,pesada,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,P04,pesada,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P04,pre_mudanca,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,P04,pre_mudanca,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P05,convencional,base original do autor,690.0,690.0,0.0,sem mudança
+HIST-V3,P05,convencional,harmonizado avulsa,690.0,690.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P05,pesada,base original do autor,990.0,990.0,0.0,sem mudança
+HIST-V3,P05,pesada,harmonizado avulsa,990.0,990.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P05,pre_mudanca,base original do autor,990.0,990.0,0.0,sem mudança
+HIST-V3,P05,pre_mudanca,harmonizado avulsa,990.0,990.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P06,convencional,base original do autor,885.0,885.0,0.0,sem mudança
+HIST-V3,P06,convencional,harmonizado avulsa,885.0,885.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P06,pesada,base original do autor,1260.0,1260.0,0.0,sem mudança
+HIST-V3,P06,pesada,harmonizado avulsa,1260.0,1260.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P06,pre_mudanca,base original do autor,1260.0,1260.0,0.0,sem mudança
+HIST-V3,P06,pre_mudanca,harmonizado avulsa,1260.0,1260.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P07,convencional,base original do autor,1135.0,1135.0,0.0,sem mudança
+HIST-V3,P07,convencional,harmonizado avulsa,1135.0,1135.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P07,pesada,base original do autor,1635.0,1635.0,0.0,sem mudança
+HIST-V3,P07,pesada,harmonizado avulsa,1635.0,1635.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,P07,pre_mudanca,base original do autor,1635.0,1635.0,0.0,sem mudança
+HIST-V3,P07,pre_mudanca,harmonizado avulsa,1635.0,1635.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X01,convencional,base original do autor,450.0,450.0,0.0,sem mudança
+HIST-V3,X01,convencional,harmonizado avulsa,450.0,450.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X01,pesada,base original do autor,675.0,675.0,0.0,sem mudança
+HIST-V3,X01,pesada,harmonizado avulsa,675.0,675.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X01,pre_mudanca,base original do autor,675.0,675.0,0.0,sem mudança
+HIST-V3,X01,pre_mudanca,harmonizado avulsa,675.0,675.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X02,convencional,base original do autor,495.0,495.0,0.0,sem mudança
+HIST-V3,X02,convencional,harmonizado avulsa,495.0,495.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X02,pesada,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,X02,pesada,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X02,pre_mudanca,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,X02,pre_mudanca,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X03,convencional,base original do autor,495.0,495.0,0.0,sem mudança
+HIST-V3,X03,convencional,harmonizado avulsa,495.0,495.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X03,pesada,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,X03,pesada,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X03,pre_mudanca,base original do autor,720.0,720.0,0.0,sem mudança
+HIST-V3,X03,pre_mudanca,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X04,convencional,base original do autor,540.0,540.0,0.0,sem mudança
+HIST-V3,X04,convencional,harmonizado avulsa,540.0,540.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X04,pesada,base original do autor,765.0,765.0,0.0,sem mudança
+HIST-V3,X04,pesada,harmonizado avulsa,765.0,765.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X04,pre_mudanca,base original do autor,765.0,765.0,0.0,sem mudança
+HIST-V3,X04,pre_mudanca,harmonizado avulsa,765.0,765.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X05,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+HIST-V3,X05,convencional,harmonizado avulsa,295.0,295.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X05,pesada,base original do autor,420.0,420.0,0.0,sem mudança
+HIST-V3,X05,pesada,harmonizado avulsa,420.0,420.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X05,pre_mudanca,base original do autor,420.0,420.0,0.0,sem mudança
+HIST-V3,X05,pre_mudanca,harmonizado avulsa,420.0,420.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X06,convencional,base original do autor,445.0,445.0,0.0,sem mudança
+HIST-V3,X06,convencional,harmonizado avulsa,445.0,445.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X06,pesada,base original do autor,645.0,645.0,0.0,sem mudança
+HIST-V3,X06,pesada,harmonizado avulsa,645.0,645.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X06,pre_mudanca,base original do autor,645.0,645.0,0.0,sem mudança
+HIST-V3,X06,pre_mudanca,harmonizado avulsa,645.0,645.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X07,convencional,base original do autor,545.0,545.0,0.0,sem mudança
+HIST-V3,X07,convencional,harmonizado avulsa,545.0,545.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X07,pesada,base original do autor,795.0,795.0,0.0,sem mudança
+HIST-V3,X07,pesada,harmonizado avulsa,795.0,795.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X07,pre_mudanca,base original do autor,795.0,795.0,0.0,sem mudança
+HIST-V3,X07,pre_mudanca,harmonizado avulsa,795.0,795.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X08,convencional,base original do autor,395.0,395.0,0.0,sem mudança
+HIST-V3,X08,convencional,harmonizado avulsa,395.0,395.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X08,pesada,base original do autor,570.0,570.0,0.0,sem mudança
+HIST-V3,X08,pesada,harmonizado avulsa,570.0,570.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X08,pre_mudanca,base original do autor,570.0,570.0,0.0,sem mudança
+HIST-V3,X08,pre_mudanca,harmonizado avulsa,570.0,570.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X09,convencional,base original do autor,595.0,595.0,0.0,sem mudança
+HIST-V3,X09,convencional,harmonizado avulsa,595.0,595.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X09,pesada,base original do autor,870.0,870.0,0.0,sem mudança
+HIST-V3,X09,pesada,harmonizado avulsa,870.0,870.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X09,pre_mudanca,base original do autor,870.0,870.0,0.0,sem mudança
+HIST-V3,X09,pre_mudanca,harmonizado avulsa,870.0,870.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X10,convencional,base original do autor,695.0,695.0,0.0,sem mudança
+HIST-V3,X10,convencional,harmonizado avulsa,695.0,695.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X10,pesada,base original do autor,1020.0,1020.0,0.0,sem mudança
+HIST-V3,X10,pesada,harmonizado avulsa,1020.0,1020.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X10,pre_mudanca,base original do autor,1020.0,1020.0,0.0,sem mudança
+HIST-V3,X10,pre_mudanca,harmonizado avulsa,1020.0,1020.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X11,convencional,base original do autor,110.0,110.0,0.0,sem mudança
+HIST-V3,X11,convencional,harmonizado avulsa,110.0,110.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X11,pesada,base original do autor,165.0,165.0,0.0,sem mudança
+HIST-V3,X11,pesada,harmonizado avulsa,165.0,165.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X11,pre_mudanca,base original do autor,165.0,165.0,0.0,sem mudança
+HIST-V3,X11,pre_mudanca,harmonizado avulsa,165.0,165.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X12,convencional,base original do autor,175.0,175.0,0.0,sem mudança
+HIST-V3,X12,convencional,harmonizado avulsa,175.0,175.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X12,pesada,base original do autor,262.5,262.5,0.0,sem mudança
+HIST-V3,X12,pesada,harmonizado avulsa,262.5,262.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X12,pre_mudanca,base original do autor,262.5,262.5,0.0,sem mudança
+HIST-V3,X12,pre_mudanca,harmonizado avulsa,262.5,262.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X13,convencional,base original do autor,645.0,645.0,0.0,sem mudança
+HIST-V3,X13,convencional,harmonizado avulsa,645.0,645.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X13,pesada,base original do autor,945.0,945.0,0.0,sem mudança
+HIST-V3,X13,pesada,harmonizado avulsa,945.0,945.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X13,pre_mudanca,base original do autor,945.0,945.0,0.0,sem mudança
+HIST-V3,X13,pre_mudanca,harmonizado avulsa,945.0,945.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X14,convencional,base original do autor,795.0,795.0,0.0,sem mudança
+HIST-V3,X14,convencional,harmonizado avulsa,795.0,795.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X14,pesada,base original do autor,1170.0,1170.0,0.0,sem mudança
+HIST-V3,X14,pesada,harmonizado avulsa,1170.0,1170.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X14,pre_mudanca,base original do autor,1170.0,1170.0,0.0,sem mudança
+HIST-V3,X14,pre_mudanca,harmonizado avulsa,1170.0,1170.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X15,convencional,base original do autor,390.0,390.0,0.0,sem mudança
+HIST-V3,X15,convencional,harmonizado avulsa,390.0,390.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X15,pesada,base original do autor,540.0,540.0,0.0,sem mudança
+HIST-V3,X15,pesada,harmonizado avulsa,540.0,540.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X15,pre_mudanca,base original do autor,540.0,540.0,0.0,sem mudança
+HIST-V3,X15,pre_mudanca,harmonizado avulsa,540.0,540.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X16,convencional,base original do autor,465.0,465.0,0.0,sem mudança
+HIST-V3,X16,convencional,harmonizado avulsa,465.0,465.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X16,pesada,base original do autor,652.5,652.5,0.0,sem mudança
+HIST-V3,X16,pesada,harmonizado avulsa,652.5,652.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X16,pre_mudanca,base original do autor,652.5,652.5,0.0,sem mudança
+HIST-V3,X16,pre_mudanca,harmonizado avulsa,652.5,652.5,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X17,convencional,base original do autor,1035.0,1035.0,0.0,sem mudança
+HIST-V3,X17,convencional,harmonizado avulsa,1035.0,1035.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X17,pesada,base original do autor,1485.0,1485.0,0.0,sem mudança
+HIST-V3,X17,pesada,harmonizado avulsa,1485.0,1485.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X17,pre_mudanca,base original do autor,1485.0,1485.0,0.0,sem mudança
+HIST-V3,X17,pre_mudanca,harmonizado avulsa,1485.0,1485.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X18,convencional,base original do autor,1480.0,1480.0,0.0,sem mudança
+HIST-V3,X18,convencional,harmonizado avulsa,1480.0,1480.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X18,pesada,base original do autor,2130.0,2130.0,0.0,sem mudança
+HIST-V3,X18,pesada,harmonizado avulsa,2130.0,2130.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X18,pre_mudanca,base original do autor,2130.0,2130.0,0.0,sem mudança
+HIST-V3,X18,pre_mudanca,harmonizado avulsa,2130.0,2130.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X19,convencional,base original do autor,790.0,790.0,0.0,sem mudança
+HIST-V3,X19,convencional,harmonizado avulsa,790.0,790.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X19,pesada,base original do autor,1140.0,1140.0,0.0,sem mudança
+HIST-V3,X19,pesada,harmonizado avulsa,1140.0,1140.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X19,pre_mudanca,base original do autor,1140.0,1140.0,0.0,sem mudança
+HIST-V3,X19,pre_mudanca,harmonizado avulsa,1140.0,1140.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X20,convencional,base original do autor,940.0,940.0,0.0,sem mudança
+HIST-V3,X20,convencional,harmonizado avulsa,940.0,940.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X20,pesada,base original do autor,1365.0,1365.0,0.0,sem mudança
+HIST-V3,X20,pesada,harmonizado avulsa,1365.0,1365.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X20,pre_mudanca,base original do autor,1365.0,1365.0,0.0,sem mudança
+HIST-V3,X20,pre_mudanca,harmonizado avulsa,1365.0,1365.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X21,convencional,base original do autor,1285.0,1285.0,0.0,sem mudança
+HIST-V3,X21,convencional,harmonizado avulsa,1285.0,1285.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X21,pesada,base original do autor,1860.0,1860.0,0.0,sem mudança
+HIST-V3,X21,pesada,harmonizado avulsa,1860.0,1860.0,0.0,sem ajuste de frequência pelo autor
+HIST-V3,X21,pre_mudanca,base original do autor,1860.0,1860.0,0.0,sem mudança
+HIST-V3,X21,pre_mudanca,harmonizado avulsa,1860.0,1860.0,0.0,sem ajuste de frequência pelo autor
+CLA02-D,P01,convencional,base original do autor,190.0,190.0,0.0,sem mudança
+CLA02-D,P01,convencional,harmonizado avulsa,190.0,228.0,38.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P01,pesada,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,P01,pesada,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P01,pre_mudanca,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,P01,pre_mudanca,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P02,convencional,base original do autor,190.0,190.0,0.0,sem mudança
+CLA02-D,P02,convencional,harmonizado avulsa,190.0,228.0,38.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P02,pesada,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,P02,pesada,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P02,pre_mudanca,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,P02,pre_mudanca,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P03,convencional,base original do autor,235.0,235.0,0.0,sem mudança
+CLA02-D,P03,convencional,harmonizado avulsa,235.0,282.0,47.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P03,pesada,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,P03,pesada,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P03,pre_mudanca,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,P03,pre_mudanca,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P04,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+CLA02-D,P04,convencional,harmonizado avulsa,295.0,354.0,59.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P04,pesada,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,P04,pesada,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P04,pre_mudanca,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,P04,pre_mudanca,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P05,convencional,base original do autor,310.0,310.0,0.0,sem mudança
+CLA02-D,P05,convencional,harmonizado avulsa,310.0,372.0,62.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P05,pesada,base original do autor,542.5,542.5,0.0,sem mudança
+CLA02-D,P05,pesada,harmonizado avulsa,542.5,651.0,108.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P05,pre_mudanca,base original do autor,542.5,542.5,0.0,sem mudança
+CLA02-D,P05,pre_mudanca,harmonizado avulsa,542.5,651.0,108.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,P06,convencional,base original do autor,355.0,355.0,0.0,sem mudança
+CLA02-D,P06,convencional,harmonizado avulsa,355.0,426.0,71.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P06,pesada,base original do autor,621.2,621.2,0.0,sem mudança
+CLA02-D,P06,pesada,harmonizado avulsa,621.2,745.5,124.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P06,pre_mudanca,base original do autor,621.2,621.2,0.0,sem mudança
+CLA02-D,P06,pre_mudanca,harmonizado avulsa,621.2,745.5,124.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,P07,convencional,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-D,P07,convencional,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,P07,pesada,base original do autor,673.8,673.8,0.0,sem mudança
+CLA02-D,P07,pesada,harmonizado avulsa,673.8,808.5,134.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,P07,pre_mudanca,base original do autor,673.8,673.8,0.0,sem mudança
+CLA02-D,P07,pre_mudanca,harmonizado avulsa,673.8,808.5,134.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X01,convencional,base original do autor,220.0,220.0,0.0,sem mudança
+CLA02-D,X01,convencional,harmonizado avulsa,220.0,264.0,44.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X01,pesada,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-D,X01,pesada,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X01,pre_mudanca,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-D,X01,pre_mudanca,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X02,convencional,base original do autor,325.0,325.0,0.0,sem mudança
+CLA02-D,X02,convencional,harmonizado avulsa,325.0,390.0,65.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X02,pesada,base original do autor,568.8,568.8,0.0,sem mudança
+CLA02-D,X02,pesada,harmonizado avulsa,568.8,682.5,113.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X02,pre_mudanca,base original do autor,568.8,568.8,0.0,sem mudança
+CLA02-D,X02,pre_mudanca,harmonizado avulsa,568.8,682.5,113.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X03,convencional,base original do autor,265.0,265.0,0.0,sem mudança
+CLA02-D,X03,convencional,harmonizado avulsa,265.0,318.0,53.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X03,pesada,base original do autor,463.8,463.8,0.0,sem mudança
+CLA02-D,X03,pesada,harmonizado avulsa,463.8,556.5,92.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X03,pre_mudanca,base original do autor,463.8,463.8,0.0,sem mudança
+CLA02-D,X03,pre_mudanca,harmonizado avulsa,463.8,556.5,92.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X04,convencional,base original do autor,280.0,280.0,0.0,sem mudança
+CLA02-D,X04,convencional,harmonizado avulsa,280.0,336.0,56.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X04,pesada,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-D,X04,pesada,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X04,pre_mudanca,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-D,X04,pre_mudanca,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X05,convencional,base original do autor,235.0,235.0,0.0,sem mudança
+CLA02-D,X05,convencional,harmonizado avulsa,235.0,282.0,47.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X05,pesada,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X05,pesada,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X05,pre_mudanca,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X05,pre_mudanca,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X06,convencional,base original do autor,235.0,235.0,0.0,sem mudança
+CLA02-D,X06,convencional,harmonizado avulsa,235.0,282.0,47.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X06,pesada,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X06,pesada,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X06,pre_mudanca,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X06,pre_mudanca,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X07,convencional,base original do autor,235.0,235.0,0.0,sem mudança
+CLA02-D,X07,convencional,harmonizado avulsa,235.0,282.0,47.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X07,pesada,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X07,pesada,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X07,pre_mudanca,base original do autor,411.2,411.2,0.0,sem mudança
+CLA02-D,X07,pre_mudanca,harmonizado avulsa,411.2,493.5,82.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X08,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+CLA02-D,X08,convencional,harmonizado avulsa,295.0,354.0,59.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X08,pesada,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X08,pesada,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X08,pre_mudanca,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X08,pre_mudanca,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X09,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+CLA02-D,X09,convencional,harmonizado avulsa,295.0,354.0,59.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X09,pesada,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X09,pesada,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X09,pre_mudanca,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X09,pre_mudanca,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X10,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+CLA02-D,X10,convencional,harmonizado avulsa,295.0,354.0,59.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X10,pesada,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X10,pesada,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X10,pre_mudanca,base original do autor,516.2,516.2,0.0,sem mudança
+CLA02-D,X10,pre_mudanca,harmonizado avulsa,516.2,619.5,103.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X11,convencional,base original do autor,140.0,160.0,20.0,fora_da_premissa:area_servico=0
+CLA02-D,X11,convencional,harmonizado avulsa,140.0,192.0,52.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X11,pesada,base original do autor,245.0,280.0,35.0,fora_da_premissa:area_servico=0
+CLA02-D,X11,pesada,harmonizado avulsa,245.0,336.0,91.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X11,pre_mudanca,base original do autor,245.0,280.0,35.0,fora_da_premissa:area_servico=0
+CLA02-D,X11,pre_mudanca,harmonizado avulsa,245.0,336.0,91.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X12,convencional,base original do autor,190.0,190.0,0.0,sem mudança
+CLA02-D,X12,convencional,harmonizado avulsa,190.0,228.0,38.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X12,pesada,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,X12,pesada,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X12,pre_mudanca,base original do autor,332.5,332.5,0.0,sem mudança
+CLA02-D,X12,pre_mudanca,harmonizado avulsa,332.5,399.0,66.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X13,convencional,base original do autor,205.0,205.0,0.0,sem mudança
+CLA02-D,X13,convencional,harmonizado avulsa,205.0,246.0,41.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X13,pesada,base original do autor,358.8,358.8,0.0,sem mudança
+CLA02-D,X13,pesada,harmonizado avulsa,358.8,430.5,71.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X13,pre_mudanca,base original do autor,358.8,358.8,0.0,sem mudança
+CLA02-D,X13,pre_mudanca,harmonizado avulsa,358.8,430.5,71.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X14,convencional,base original do autor,265.0,265.0,0.0,sem mudança
+CLA02-D,X14,convencional,harmonizado avulsa,265.0,318.0,53.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X14,pesada,base original do autor,463.8,463.8,0.0,sem mudança
+CLA02-D,X14,pesada,harmonizado avulsa,463.8,556.5,92.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X14,pre_mudanca,base original do autor,463.8,463.8,0.0,sem mudança
+CLA02-D,X14,pre_mudanca,harmonizado avulsa,463.8,556.5,92.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X15,convencional,base original do autor,280.0,280.0,0.0,sem mudança
+CLA02-D,X15,convencional,harmonizado avulsa,280.0,336.0,56.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X15,pesada,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-D,X15,pesada,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X15,pre_mudanca,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-D,X15,pre_mudanca,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X16,convencional,base original do autor,340.0,340.0,0.0,sem mudança
+CLA02-D,X16,convencional,harmonizado avulsa,340.0,408.0,68.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X16,pesada,base original do autor,595.0,595.0,0.0,sem mudança
+CLA02-D,X16,pesada,harmonizado avulsa,595.0,714.0,119.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X16,pre_mudanca,base original do autor,595.0,595.0,0.0,sem mudança
+CLA02-D,X16,pre_mudanca,harmonizado avulsa,595.0,714.0,119.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X17,convencional,base original do autor,390.0,355.0,-35.0,fora_da_premissa:sala=2
+CLA02-D,X17,convencional,harmonizado avulsa,390.0,426.0,36.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X17,pesada,base original do autor,682.5,621.2,-61.2,fora_da_premissa:sala=2
+CLA02-D,X17,pesada,harmonizado avulsa,682.5,745.5,63.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X17,pre_mudanca,base original do autor,682.5,621.2,-61.2,fora_da_premissa:sala=2
+CLA02-D,X17,pre_mudanca,harmonizado avulsa,682.5,745.5,63.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X18,convencional,base original do autor,465.0,430.0,-35.0,fora_da_premissa:sala=2
+CLA02-D,X18,convencional,harmonizado avulsa,465.0,516.0,51.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X18,pesada,base original do autor,813.8,752.5,-61.2,fora_da_premissa:sala=2
+CLA02-D,X18,pesada,harmonizado avulsa,813.8,903.0,89.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X18,pre_mudanca,base original do autor,813.8,752.5,-61.2,fora_da_premissa:sala=2
+CLA02-D,X18,pre_mudanca,harmonizado avulsa,813.8,903.0,89.2,harmonização de frequência (coeficiente do autor)
+CLA02-D,X19,convencional,base original do autor,310.0,310.0,0.0,sem mudança
+CLA02-D,X19,convencional,harmonizado avulsa,310.0,372.0,62.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X19,pesada,base original do autor,542.5,542.5,0.0,sem mudança
+CLA02-D,X19,pesada,harmonizado avulsa,542.5,651.0,108.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X19,pre_mudanca,base original do autor,542.5,542.5,0.0,sem mudança
+CLA02-D,X19,pre_mudanca,harmonizado avulsa,542.5,651.0,108.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X20,convencional,base original do autor,370.0,370.0,0.0,sem mudança
+CLA02-D,X20,convencional,harmonizado avulsa,370.0,444.0,74.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X20,pesada,base original do autor,647.5,647.5,0.0,sem mudança
+CLA02-D,X20,pesada,harmonizado avulsa,647.5,777.0,129.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X20,pre_mudanca,base original do autor,647.5,647.5,0.0,sem mudança
+CLA02-D,X20,pre_mudanca,harmonizado avulsa,647.5,777.0,129.5,harmonização de frequência (coeficiente do autor)
+CLA02-D,X21,convencional,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-D,X21,convencional,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-D,X21,pesada,base original do autor,673.8,673.8,0.0,sem mudança
+CLA02-D,X21,pesada,harmonizado avulsa,673.8,808.5,134.8,harmonização de frequência (coeficiente do autor)
+CLA02-D,X21,pre_mudanca,base original do autor,673.8,673.8,0.0,sem mudança
+CLA02-D,X21,pre_mudanca,harmonizado avulsa,673.8,808.5,134.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,P01,convencional,base original do autor,166.0,166.0,0.0,sem mudança
+CLA02-E,P01,convencional,harmonizado avulsa,166.0,199.2,33.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,P01,pesada,base original do autor,290.5,290.5,0.0,sem mudança
+CLA02-E,P01,pesada,harmonizado avulsa,290.5,348.6,58.1,harmonização de frequência (coeficiente do autor)
+CLA02-E,P01,pre_mudanca,base original do autor,290.5,290.5,0.0,sem mudança
+CLA02-E,P01,pre_mudanca,harmonizado avulsa,290.5,348.6,58.1,harmonização de frequência (coeficiente do autor)
+CLA02-E,P02,convencional,base original do autor,184.0,184.0,0.0,sem mudança
+CLA02-E,P02,convencional,harmonizado avulsa,184.0,220.8,36.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,P02,pesada,base original do autor,322.0,322.0,0.0,sem mudança
+CLA02-E,P02,pesada,harmonizado avulsa,322.0,386.4,64.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,P02,pre_mudanca,base original do autor,322.0,322.0,0.0,sem mudança
+CLA02-E,P02,pre_mudanca,harmonizado avulsa,322.0,386.4,64.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,P03,convencional,base original do autor,238.0,238.0,0.0,sem mudança
+CLA02-E,P03,convencional,harmonizado avulsa,238.0,285.6,47.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,P03,pesada,base original do autor,416.5,416.5,0.0,sem mudança
+CLA02-E,P03,pesada,harmonizado avulsa,416.5,499.8,83.3,harmonização de frequência (coeficiente do autor)
+CLA02-E,P03,pre_mudanca,base original do autor,416.5,416.5,0.0,sem mudança
+CLA02-E,P03,pre_mudanca,harmonizado avulsa,416.5,499.8,83.3,harmonização de frequência (coeficiente do autor)
+CLA02-E,P04,convencional,base original do autor,308.0,308.0,0.0,sem mudança
+CLA02-E,P04,convencional,harmonizado avulsa,308.0,369.6,61.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,P04,pesada,base original do autor,539.0,539.0,0.0,sem mudança
+CLA02-E,P04,pesada,harmonizado avulsa,539.0,646.8,107.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,P04,pre_mudanca,base original do autor,539.0,539.0,0.0,sem mudança
+CLA02-E,P04,pre_mudanca,harmonizado avulsa,539.0,646.8,107.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,P05,convencional,base original do autor,359.0,359.0,0.0,sem mudança
+CLA02-E,P05,convencional,harmonizado avulsa,359.0,430.8,71.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,P05,pesada,base original do autor,628.2,628.2,0.0,sem mudança
+CLA02-E,P05,pesada,harmonizado avulsa,628.2,753.9,125.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,P05,pre_mudanca,base original do autor,628.2,628.2,0.0,sem mudança
+CLA02-E,P05,pre_mudanca,harmonizado avulsa,628.2,753.9,125.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,P06,convencional,base original do autor,435.0,435.0,0.0,sem mudança
+CLA02-E,P06,convencional,harmonizado avulsa,435.0,522.0,87.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,P06,pesada,base original do autor,761.2,761.2,0.0,sem mudança
+CLA02-E,P06,pesada,harmonizado avulsa,761.2,913.5,152.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,P06,pre_mudanca,base original do autor,761.2,761.2,0.0,sem mudança
+CLA02-E,P06,pre_mudanca,harmonizado avulsa,761.2,913.5,152.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,P07,convencional,base original do autor,510.0,510.0,0.0,sem mudança
+CLA02-E,P07,convencional,harmonizado avulsa,510.0,612.0,102.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,P07,pesada,base original do autor,892.5,892.5,0.0,sem mudança
+CLA02-E,P07,pesada,harmonizado avulsa,892.5,1071.0,178.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,P07,pre_mudanca,base original do autor,892.5,892.5,0.0,sem mudança
+CLA02-E,P07,pre_mudanca,harmonizado avulsa,892.5,1071.0,178.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X01,convencional,base original do autor,253.0,253.0,0.0,sem mudança
+CLA02-E,X01,convencional,harmonizado avulsa,253.0,303.6,50.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X01,pesada,base original do autor,442.8,442.8,0.0,sem mudança
+CLA02-E,X01,pesada,harmonizado avulsa,442.8,531.3,88.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X01,pre_mudanca,base original do autor,442.8,442.8,0.0,sem mudança
+CLA02-E,X01,pre_mudanca,harmonizado avulsa,442.8,531.3,88.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X02,convencional,base original do autor,323.0,323.0,0.0,sem mudança
+CLA02-E,X02,convencional,harmonizado avulsa,323.0,387.6,64.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X02,pesada,base original do autor,565.2,565.2,0.0,sem mudança
+CLA02-E,X02,pesada,harmonizado avulsa,565.2,678.3,113.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X02,pre_mudanca,base original do autor,565.2,565.2,0.0,sem mudança
+CLA02-E,X02,pre_mudanca,harmonizado avulsa,565.2,678.3,113.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X03,convencional,base original do autor,283.0,283.0,0.0,sem mudança
+CLA02-E,X03,convencional,harmonizado avulsa,283.0,339.6,56.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X03,pesada,base original do autor,495.2,495.2,0.0,sem mudança
+CLA02-E,X03,pesada,harmonizado avulsa,495.2,594.3,99.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X03,pre_mudanca,base original do autor,495.2,495.2,0.0,sem mudança
+CLA02-E,X03,pre_mudanca,harmonizado avulsa,495.2,594.3,99.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X04,convencional,base original do autor,308.0,308.0,0.0,sem mudança
+CLA02-E,X04,convencional,harmonizado avulsa,308.0,369.6,61.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X04,pesada,base original do autor,539.0,539.0,0.0,sem mudança
+CLA02-E,X04,pesada,harmonizado avulsa,539.0,646.8,107.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X04,pre_mudanca,base original do autor,539.0,539.0,0.0,sem mudança
+CLA02-E,X04,pre_mudanca,harmonizado avulsa,539.0,646.8,107.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X05,convencional,base original do autor,220.0,220.0,0.0,sem mudança
+CLA02-E,X05,convencional,harmonizado avulsa,220.0,264.0,44.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X05,pesada,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-E,X05,pesada,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X05,pre_mudanca,base original do autor,385.0,385.0,0.0,sem mudança
+CLA02-E,X05,pre_mudanca,harmonizado avulsa,385.0,462.0,77.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X06,convencional,base original do autor,256.0,256.0,0.0,sem mudança
+CLA02-E,X06,convencional,harmonizado avulsa,256.0,307.2,51.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X06,pesada,base original do autor,448.0,448.0,0.0,sem mudança
+CLA02-E,X06,pesada,harmonizado avulsa,448.0,537.6,89.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X06,pre_mudanca,base original do autor,448.0,448.0,0.0,sem mudança
+CLA02-E,X06,pre_mudanca,harmonizado avulsa,448.0,537.6,89.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X07,convencional,base original do autor,280.0,280.0,0.0,sem mudança
+CLA02-E,X07,convencional,harmonizado avulsa,280.0,336.0,56.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X07,pesada,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-E,X07,pesada,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X07,pre_mudanca,base original do autor,490.0,490.0,0.0,sem mudança
+CLA02-E,X07,pre_mudanca,harmonizado avulsa,490.0,588.0,98.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X08,convencional,base original do autor,284.0,284.0,0.0,sem mudança
+CLA02-E,X08,convencional,harmonizado avulsa,284.0,340.8,56.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X08,pesada,base original do autor,497.0,497.0,0.0,sem mudança
+CLA02-E,X08,pesada,harmonizado avulsa,497.0,596.4,99.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X08,pre_mudanca,base original do autor,497.0,497.0,0.0,sem mudança
+CLA02-E,X08,pre_mudanca,harmonizado avulsa,497.0,596.4,99.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X09,convencional,base original do autor,332.0,332.0,0.0,sem mudança
+CLA02-E,X09,convencional,harmonizado avulsa,332.0,398.4,66.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X09,pesada,base original do autor,581.0,581.0,0.0,sem mudança
+CLA02-E,X09,pesada,harmonizado avulsa,581.0,697.2,116.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X09,pre_mudanca,base original do autor,581.0,581.0,0.0,sem mudança
+CLA02-E,X09,pre_mudanca,harmonizado avulsa,581.0,697.2,116.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X10,convencional,base original do autor,356.0,356.0,0.0,sem mudança
+CLA02-E,X10,convencional,harmonizado avulsa,356.0,427.2,71.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X10,pesada,base original do autor,623.0,623.0,0.0,sem mudança
+CLA02-E,X10,pesada,harmonizado avulsa,623.0,747.6,124.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X10,pre_mudanca,base original do autor,623.0,623.0,0.0,sem mudança
+CLA02-E,X10,pre_mudanca,harmonizado avulsa,623.0,747.6,124.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X11,convencional,base original do autor,141.4,141.4,0.0,sem mudança
+CLA02-E,X11,convencional,harmonizado avulsa,141.4,169.7,28.3,harmonização de frequência (coeficiente do autor)
+CLA02-E,X11,pesada,base original do autor,247.4,247.4,0.0,sem mudança
+CLA02-E,X11,pesada,harmonizado avulsa,247.4,296.9,49.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X11,pre_mudanca,base original do autor,247.4,247.4,0.0,sem mudança
+CLA02-E,X11,pre_mudanca,harmonizado avulsa,247.4,296.9,49.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X12,convencional,base original do autor,172.0,172.0,0.0,sem mudança
+CLA02-E,X12,convencional,harmonizado avulsa,172.0,206.4,34.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X12,pesada,base original do autor,301.0,301.0,0.0,sem mudança
+CLA02-E,X12,pesada,harmonizado avulsa,301.0,361.2,60.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X12,pre_mudanca,base original do autor,301.0,301.0,0.0,sem mudança
+CLA02-E,X12,pre_mudanca,harmonizado avulsa,301.0,361.2,60.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X13,convencional,base original do autor,289.0,289.0,0.0,sem mudança
+CLA02-E,X13,convencional,harmonizado avulsa,289.0,346.8,57.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X13,pesada,base original do autor,505.8,505.8,0.0,sem mudança
+CLA02-E,X13,pesada,harmonizado avulsa,505.8,606.9,101.1,harmonização de frequência (coeficiente do autor)
+CLA02-E,X13,pre_mudanca,base original do autor,505.8,505.8,0.0,sem mudança
+CLA02-E,X13,pre_mudanca,harmonizado avulsa,505.8,606.9,101.1,harmonização de frequência (coeficiente do autor)
+CLA02-E,X14,convencional,base original do autor,365.0,365.0,0.0,sem mudança
+CLA02-E,X14,convencional,harmonizado avulsa,365.0,438.0,73.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X14,pesada,base original do autor,638.8,638.8,0.0,sem mudança
+CLA02-E,X14,pesada,harmonizado avulsa,638.8,766.5,127.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X14,pre_mudanca,base original do autor,638.8,638.8,0.0,sem mudança
+CLA02-E,X14,pre_mudanca,harmonizado avulsa,638.8,766.5,127.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X15,convencional,base original do autor,272.0,272.0,0.0,sem mudança
+CLA02-E,X15,convencional,harmonizado avulsa,272.0,326.4,54.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X15,pesada,base original do autor,476.0,476.0,0.0,sem mudança
+CLA02-E,X15,pesada,harmonizado avulsa,476.0,571.2,95.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X15,pre_mudanca,base original do autor,476.0,476.0,0.0,sem mudança
+CLA02-E,X15,pre_mudanca,harmonizado avulsa,476.0,571.2,95.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X16,convencional,base original do autor,330.0,330.0,0.0,sem mudança
+CLA02-E,X16,convencional,harmonizado avulsa,330.0,396.0,66.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X16,pesada,base original do autor,577.5,577.5,0.0,sem mudança
+CLA02-E,X16,pesada,harmonizado avulsa,577.5,693.0,115.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X16,pre_mudanca,base original do autor,577.5,577.5,0.0,sem mudança
+CLA02-E,X16,pre_mudanca,harmonizado avulsa,577.5,693.0,115.5,harmonização de frequência (coeficiente do autor)
+CLA02-E,X17,convencional,base original do autor,471.0,471.0,0.0,sem mudança
+CLA02-E,X17,convencional,harmonizado avulsa,471.0,565.2,94.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X17,pesada,base original do autor,824.2,824.2,0.0,sem mudança
+CLA02-E,X17,pesada,harmonizado avulsa,824.2,989.1,164.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X17,pre_mudanca,base original do autor,824.2,824.2,0.0,sem mudança
+CLA02-E,X17,pre_mudanca,harmonizado avulsa,824.2,989.1,164.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X18,convencional,base original do autor,622.0,622.0,0.0,sem mudança
+CLA02-E,X18,convencional,harmonizado avulsa,622.0,746.4,124.4,harmonização de frequência (coeficiente do autor)
+CLA02-E,X18,pesada,base original do autor,1088.5,1088.5,0.0,sem mudança
+CLA02-E,X18,pesada,harmonizado avulsa,1088.5,1306.2,217.7,harmonização de frequência (coeficiente do autor)
+CLA02-E,X18,pre_mudanca,base original do autor,1088.5,1088.5,0.0,sem mudança
+CLA02-E,X18,pre_mudanca,harmonizado avulsa,1088.5,1306.2,217.7,harmonização de frequência (coeficiente do autor)
+CLA02-E,X19,convencional,base original do autor,383.0,383.0,0.0,sem mudança
+CLA02-E,X19,convencional,harmonizado avulsa,383.0,459.6,76.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X19,pesada,base original do autor,670.2,670.2,0.0,sem mudança
+CLA02-E,X19,pesada,harmonizado avulsa,670.2,804.3,134.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X19,pre_mudanca,base original do autor,670.2,670.2,0.0,sem mudança
+CLA02-E,X19,pre_mudanca,harmonizado avulsa,670.2,804.3,134.0,harmonização de frequência (coeficiente do autor)
+CLA02-E,X20,convencional,base original do autor,459.0,459.0,0.0,sem mudança
+CLA02-E,X20,convencional,harmonizado avulsa,459.0,550.8,91.8,harmonização de frequência (coeficiente do autor)
+CLA02-E,X20,pesada,base original do autor,803.2,803.2,0.0,sem mudança
+CLA02-E,X20,pesada,harmonizado avulsa,803.2,963.9,160.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X20,pre_mudanca,base original do autor,803.2,803.2,0.0,sem mudança
+CLA02-E,X20,pre_mudanca,harmonizado avulsa,803.2,963.9,160.6,harmonização de frequência (coeficiente do autor)
+CLA02-E,X21,convencional,base original do autor,546.0,546.0,0.0,sem mudança
+CLA02-E,X21,convencional,harmonizado avulsa,546.0,655.2,109.2,harmonização de frequência (coeficiente do autor)
+CLA02-E,X21,pesada,base original do autor,955.5,955.5,0.0,sem mudança
+CLA02-E,X21,pesada,harmonizado avulsa,955.5,1146.6,191.1,harmonização de frequência (coeficiente do autor)
+CLA02-E,X21,pre_mudanca,base original do autor,955.5,955.5,0.0,sem mudança
+CLA02-E,X21,pre_mudanca,harmonizado avulsa,955.5,1146.6,191.1,harmonização de frequência (coeficiente do autor)
+GPT02-E,P01,convencional,base original do autor,173.0,173.0,0.0,sem mudança
+GPT02-E,P01,convencional,harmonizado avulsa,173.0,173.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P01,pesada,base original do autor,247.7,247.7,0.0,sem mudança
+GPT02-E,P01,pesada,harmonizado avulsa,247.7,247.7,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P01,pre_mudanca,base original do autor,237.0,237.0,0.0,sem mudança
+GPT02-E,P01,pre_mudanca,harmonizado avulsa,237.0,237.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P02,convencional,base original do autor,189.5,189.5,0.0,sem mudança
+GPT02-E,P02,convencional,harmonizado avulsa,189.5,189.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P02,pesada,base original do autor,270.8,270.8,0.0,sem mudança
+GPT02-E,P02,pesada,harmonizado avulsa,270.8,270.8,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P02,pre_mudanca,base original do autor,261.8,261.8,0.0,sem mudança
+GPT02-E,P02,pre_mudanca,harmonizado avulsa,261.8,261.8,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P03,convencional,base original do autor,241.5,241.5,0.0,sem mudança
+GPT02-E,P03,convencional,harmonizado avulsa,241.5,241.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P03,pesada,base original do autor,342.1,342.1,0.0,sem mudança
+GPT02-E,P03,pesada,harmonizado avulsa,342.1,342.1,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P03,pre_mudanca,base original do autor,324.8,324.8,0.0,sem mudança
+GPT02-E,P03,pre_mudanca,harmonizado avulsa,324.8,324.8,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P04,convencional,base original do autor,304.0,304.0,0.0,sem mudança
+GPT02-E,P04,convencional,harmonizado avulsa,304.0,304.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P04,pesada,base original do autor,435.1,435.1,0.0,sem mudança
+GPT02-E,P04,pesada,harmonizado avulsa,435.1,435.1,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P04,pre_mudanca,base original do autor,406.5,406.5,0.0,sem mudança
+GPT02-E,P04,pre_mudanca,harmonizado avulsa,406.5,406.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P05,convencional,base original do autor,352.0,352.0,0.0,sem mudança
+GPT02-E,P05,convencional,harmonizado avulsa,352.0,352.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P05,pesada,base original do autor,502.3,502.3,0.0,sem mudança
+GPT02-E,P05,pesada,harmonizado avulsa,502.3,502.3,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P05,pre_mudanca,base original do autor,477.0,477.0,0.0,sem mudança
+GPT02-E,P05,pre_mudanca,harmonizado avulsa,477.0,477.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P06,convencional,base original do autor,420.0,420.0,0.0,sem mudança
+GPT02-E,P06,convencional,harmonizado avulsa,420.0,420.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P06,pesada,base original do autor,604.5,604.5,0.0,sem mudança
+GPT02-E,P06,pesada,harmonizado avulsa,604.5,604.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P06,pre_mudanca,base original do autor,579.0,579.0,0.0,sem mudança
+GPT02-E,P06,pre_mudanca,harmonizado avulsa,579.0,579.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P07,convencional,base original do autor,490.0,490.0,0.0,sem mudança
+GPT02-E,P07,convencional,harmonizado avulsa,490.0,490.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P07,pesada,base original do autor,701.0,701.0,0.0,sem mudança
+GPT02-E,P07,pesada,harmonizado avulsa,701.0,701.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,P07,pre_mudanca,base original do autor,670.5,670.5,0.0,sem mudança
+GPT02-E,P07,pre_mudanca,harmonizado avulsa,670.5,670.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X01,convencional,base original do autor,254.0,254.0,0.0,sem mudança
+GPT02-E,X01,convencional,harmonizado avulsa,254.0,254.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X01,pesada,base original do autor,359.6,359.6,0.0,sem mudança
+GPT02-E,X01,pesada,harmonizado avulsa,359.6,359.6,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X01,pre_mudanca,base original do autor,345.0,345.0,0.0,sem mudança
+GPT02-E,X01,pre_mudanca,harmonizado avulsa,345.0,345.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X02,convencional,base original do autor,319.0,319.0,0.0,sem mudança
+GPT02-E,X02,convencional,harmonizado avulsa,319.0,319.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X02,pesada,base original do autor,454.6,454.6,0.0,sem mudança
+GPT02-E,X02,pesada,harmonizado avulsa,454.6,454.6,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X02,pre_mudanca,base original do autor,415.5,415.5,0.0,sem mudança
+GPT02-E,X02,pre_mudanca,harmonizado avulsa,415.5,415.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X03,convencional,base original do autor,284.0,284.0,0.0,sem mudança
+GPT02-E,X03,convencional,harmonizado avulsa,284.0,284.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X03,pesada,base original do autor,400.1,400.1,0.0,sem mudança
+GPT02-E,X03,pesada,harmonizado avulsa,400.1,400.1,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X03,pre_mudanca,base original do autor,375.0,375.0,0.0,sem mudança
+GPT02-E,X03,pre_mudanca,harmonizado avulsa,375.0,375.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X04,convencional,base original do autor,304.0,304.0,0.0,sem mudança
+GPT02-E,X04,convencional,harmonizado avulsa,304.0,304.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X04,pesada,base original do autor,436.6,436.6,0.0,sem mudança
+GPT02-E,X04,pesada,harmonizado avulsa,436.6,436.6,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X04,pre_mudanca,base original do autor,418.5,418.5,0.0,sem mudança
+GPT02-E,X04,pre_mudanca,harmonizado avulsa,418.5,418.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X05,convencional,base original do autor,225.0,225.0,0.0,sem mudança
+GPT02-E,X05,convencional,harmonizado avulsa,225.0,225.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X05,pesada,base original do autor,319.0,319.0,0.0,sem mudança
+GPT02-E,X05,pesada,harmonizado avulsa,319.0,319.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X05,pre_mudanca,base original do autor,300.0,300.0,0.0,sem mudança
+GPT02-E,X05,pre_mudanca,harmonizado avulsa,300.0,300.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X06,convencional,base original do autor,258.0,258.0,0.0,sem mudança
+GPT02-E,X06,convencional,harmonizado avulsa,258.0,258.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X06,pesada,base original do autor,365.2,365.2,0.0,sem mudança
+GPT02-E,X06,pesada,harmonizado avulsa,365.2,365.2,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X06,pre_mudanca,base original do autor,349.5,349.5,0.0,sem mudança
+GPT02-E,X06,pre_mudanca,harmonizado avulsa,349.5,349.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X07,convencional,base original do autor,280.0,280.0,0.0,sem mudança
+GPT02-E,X07,convencional,harmonizado avulsa,280.0,280.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X07,pesada,base original do autor,396.0,396.0,0.0,sem mudança
+GPT02-E,X07,pesada,harmonizado avulsa,396.0,396.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X07,pre_mudanca,base original do autor,382.5,382.5,0.0,sem mudança
+GPT02-E,X07,pre_mudanca,harmonizado avulsa,382.5,382.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X08,convencional,base original do autor,282.0,282.0,0.0,sem mudança
+GPT02-E,X08,convencional,harmonizado avulsa,282.0,282.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X08,pesada,base original do autor,404.3,404.3,0.0,sem mudança
+GPT02-E,X08,pesada,harmonizado avulsa,404.3,404.3,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X08,pre_mudanca,base original do autor,373.5,373.5,0.0,sem mudança
+GPT02-E,X08,pre_mudanca,harmonizado avulsa,373.5,373.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X09,convencional,base original do autor,326.0,326.0,0.0,sem mudança
+GPT02-E,X09,convencional,harmonizado avulsa,326.0,326.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X09,pesada,base original do autor,465.9,465.9,0.0,sem mudança
+GPT02-E,X09,pesada,harmonizado avulsa,465.9,465.9,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X09,pre_mudanca,base original do autor,439.5,439.5,0.0,sem mudança
+GPT02-E,X09,pre_mudanca,harmonizado avulsa,439.5,439.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X10,convencional,base original do autor,348.0,348.0,0.0,sem mudança
+GPT02-E,X10,convencional,harmonizado avulsa,348.0,348.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X10,pesada,base original do autor,496.7,496.7,0.0,sem mudança
+GPT02-E,X10,pesada,harmonizado avulsa,496.7,496.7,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X10,pre_mudanca,base original do autor,472.5,472.5,0.0,sem mudança
+GPT02-E,X10,pre_mudanca,harmonizado avulsa,472.5,472.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X11,convencional,base original do autor,149.2,149.2,0.0,sem mudança
+GPT02-E,X11,convencional,harmonizado avulsa,149.2,149.2,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X11,pesada,base original do autor,215.9,215.9,0.0,sem mudança
+GPT02-E,X11,pesada,harmonizado avulsa,215.9,215.9,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X11,pre_mudanca,base original do autor,214.8,214.8,0.0,sem mudança
+GPT02-E,X11,pre_mudanca,harmonizado avulsa,214.8,214.8,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X12,convencional,base original do autor,178.5,178.5,0.0,sem mudança
+GPT02-E,X12,convencional,harmonizado avulsa,178.5,178.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X12,pesada,base original do autor,255.4,255.4,0.0,sem mudança
+GPT02-E,X12,pesada,harmonizado avulsa,255.4,255.4,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X12,pre_mudanca,base original do autor,245.2,245.2,0.0,sem mudança
+GPT02-E,X12,pre_mudanca,harmonizado avulsa,245.2,245.2,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X13,convencional,base original do autor,287.0,287.0,0.0,sem mudança
+GPT02-E,X13,convencional,harmonizado avulsa,287.0,287.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X13,pesada,base original do autor,407.3,407.3,0.0,sem mudança
+GPT02-E,X13,pesada,harmonizado avulsa,407.3,407.3,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X13,pre_mudanca,base original do autor,406.5,406.5,0.0,sem mudança
+GPT02-E,X13,pre_mudanca,harmonizado avulsa,406.5,406.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X14,convencional,base original do autor,355.0,355.0,0.0,sem mudança
+GPT02-E,X14,convencional,harmonizado avulsa,355.0,355.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X14,pesada,base original do autor,508.0,508.0,0.0,sem mudança
+GPT02-E,X14,pesada,harmonizado avulsa,508.0,508.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X14,pre_mudanca,base original do autor,496.5,496.5,0.0,sem mudança
+GPT02-E,X14,pre_mudanca,harmonizado avulsa,496.5,496.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X15,convencional,base original do autor,271.0,271.0,0.0,sem mudança
+GPT02-E,X15,convencional,harmonizado avulsa,271.0,271.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X15,pesada,base original do autor,390.4,390.4,0.0,sem mudança
+GPT02-E,X15,pesada,harmonizado avulsa,390.4,390.4,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X15,pre_mudanca,base original do autor,369.0,369.0,0.0,sem mudança
+GPT02-E,X15,pre_mudanca,harmonizado avulsa,369.0,369.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X16,convencional,base original do autor,322.5,322.5,0.0,sem mudança
+GPT02-E,X16,convencional,harmonizado avulsa,322.5,322.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X16,pesada,base original do autor,468.0,468.0,0.0,sem mudança
+GPT02-E,X16,pesada,harmonizado avulsa,468.0,468.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X16,pre_mudanca,base original do autor,434.2,434.2,0.0,sem mudança
+GPT02-E,X16,pre_mudanca,harmonizado avulsa,434.2,434.2,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X17,convencional,base original do autor,453.0,453.0,0.0,sem mudança
+GPT02-E,X17,convencional,harmonizado avulsa,453.0,453.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X17,pesada,base original do autor,650.7,650.7,0.0,sem mudança
+GPT02-E,X17,pesada,harmonizado avulsa,650.7,650.7,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X17,pre_mudanca,base original do autor,628.5,628.5,0.0,sem mudança
+GPT02-E,X17,pre_mudanca,harmonizado avulsa,628.5,628.5,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X18,convencional,base original do autor,591.0,591.0,0.0,sem mudança
+GPT02-E,X18,convencional,harmonizado avulsa,591.0,591.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X18,pesada,base original do autor,849.4,849.4,0.0,sem mudança
+GPT02-E,X18,pesada,harmonizado avulsa,849.4,849.4,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X18,pre_mudanca,base original do autor,822.0,822.0,0.0,sem mudança
+GPT02-E,X18,pre_mudanca,harmonizado avulsa,822.0,822.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X19,convencional,base original do autor,374.0,374.0,0.0,sem mudança
+GPT02-E,X19,convencional,harmonizado avulsa,374.0,374.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X19,pesada,base original do autor,533.1,533.1,0.0,sem mudança
+GPT02-E,X19,pesada,harmonizado avulsa,533.1,533.1,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X19,pre_mudanca,base original do autor,510.0,510.0,0.0,sem mudança
+GPT02-E,X19,pre_mudanca,harmonizado avulsa,510.0,510.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X20,convencional,base original do autor,442.0,442.0,0.0,sem mudança
+GPT02-E,X20,convencional,harmonizado avulsa,442.0,442.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X20,pesada,base original do autor,633.8,633.8,0.0,sem mudança
+GPT02-E,X20,pesada,harmonizado avulsa,633.8,633.8,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X20,pre_mudanca,base original do autor,600.0,600.0,0.0,sem mudança
+GPT02-E,X20,pre_mudanca,harmonizado avulsa,600.0,600.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X21,convencional,base original do autor,523.0,523.0,0.0,sem mudança
+GPT02-E,X21,convencional,harmonizado avulsa,523.0,523.0,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X21,pesada,base original do autor,747.2,747.2,0.0,sem mudança
+GPT02-E,X21,pesada,harmonizado avulsa,747.2,747.2,0.0,sem ajuste de frequência pelo autor
+GPT02-E,X21,pre_mudanca,base original do autor,720.0,720.0,0.0,sem mudança
+GPT02-E,X21,pre_mudanca,harmonizado avulsa,720.0,720.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P01,convencional,base original do autor,185.0,185.0,0.0,sem mudança
+INS02-D,P01,convencional,harmonizado avulsa,185.0,185.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P02,convencional,base original do autor,185.0,185.0,0.0,sem mudança
+INS02-D,P02,convencional,harmonizado avulsa,185.0,185.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P03,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-D,P03,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P04,convencional,base original do autor,275.0,275.0,0.0,sem mudança
+INS02-D,P04,convencional,harmonizado avulsa,275.0,275.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P05,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+INS02-D,P05,convencional,harmonizado avulsa,295.0,295.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P06,convencional,base original do autor,335.0,335.0,0.0,sem mudança
+INS02-D,P06,convencional,harmonizado avulsa,335.0,335.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P07,convencional,base original do autor,360.0,360.0,0.0,sem mudança
+INS02-D,P07,convencional,harmonizado avulsa,360.0,360.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,P07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,P07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,P07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X01,convencional,base original do autor,210.0,210.0,0.0,sem mudança
+INS02-D,X01,convencional,harmonizado avulsa,210.0,210.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X02,convencional,base original do autor,300.0,300.0,0.0,sem mudança
+INS02-D,X02,convencional,harmonizado avulsa,300.0,300.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X03,convencional,base original do autor,255.0,255.0,0.0,sem mudança
+INS02-D,X03,convencional,harmonizado avulsa,255.0,255.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X04,convencional,base original do autor,270.0,270.0,0.0,sem mudança
+INS02-D,X04,convencional,harmonizado avulsa,270.0,270.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X05,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-D,X05,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X06,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-D,X06,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X07,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-D,X07,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X08,convencional,base original do autor,275.0,275.0,0.0,sem mudança
+INS02-D,X08,convencional,harmonizado avulsa,275.0,275.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X08,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X08,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X08,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X08,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X09,convencional,base original do autor,275.0,275.0,0.0,sem mudança
+INS02-D,X09,convencional,harmonizado avulsa,275.0,275.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X09,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X09,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X09,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X09,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X10,convencional,base original do autor,275.0,275.0,0.0,sem mudança
+INS02-D,X10,convencional,harmonizado avulsa,275.0,275.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X10,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X10,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X10,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X10,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X11,convencional,base original do autor,140.0,140.0,0.0,sem mudança
+INS02-D,X11,convencional,harmonizado avulsa,140.0,140.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X11,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X11,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X11,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X11,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X12,convencional,base original do autor,185.0,185.0,0.0,sem mudança
+INS02-D,X12,convencional,harmonizado avulsa,185.0,185.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X12,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X12,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X12,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X12,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X13,convencional,base original do autor,205.0,205.0,0.0,sem mudança
+INS02-D,X13,convencional,harmonizado avulsa,205.0,205.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X13,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X13,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X13,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X13,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X14,convencional,base original do autor,250.0,250.0,0.0,sem mudança
+INS02-D,X14,convencional,harmonizado avulsa,250.0,250.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X14,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X14,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X14,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X14,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X15,convencional,base original do autor,270.0,270.0,0.0,sem mudança
+INS02-D,X15,convencional,harmonizado avulsa,270.0,270.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X15,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X15,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X15,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X15,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X16,convencional,base original do autor,315.0,315.0,0.0,sem mudança
+INS02-D,X16,convencional,harmonizado avulsa,315.0,315.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X16,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X16,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X16,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X16,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X17,convencional,base original do autor,370.0,335.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-D,X17,convencional,harmonizado avulsa,370.0,335.0,-35.0,sem ajuste de frequência pelo autor
+INS02-D,X17,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X17,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X17,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X17,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X18,convencional,base original do autor,435.0,400.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-D,X18,convencional,harmonizado avulsa,435.0,400.0,-35.0,sem ajuste de frequência pelo autor
+INS02-D,X18,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X18,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X18,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X18,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X19,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+INS02-D,X19,convencional,harmonizado avulsa,295.0,295.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X19,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X19,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X19,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X19,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X20,convencional,base original do autor,340.0,340.0,0.0,sem mudança
+INS02-D,X20,convencional,harmonizado avulsa,340.0,340.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X20,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X20,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X20,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X20,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X21,convencional,base original do autor,360.0,360.0,0.0,sem mudança
+INS02-D,X21,convencional,harmonizado avulsa,360.0,360.0,0.0,sem ajuste de frequência pelo autor
+INS02-D,X21,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X21,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-D,X21,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-D,X21,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P01,convencional,base original do autor,167.0,167.0,0.0,sem mudança
+INS02-E,P01,convencional,harmonizado avulsa,167.0,167.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P02,convencional,base original do autor,185.0,185.0,0.0,sem mudança
+INS02-E,P02,convencional,harmonizado avulsa,185.0,185.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P03,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-E,P03,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P04,convencional,base original do autor,281.0,281.0,0.0,sem mudança
+INS02-E,P04,convencional,harmonizado avulsa,281.0,281.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P05,convencional,base original do autor,337.0,337.0,0.0,sem mudança
+INS02-E,P05,convencional,harmonizado avulsa,337.0,337.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P06,convencional,base original do autor,413.0,413.0,0.0,sem mudança
+INS02-E,P06,convencional,harmonizado avulsa,413.0,413.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P07,convencional,base original do autor,474.0,474.0,0.0,sem mudança
+INS02-E,P07,convencional,harmonizado avulsa,474.0,474.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,P07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,P07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,P07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X01,convencional,base original do autor,240.0,240.0,0.0,sem mudança
+INS02-E,X01,convencional,harmonizado avulsa,240.0,240.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X02,convencional,base original do autor,282.0,282.0,0.0,sem mudança
+INS02-E,X02,convencional,harmonizado avulsa,282.0,282.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X03,convencional,base original do autor,261.0,261.0,0.0,sem mudança
+INS02-E,X03,convencional,harmonizado avulsa,261.0,261.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X04,convencional,base original do autor,300.0,300.0,0.0,sem mudança
+INS02-E,X04,convencional,harmonizado avulsa,300.0,300.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X05,convencional,base original do autor,212.0,212.0,0.0,sem mudança
+INS02-E,X05,convencional,harmonizado avulsa,212.0,212.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X06,convencional,base original do autor,248.0,248.0,0.0,sem mudança
+INS02-E,X06,convencional,harmonizado avulsa,248.0,248.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X07,convencional,base original do autor,272.0,272.0,0.0,sem mudança
+INS02-E,X07,convencional,harmonizado avulsa,272.0,272.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X08,convencional,base original do autor,257.0,257.0,0.0,sem mudança
+INS02-E,X08,convencional,harmonizado avulsa,257.0,257.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X08,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X08,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X08,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X08,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X09,convencional,base original do autor,305.0,305.0,0.0,sem mudança
+INS02-E,X09,convencional,harmonizado avulsa,305.0,305.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X09,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X09,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X09,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X09,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X10,convencional,base original do autor,329.0,329.0,0.0,sem mudança
+INS02-E,X10,convencional,harmonizado avulsa,329.0,329.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X10,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X10,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X10,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X10,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X11,convencional,base original do autor,112.4,112.4,0.0,sem mudança
+INS02-E,X11,convencional,harmonizado avulsa,112.4,112.4,0.0,sem ajuste de frequência pelo autor
+INS02-E,X11,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X11,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X11,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X11,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X12,convencional,base original do autor,173.0,173.0,0.0,sem mudança
+INS02-E,X12,convencional,harmonizado avulsa,173.0,173.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X12,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X12,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X12,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X12,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X13,convencional,base original do autor,295.0,295.0,0.0,sem mudança
+INS02-E,X13,convencional,harmonizado avulsa,295.0,295.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X13,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X13,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X13,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X13,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X14,convencional,base original do autor,352.0,352.0,0.0,sem mudança
+INS02-E,X14,convencional,harmonizado avulsa,352.0,352.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X14,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X14,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X14,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X14,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X15,convencional,base original do autor,264.0,264.0,0.0,sem mudança
+INS02-E,X15,convencional,harmonizado avulsa,264.0,264.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X15,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X15,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X15,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X15,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X16,convencional,base original do autor,303.0,303.0,0.0,sem mudança
+INS02-E,X16,convencional,harmonizado avulsa,303.0,303.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X16,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X16,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X16,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X16,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X17,convencional,base original do autor,484.0,449.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-E,X17,convencional,harmonizado avulsa,484.0,449.0,-35.0,sem ajuste de frequência pelo autor
+INS02-E,X17,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X17,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X17,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X17,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X18,convencional,base original do autor,621.0,586.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-E,X18,convencional,harmonizado avulsa,621.0,586.0,-35.0,sem ajuste de frequência pelo autor
+INS02-E,X18,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X18,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X18,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X18,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X19,convencional,base original do autor,361.0,361.0,0.0,sem mudança
+INS02-E,X19,convencional,harmonizado avulsa,361.0,361.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X19,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X19,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X19,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X19,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X20,convencional,base original do autor,418.0,418.0,0.0,sem mudança
+INS02-E,X20,convencional,harmonizado avulsa,418.0,418.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X20,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X20,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X20,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X20,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X21,convencional,base original do autor,510.0,510.0,0.0,sem mudança
+INS02-E,X21,convencional,harmonizado avulsa,510.0,510.0,0.0,sem ajuste de frequência pelo autor
+INS02-E,X21,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X21,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-E,X21,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-E,X21,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P01,convencional,base original do autor,167.0,167.0,0.0,sem mudança
+INS02-F,P01,convencional,harmonizado avulsa,167.0,167.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P02,convencional,base original do autor,185.0,185.0,0.0,sem mudança
+INS02-F,P02,convencional,harmonizado avulsa,185.0,185.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P03,convencional,base original do autor,230.0,230.0,0.0,sem mudança
+INS02-F,P03,convencional,harmonizado avulsa,230.0,230.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P04,convencional,base original do autor,281.0,281.0,0.0,sem mudança
+INS02-F,P04,convencional,harmonizado avulsa,281.0,281.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P05,convencional,base original do autor,334.0,334.0,0.0,sem mudança
+INS02-F,P05,convencional,harmonizado avulsa,334.0,334.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P06,convencional,base original do autor,392.0,392.0,0.0,sem mudança
+INS02-F,P06,convencional,harmonizado avulsa,392.0,392.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P07,convencional,base original do autor,435.0,435.0,0.0,sem mudança
+INS02-F,P07,convencional,harmonizado avulsa,435.0,435.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,P07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,P07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,P07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X01,convencional,base original do autor,240.0,240.0,0.0,sem mudança
+INS02-F,X01,convencional,harmonizado avulsa,240.0,240.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X01,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X01,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X01,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X01,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X02,convencional,base original do autor,282.0,282.0,0.0,sem mudança
+INS02-F,X02,convencional,harmonizado avulsa,282.0,282.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X02,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X02,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X02,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X02,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X03,convencional,base original do autor,261.0,261.0,0.0,sem mudança
+INS02-F,X03,convencional,harmonizado avulsa,261.0,261.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X03,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X03,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X03,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X03,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X04,convencional,base original do autor,300.0,300.0,0.0,sem mudança
+INS02-F,X04,convencional,harmonizado avulsa,300.0,300.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X04,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X04,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X04,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X04,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X05,convencional,base original do autor,212.0,212.0,0.0,sem mudança
+INS02-F,X05,convencional,harmonizado avulsa,212.0,212.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X05,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X05,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X05,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X05,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X06,convencional,base original do autor,248.0,248.0,0.0,sem mudança
+INS02-F,X06,convencional,harmonizado avulsa,248.0,248.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X06,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X06,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X06,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X06,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X07,convencional,base original do autor,269.0,269.0,0.0,sem mudança
+INS02-F,X07,convencional,harmonizado avulsa,269.0,269.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X07,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X07,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X07,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X07,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X08,convencional,base original do autor,257.0,257.0,0.0,sem mudança
+INS02-F,X08,convencional,harmonizado avulsa,257.0,257.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X08,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X08,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X08,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X08,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X09,convencional,base original do autor,305.0,305.0,0.0,sem mudança
+INS02-F,X09,convencional,harmonizado avulsa,305.0,305.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X09,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X09,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X09,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X09,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X10,convencional,base original do autor,320.0,320.0,0.0,sem mudança
+INS02-F,X10,convencional,harmonizado avulsa,320.0,320.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X10,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X10,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X10,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X10,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X11,convencional,base original do autor,112.4,112.4,0.0,sem mudança
+INS02-F,X11,convencional,harmonizado avulsa,112.4,112.4,0.0,sem ajuste de frequência pelo autor
+INS02-F,X11,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X11,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X11,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X11,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X12,convencional,base original do autor,173.0,173.0,0.0,sem mudança
+INS02-F,X12,convencional,harmonizado avulsa,173.0,173.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X12,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X12,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X12,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X12,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X13,convencional,base original do autor,268.0,268.0,0.0,sem mudança
+INS02-F,X13,convencional,harmonizado avulsa,268.0,268.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X13,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X13,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X13,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X13,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X14,convencional,base original do autor,319.0,319.0,0.0,sem mudança
+INS02-F,X14,convencional,harmonizado avulsa,319.0,319.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X14,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X14,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X14,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X14,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X15,convencional,base original do autor,264.0,264.0,0.0,sem mudança
+INS02-F,X15,convencional,harmonizado avulsa,264.0,264.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X15,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X15,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X15,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X15,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X16,convencional,base original do autor,303.0,303.0,0.0,sem mudança
+INS02-F,X16,convencional,harmonizado avulsa,303.0,303.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X16,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X16,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X16,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X16,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X17,convencional,base original do autor,445.0,410.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-F,X17,convencional,harmonizado avulsa,445.0,410.0,-35.0,sem ajuste de frequência pelo autor
+INS02-F,X17,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X17,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X17,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X17,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X18,convencional,base original do autor,546.0,511.0,-35.0,ambiente_adicional_sem_regra:sala=2
+INS02-F,X18,convencional,harmonizado avulsa,546.0,511.0,-35.0,sem ajuste de frequência pelo autor
+INS02-F,X18,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X18,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X18,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X18,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X19,convencional,base original do autor,346.0,346.0,0.0,sem mudança
+INS02-F,X19,convencional,harmonizado avulsa,346.0,346.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X19,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X19,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X19,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X19,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X20,convencional,base original do autor,397.0,397.0,0.0,sem mudança
+INS02-F,X20,convencional,harmonizado avulsa,397.0,397.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X20,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X20,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X20,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X20,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X21,convencional,base original do autor,453.0,453.0,0.0,sem mudança
+INS02-F,X21,convencional,harmonizado avulsa,453.0,453.0,0.0,sem ajuste de frequência pelo autor
+INS02-F,X21,pesada,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X21,pesada,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
+INS02-F,X21,pre_mudanca,base original do autor,AUSENTE,AUSENTE,AUSENTE,sem mudança
+INS02-F,X21,pre_mudanca,harmonizado avulsa,AUSENTE,AUSENTE,AUSENTE,sem ajuste de frequência pelo autor
