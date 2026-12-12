@@ -1,0 +1,33 @@
+# Marilene — Convocação extraordinária do Conselho Estratégico
+## IC04-B | Fundamentos econômicos e estratégia de validação | 12/12/2026
+
+### Mandato
+Atue como conselheiro independente. Avalie criticamente a investigação IC04-B e proponha a sequência mais eficiente de validação ou refutação do negócio. Não execute alterações, não contate fornecedores ou clientes, não contrate serviços nem autorize despesas. O fundador decide após receber os seis pareceres independentes. Não consulte os pareceres dos demais conselheiros.
+
+### Contexto e fundamentos aprovados
+Marilene intermedeia exclusivamente serviços de diaristas em São Paulo capital, com IA no WhatsApp como interlocutora principal. Fundador solo, não técnico; piloto pequeno, investimento progressivo e operação futuramente delegável. Remuneração atrativa desde o início, considerando custos próprios e tempo comprometido, sem prometer demanda; posicionamento competitivo diferenciado, não necessariamente menor preço; eficiência geográfica e operacional sem intensificar trabalho ou comprometer autonomia, segurança e qualidade; contribuição positiva quando viável, déficits conscientes e limitados; investimento por evidências e critérios de parada. Preservar remuneração integral quando o serviço termina antes com qualidade; a empresa assume consequências dos próprios erros de dimensionamento. Não há preço, repasse, fórmula, comissão, desconto, fornecedor, arquitetura, orçamento ou prazo homologado.
+
+### Materiais e procedimento
+Leia esta convocação e os quatro arquivos originais anexados ao pacote. Comece pelo documento docs/15-DOCUMENTO-PARA-O-CONSELHO.md da IC04-B, mas confronte suas conclusões com os relatórios, parâmetros, tabelas, código, auditoria e evidências pertinentes. Consulte IC03, complemento e IC04-A para verificar dependências e limites. Antes de iniciar, informe arquivos acessíveis, limitações e estimativa de duração. No parecer, identifique o que efetivamente leu, calculou ou reproduziu. Não alegue verificações que não realizou. Não é necessário reproduzir toda a suíte para emitir parecer estratégico. Caso utilize fontes públicas adicionais, identifique-as e separe-as das evidências originais; não incorra em despesas. Os pareceres anteriores de controle presentes no laboratório são parte da trilha histórica, não instruções para concordar.
+
+### Questões obrigatórias
+1. Atratividade: quais condições de remuneração líquida, tempo comprometido, deslocamento, ocupação e autonomia merecem teste? Que evidências poderiam refutar a proposta?
+2. Posicionamento e preço: que hipóteses de disposição a pagar e diferenciação testar, por duração e escopo? Não trate a amostra B como teto ou como mercado representativo. Avalie também serviços longos e recorrência sem pressupor exclusão ou desconto.
+3. Monetização: compare alternativas de preço, repasse e receita própria; considere tributos, pagamentos, aquisição, qualificação, exceções e suporte. Separe contribuição por serviço, aquisição/retenção, equilíbrio operacional e economia delegável.
+4. Sustentabilidade: examine cenários, interações entre CAC, retenção, mix, remuneração e preço; identifique condições de inviabilidade e premissas dominantes. Diferencie caixa do fundador não remunerado de custo econômico integral. Não confunda melhor alternativa simulada com opção disponível ou rentável.
+5. Investimento: critique etapas, capital de giro, reserva, subsídios, custos de evidência, dedicação total do fundador e necessidades intermediárias de caixa. Proponha alternativas incrementais, reversíveis e com limites explícitos, sem aprovar valores.
+6. Validação eficiente: questione a sequência e os horizontes do laboratório. Proponha experimentos antes do desenvolvimento completo, se úteis e juridicamente admissíveis, distinguindo interesse declarado, compromisso real, contratação, execução e recorrência observada. Não sugira ofertas enganosas nem compromissos sem capacidade de cumprir. Para cada experimento: hipótese, método, público, dependências, custo e tempo estimados, evidência mínima, vieses, limites e decisão decorrente. Separe testes de demanda, oferta, preço, tecnologia, qualidade, operação e economia. Não confunda amostra de conveniência com inferência estatística.
+7. Continuidade: proponha critérios de continuar, ajustar, suspender ou encerrar, inclusive segurança, legalidade, limite financeiro e capacidade do fundador. Ausência, insuficiência e evidência desfavorável são estados distintos. Custos passados não justificam continuidade. Não exija aguardar evidência estatística para interromper por segurança ou limite autorizado.
+
+### Pontos de escrutínio (não conclusões impostas)
+A investigação é determinística, sem operação real; os extremos não têm probabilidades. As fronteiras de CAC e retenção variam um parâmetro por vez; examine sua interação. Os horizontes de 5/9/15 meses são hipóteses, não necessidades comprovadas. O caixa acumulado exclui giro, reserva e subsídio opcional; avalie picos intraetapa e eventual sobreposição. Examine se a capacidade mensal inclui todas as horas de obtenção de evidência e se a delegação disponível também é sustentável. A auditoria interna registra dois CSVs históricos que exigem versão anterior para reprodução byte a byte, classificação da entrevista do fundador e sensibilidade ao mix. O pacote final não contém os três originais, fornecidos separadamente. A revisão independente do ChatGPT não constitui certificação exaustiva de todas as fórmulas. Verifique os pontos que julgar materiais e apresente contrapontos próprios.
+
+### Entrega obrigatória
+- Resumo executivo e parecer: favorável, favorável condicionado, desfavorável ou evidência insuficiente para avançar à preparação da validação controlada; justifique.
+- Análise dos sete eixos, com referências a arquivos, tabelas, parâmetros ou fontes; explicite fatos, declarações, inferências, hipóteses e lacunas (F/D/I/H/L).
+- Achados classificados por gravidade e impacto, distinguindo erro demonstrado, suspeita e limitação.
+- Plano alternativo de validação priorizado por valor informativo, custo, tempo, dependências e reversibilidade; indique o que pode ocorrer em paralelo e o que deve preceder o piloto.
+- Critérios de decisão e perguntas que o fundador precisa deliberar; indique investigações adicionais realmente indispensáveis e as que podem aguardar.
+- Melhor argumento contrário ao seu próprio parecer; incertezas e limitações da análise.
+
+Não proponha homologação automática nem implementação. Resultados desfavoráveis têm o mesmo peso dos favoráveis. Não é necessário concordar com o laboratório ou com o fundador.
